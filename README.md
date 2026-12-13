@@ -6,7 +6,7 @@
 
 <br>
 
-**Hello, I'm successful graycat.** I build web interfaces and developer tools from Guangzhou, China. My work focuses on making complex systems observable, understandable and useful.
+**Hello, I'm Leo smith.** I build web interfaces and developer tools from Guangzhou, China. My work focuses on making complex systems observable, understandable and useful.
 
 **Focus areas**
 

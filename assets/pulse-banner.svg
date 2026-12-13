@@ -1,5 +1,5 @@
 <svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="holo-title holo-description">
-  <title id="holo-title">successful graycat — web and AI systems</title>
+  <title id="holo-title">Leo smith — web and AI systems</title>
   <desc id="holo-description">A futuristic blue holographic banner with a wireframe orbital sphere.</desc>
   <style>
     .orbit { transform-origin: 902px 180px; animation: orbit 14s linear infinite; }
@@ -108,7 +108,7 @@
     <g>
       <rect x="90" y="61" width="9" height="9" fill="#38BDF8"/>
       <text x="112" y="69" fill="#7DD3FC" font-family="Consolas, Cascadia Code, monospace" font-size="13" letter-spacing="3">DEVELOPER / GUANGZHOU, CHINA</text>
-      <text x="86" y="168" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="65" font-weight="600" letter-spacing="-1.5">successful <tspan fill="#67E8F9">graycat</tspan></text>
+      <text x="86" y="168" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="600" letter-spacing="-1.5">Leo <tspan fill="#67E8F9">smith</tspan></text>
       <text x="90" y="214" fill="#A5B4CB" font-family="Consolas, Cascadia Code, monospace" font-size="18" letter-spacing="4">WEB &amp; AI SYSTEMS</text>
       <rect x="90" y="248" width="430" height="2" fill="url(#beam)"/>
       <text x="90" y="287" fill="#7C92B3" font-family="Segoe UI, Arial, sans-serif" font-size="15">Exploring intelligent interfaces and real-time systems.</text>
