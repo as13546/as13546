@@ -1,0 +1,12 @@
+<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-01">
+  <title id="title-01">Agent Workbench — Real-time observability for coding agents: event traces, tool calls, session replay, cost. TYPESCRIPT · BUN · WEBSOCKET</title>
+  <text x="0" y="31" fill="#F2EFE9" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="13" letter-spacing="8">SELECTED WORK</text>
+  <path d="M253.7 25.5H900" stroke="#34312C"/>
+  <text x="0" y="80" fill="#C8A46A" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="12.5" letter-spacing="3">01</text>
+  <text x="0" y="144" fill="#F2EFE9" font-family="'Didot','Bodoni MT','Bodoni 72','Playfair Display','Times New Roman',Georgia,serif" font-size="39">Agent Workbench</text>
+  <text x="470" y="102" fill="#F2EFE9" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="15.5">Real-time observability for coding agents:</text>
+  <text x="470" y="126" fill="#F2EFE9" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="15.5">event traces, tool calls, session replay, cost.</text>
+  <text x="470" y="162" fill="#A39D93" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="12.5" letter-spacing="2.5">TYPESCRIPT · BUN · WEBSOCKET</text>
+  <path d="M874 86L890 70M890 70H879M890 70V81" stroke="#F2EFE9" stroke-width="1.2"/>
+  <path d="M0 179.5H900" stroke="#34312C"/>
+</svg>

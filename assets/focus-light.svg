@@ -1,0 +1,22 @@
+<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Focus: Runtime, Session execution, tool calls, permission control. Observability, Traces, sub-agent trees, replay, cost. Context, Retrieval, memory, evaluation.">
+  <text x="0" y="31" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="13" letter-spacing="8">FOCUS</text>
+  <path d="M114.8 25.5H900" stroke="#D6D2C8"/>
+
+  <text x="0" y="80" fill="#9A7432" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="12.5" letter-spacing="3">01</text>
+  <text x="0" y="124" fill="#161616" font-family="'Didot','Bodoni MT','Bodoni 72','Playfair Display','Times New Roman',Georgia,serif" font-size="29">Runtime</text>
+  <text x="0" y="148" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="14.5">Session execution, tool calls,</text>
+  <text x="0" y="170" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="14.5">permission control.</text>
+
+  <path d="M299.5 60V168" stroke="#D6D2C8"/>
+  <text x="300" y="80" fill="#9A7432" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="12.5" letter-spacing="3">02</text>
+  <text x="300" y="124" fill="#161616" font-family="'Didot','Bodoni MT','Bodoni 72','Playfair Display','Times New Roman',Georgia,serif" font-size="29">Observability</text>
+  <text x="300" y="148" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="14.5">Traces, sub-agent trees,</text>
+  <text x="300" y="170" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="14.5">replay, cost.</text>
+
+  <path d="M599.5 60V168" stroke="#D6D2C8"/>
+  <text x="600" y="80" fill="#9A7432" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="12.5" letter-spacing="3">03</text>
+  <text x="600" y="124" fill="#161616" font-family="'Didot','Bodoni MT','Bodoni 72','Playfair Display','Times New Roman',Georgia,serif" font-size="29">Context</text>
+  <text x="600" y="148" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="14.5">Retrieval, memory,</text>
+  <text x="600" y="170" fill="#161616" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif" font-size="14.5">evaluation.</text>
+  <path d="M0 179.5H900" stroke="#D6D2C8"/>
+</svg>
