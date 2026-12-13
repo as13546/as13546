@@ -49,8 +49,8 @@ I focus on developer tooling and interfaces that make runtime behavior easy to i
 ## GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&rank_icon=github&hide=issues,contribs&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9&border_radius=12" alt="GitHub statistics for as13546">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=as13546&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=C9D1D9&border_radius=12" alt="Most used languages by as13546">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&rank_icon=github&hide=issues,contribs&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9&border_radius=12&disable_animations=true" alt="GitHub statistics for as13546">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=as13546&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=C9D1D9&border_radius=12&disable_animations=true" alt="Most used languages by as13546">
 </div>
 
 ---
