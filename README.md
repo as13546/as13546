@@ -17,7 +17,7 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/as13546"><img src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&hide=issues,contribs&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=67E8F9&text_color=4B668C&hide_border=true&disable_animations=true" alt="GitHub statistics"></a>
+  <a href="https://github.com/as13546"><img src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&hide=issues,contribs&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=67E8F9&text_color=4B668C&hide_border=true&disable_animations=true&custom_title=Leo%20smith" alt="GitHub statistics"></a>
 </div>
 
 ### Contribution Snake
