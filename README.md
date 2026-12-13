@@ -68,11 +68,6 @@ I build interfaces that make complex runtime behavior easy to inspect.
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&rank_icon=github&hide=issues,contribs&hide_border=true&bg_color=0A0E13&title_color=C7F464&icon_color=5EEAD4&text_color=9CA3AF&border_radius=12&disable_animations=true" alt="GitHub statistics for as13546">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=as13546&layout=compact&langs_count=6&hide_border=true&bg_color=0A0E13&title_color=C7F464&text_color=9CA3AF&border_radius=12&disable_animations=true" alt="Most used languages by as13546">
-  <img height="165" src="https://streak-stats.demolab.com?user=as13546&hide_border=true&background=0A0E13&stroke=25303B&ring=C7F464&fire=5EEAD4&currStreakNum=F8FAFC&sideNums=9CA3AF&currStreakLabel=C7F464&sideLabels=9CA3AF&dates=697483&border_radius=12" alt="Contribution streak for as13546">
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=as13546&bg_color=0A0E13&color=9CA3AF&line=C7F464&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="GitHub contribution activity graph">
 </div>
 
 ---
