@@ -1,58 +1,80 @@
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/banner.svg" width="100%" alt="successful graycat — TypeScript, web systems and AI tooling">
+  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/hero.svg" width="100%" alt="successful graycat — web systems and AI tooling">
 </div>
 
-<div align="center">
-  <a href="https://github.com/as13546"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-as13546-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://as13546.github.io/graycat.github.io"><img alt="Blog" src="https://img.shields.io/badge/Notes-graycat-F59E0B?style=flat-square&logo=githubpages&logoColor=white"></a>
-  <img alt="Location" src="https://img.shields.io/badge/Guangzhou-China-3B82F6?style=flat-square">
-</div>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=C7F464&center=true&vCenter=true&width=680&lines=TypeScript+%C2%B7+Web+systems;AI+tooling+%C2%B7+Developer+experience;Guangzhou%2C+China" alt="TypeScript, web systems, AI tooling, Guangzhou">
+  </a>
+</p>
 
-## About
+<p align="center">
+  <a href="https://github.com/as13546"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-as13546-05070A?style=for-the-badge&logo=github&logoColor=C7F464&labelColor=0A0E13"></a>
+  <a href="https://as13546.github.io/graycat.github.io"><img alt="Notes" src="https://img.shields.io/badge/Notes-graycat-05070A?style=for-the-badge&logo=githubpages&logoColor=5EEAD4&labelColor=0A0E13"></a>
+  <img alt="Location" src="https://img.shields.io/badge/Guangzhou-China-05070A?style=for-the-badge&logo=googlemaps&logoColor=C7F464&labelColor=0A0E13">
+</p>
 
-Based in Guangzhou, I build web interfaces and developer tools with **TypeScript**, **JavaScript**, **CSS** and **Python**.
+## `$ whoami`
 
-I focus on developer tooling and interfaces that make runtime behavior easy to inspect. My current project, [Agent Workbench](https://github.com/as13546/assignment1), shows prompts, tool calls, results, sub-agents, failures and cost data for Claude Code sessions in real time.
+```ts
+const graycat = {
+  base: "Guangzhou, China",
+  focus: ["real-time interfaces", "developer tooling", "AI systems"],
+  stack: ["TypeScript", "Bun", "WebSocket", "Python"],
+  currentProject: "Agent Workbench",
+} as const;
+```
 
-## Selected work
+I build interfaces that make complex runtime behavior easy to inspect.
+
+## `$ ls projects`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/as13546/assignment1">Agent Workbench</a></h3>
-      <p>A real-time workbench for observing coding agents: event traces, tool calls, sub-agent trees, run status and execution cost.</p>
-      <p><code>TypeScript</code> <code>Bun</code> <code>WebSocket</code></p>
+      <a href="https://github.com/as13546/assignment1">
+        <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/project-agent-workbench.svg" width="100%" alt="Agent Workbench — real-time visibility for coding agents">
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://as13546.github.io/graycat.github.io">Graycat Notes</a></h3>
-      <p>A personal notebook for documentation, experiments and ideas in progress.</p>
-      <p><code>GitHub Pages</code> <code>Gmeek</code></p>
+      <a href="https://as13546.github.io/graycat.github.io">
+        <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/project-graycat-notes.svg" width="100%" alt="Graycat Notes — documentation, experiments and ideas">
+      </a>
     </td>
   </tr>
 </table>
 
 <p align="right"><a href="https://github.com/as13546?tab=repositories">All repositories →</a></p>
 
-## Toolbox
+## `$ stack --list`
 
 <p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Bun" src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-05070A?style=for-the-badge&logo=typescript&logoColor=C7F464&labelColor=0A0E13">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-05070A?style=for-the-badge&logo=javascript&logoColor=FBBF24&labelColor=0A0E13">
+  <img alt="Python" src="https://img.shields.io/badge/Python-05070A?style=for-the-badge&logo=python&logoColor=5EEAD4&labelColor=0A0E13">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-05070A?style=for-the-badge&logo=html5&logoColor=F97316&labelColor=0A0E13">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-05070A?style=for-the-badge&logo=css3&logoColor=60A5FA&labelColor=0A0E13">
 </p>
 
-## GitHub
+<p>
+  <img alt="Bun" src="https://img.shields.io/badge/Bun-05070A?style=for-the-badge&logo=bun&logoColor=F8FAFC&labelColor=0A0E13">
+  <img alt="Git" src="https://img.shields.io/badge/Git-05070A?style=for-the-badge&logo=git&logoColor=F97316&labelColor=0A0E13">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-05070A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0A0E13">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-05070A?style=for-the-badge&logo=githubpages&logoColor=5EEAD4&labelColor=0A0E13">
+</p>
+
+## `$ git stat`
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&rank_icon=github&hide=issues,contribs&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9&border_radius=12&disable_animations=true" alt="GitHub statistics for as13546">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=as13546&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=C9D1D9&border_radius=12&disable_animations=true" alt="Most used languages by as13546">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&rank_icon=github&hide=issues,contribs&hide_border=true&bg_color=0A0E13&title_color=C7F464&icon_color=5EEAD4&text_color=9CA3AF&border_radius=12&disable_animations=true" alt="GitHub statistics for as13546">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=as13546&layout=compact&langs_count=6&hide_border=true&bg_color=0A0E13&title_color=C7F464&text_color=9CA3AF&border_radius=12&disable_animations=true" alt="Most used languages by as13546">
+  <img height="165" src="https://streak-stats.demolab.com?user=as13546&hide_border=true&background=0A0E13&stroke=25303B&ring=C7F464&fire=5EEAD4&currStreakNum=F8FAFC&sideNums=9CA3AF&currStreakLabel=C7F464&sideLabels=9CA3AF&dates=697483&border_radius=12" alt="Contribution streak for as13546">
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=as13546&bg_color=0A0E13&color=9CA3AF&line=C7F464&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="GitHub contribution activity graph">
 </div>
 
 ---
 
-<p align="center"><sub>Thanks for stopping by.</sub></p>
+<p align="center"><code>EOF</code></p>
