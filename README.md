@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/banner.svg" width="100%" alt="successful graycat — TypeScript, web systems and AI tooling">
+  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/banner.svg" width="100%" alt="successful graycat — TypeScript, web systems and AI tooling">
 </div>
 
 <div align="center">
