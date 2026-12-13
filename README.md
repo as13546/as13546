@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/hero-light.svg">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/hero-light.svg" width="100%" alt="Leo Smith — AI agent systems, Guangzhou, China">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@a131084/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@a131084/assets/hero-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@a131084/assets/hero-light.svg" width="100%" alt="Leo Smith — AI agent systems, Guangzhou, China">
   </picture>
 </p>
 
