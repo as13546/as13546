@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/as13546">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/pulse-banner.svg" width="100%" alt="successful graycat — web and AI systems">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@7275b24841d1479438b9ece5b025da3582cf2cb7/assets/pulse-banner.svg" width="100%" alt="Leo smith — web and AI systems">
   </a>
 </div>
 
