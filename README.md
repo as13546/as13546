@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/as13546">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/holo-banner.svg" width="100%" alt="successful graycat — web and AI systems">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/pulse-banner.svg" width="100%" alt="successful graycat — web and AI systems">
   </a>
 </div>
 
@@ -26,6 +26,14 @@
 
 | <a href="https://github.com/as13546"><img src="https://github-readme-stats.vercel.app/api?username=as13546&show_icons=true&hide=issues,contribs&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=67E8F9&text_color=4B668C&hide_border=true&disable_animations=true" alt="GitHub statistics"></a> | <a href="https://github.com/as13546"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=as13546&layout=compact&theme=transparent&title_color=38BDF8&text_color=4B668C&hide_border=true&disable_animations=true" alt="Top languages"></a> |
 | --- | --- |
+
+### Contribution Snake
+
+<div align="center">
+  <a href="https://github.com/as13546">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@output/snake.svg" width="100%" alt="A self-playing snake eating my GitHub contributions">
+  </a>
+</div>
 
 ### Featured Projects
 
