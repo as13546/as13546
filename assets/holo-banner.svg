@@ -1,0 +1,89 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="holo-title holo-description">
+  <title id="holo-title">successful graycat — web and AI systems</title>
+  <desc id="holo-description">A futuristic blue holographic banner with a wireframe orbital sphere.</desc>
+  <defs>
+    <radialGradient id="space" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(828 146) rotate(128) scale(620 790)">
+      <stop stop-color="#123D6C"/>
+      <stop offset="0.42" stop-color="#081D3A"/>
+      <stop offset="0.8" stop-color="#050E20"/>
+      <stop offset="1" stop-color="#030711"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(908 154) rotate(135) scale(240)">
+      <stop stop-color="#1680D9" stop-opacity="0.26"/>
+      <stop offset="0.62" stop-color="#0B3164" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#031328" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="120" y1="0" x2="552" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="600" y1="240" x2="600" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071126" stop-opacity="0"/>
+      <stop offset="1" stop-color="#071A33" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="floor-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="large-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <pattern id="stars" width="200" height="160" patternUnits="userSpaceOnUse">
+      <circle cx="30" cy="25" r="1" fill="#7DD3FC" fill-opacity="0.22"/>
+      <circle cx="148" cy="91" r="1" fill="#7DD3FC" fill-opacity="0.17"/>
+      <circle cx="91" cy="146" r="0.8" fill="#818CF8" fill-opacity="0.24"/>
+      <circle cx="185" cy="14" r="0.8" fill="#7DD3FC" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="banner-clip"><rect width="1200" height="400" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <rect width="1200" height="400" fill="url(#space)"/>
+    <rect width="1200" height="400" fill="url(#stars)"/>
+    <path d="M0 280L360 34L700 192L1200 62" stroke="#3B82F6" stroke-opacity="0.06"/>
+    <path d="M0 326L360 80L700 238L1200 108" stroke="#22D3EE" stroke-opacity="0.04"/>
+
+    <ellipse cx="902" cy="207" rx="202" ry="202" fill="#1680D9" fill-opacity="0.11" filter="url(#large-glow)"/>
+    <circle cx="902" cy="180" r="156" fill="url(#orb)"/>
+    <circle cx="902" cy="180" r="140" stroke="#38BDF8" stroke-opacity="0.54" stroke-width="1.3"/>
+    <ellipse cx="902" cy="180" rx="65" ry="140" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <ellipse cx="902" cy="180" rx="114" ry="140" stroke="#38BDF8" stroke-opacity="0.18"/>
+    <ellipse cx="902" cy="180" rx="140" ry="51" stroke="#38BDF8" stroke-opacity="0.42"/>
+    <ellipse cx="902" cy="180" rx="140" ry="94" stroke="#38BDF8" stroke-opacity="0.27"/>
+    <path d="M762 180H1042M902 40V320" stroke="#38BDF8" stroke-opacity="0.25"/>
+    <ellipse cx="902" cy="180" rx="140" ry="29" transform="rotate(-32 902 180)" stroke="#22D3EE" stroke-opacity="0.28"/>
+    <ellipse cx="902" cy="180" rx="195" ry="56" transform="rotate(-28 902 180)" stroke="#60A5FA" stroke-opacity="0.36"/>
+    <ellipse cx="902" cy="180" rx="226" ry="76" transform="rotate(-28 902 180)" stroke="#38BDF8" stroke-opacity="0.14"/>
+    <circle cx="1090" cy="103" r="5" fill="#67E8F9" filter="url(#glow)"/>
+    <circle cx="715" cy="263" r="3.5" fill="#93C5FD" filter="url(#glow)"/>
+    <circle cx="902" cy="40" r="3" fill="#67E8F9" filter="url(#glow)"/>
+    <path d="M728 263L816 206M1090 103L1000 121M902 40L902 0" stroke="#38BDF8" stroke-opacity="0.2" stroke-dasharray="3 5"/>
+
+    <g opacity="0.75">
+      <path d="M714 315L758 286L800 315L846 285L886 315L932 284L978 315L1024 285L1070 315L1116 285L1162 315" stroke="#22D3EE" stroke-opacity="0.24"/>
+      <path d="M714 315L714 355M758 286L758 355M800 315L800 355M846 285L846 355M886 315L886 355M932 284L932 355M978 315L978 355M1024 285L1024 355M1070 315L1070 355M1116 285L1116 355M1162 315L1162 355" stroke="#38BDF8" stroke-opacity="0.16"/>
+    </g>
+
+    <g>
+      <rect x="90" y="61" width="9" height="9" fill="#38BDF8"/>
+      <text x="112" y="69" fill="#7DD3FC" font-family="Consolas, Cascadia Code, monospace" font-size="13" letter-spacing="3">DEVELOPER / GUANGZHOU, CHINA</text>
+      <text x="86" y="168" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="65" font-weight="600" letter-spacing="-1.5">successful <tspan fill="#67E8F9">graycat</tspan></text>
+      <text x="90" y="214" fill="#A5B4CB" font-family="Consolas, Cascadia Code, monospace" font-size="18" letter-spacing="4">WEB &amp; AI SYSTEMS</text>
+      <rect x="90" y="248" width="430" height="2" fill="url(#beam)"/>
+      <text x="90" y="287" fill="#7C92B3" font-family="Segoe UI, Arial, sans-serif" font-size="15">Exploring intelligent interfaces and real-time systems.</text>
+      <circle cx="95" cy="337" r="3" fill="#34D399"/>
+      <text x="108" y="342" fill="#91A3BF" font-family="Consolas, Cascadia Code, monospace" font-size="11" letter-spacing="1.4">BUILDING FOR THE AGENT ERA</text>
+    </g>
+
+    <rect y="250" width="1200" height="150" fill="url(#horizon)"/>
+    <path d="M0 326H1200M0 354H1200M0 377H1200M0 395H1200" stroke="url(#floor-line)"/>
+    <path d="M580 318L388 400M660 318L574 400M740 318L760 400M820 318L946 400M900 318L1132 400M980 318L1318 400" stroke="#38BDF8" stroke-opacity="0.12"/>
+    <path d="M90 31H141M90 31V82M1110 369H1161M1161 318V369" stroke="#38BDF8" stroke-opacity="0.48"/>
+    <text x="1136" y="45" fill="#6887AA" font-family="Consolas, Cascadia Code, monospace" font-size="10" letter-spacing="2">EST. 2025</text>
+  </g>
+</svg>
