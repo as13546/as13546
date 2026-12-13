@@ -1,52 +1,68 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@f9c69c2d9ad5ff45cf7f2f738493ac0d3c929793/assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@f9c69c2d9ad5ff45cf7f2f738493ac0d3c929793/assets/hero-light.svg">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@f9c69c2d9ad5ff45cf7f2f738493ac0d3c929793/assets/hero-light.svg" width="100%" alt="Leo Smith — AI agent systems, Guangzhou, China">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/hero-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/hero-light.svg" width="100%" alt="Leo Smith — AI agent systems, Guangzhou, China">
   </picture>
 </p>
 
-I build the execution layer for coding agents: session runtime, tool invocation, permission control, and context management. Based in Guangzhou, China.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/intro-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/intro-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/intro-light.svg" width="100%" alt="I build the execution layer for coding agents: session runtime, tool invocation, permission control, context management.">
+  </picture>
+</p>
 
-Currently building **[Agent Workbench](https://github.com/as13546/assignment1)** — a real-time observability surface for agent traces, tool calls, sub-agent trees, session replay, and execution cost.
+<br>
 
----
+<a href="https://github.com/as13546/assignment1">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/workbench-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/workbench-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/workbench-light.svg" width="100%" alt="Agent Workbench — real-time observability for coding agents: event traces, tool calls, session replay, cost. TypeScript, Bun, WebSocket.">
+  </picture>
+</a>
+<a href="https://as13546.github.io/graycat.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/notes-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/notes-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/notes-light.svg" width="100%" alt="Graycat Notes — working notes on agent systems, web engineering and experiments. Gmeek, GitHub Pages.">
+  </picture>
+</a>
 
-**01 / SELECTED WORK**
+<br>
 
-<table>
-  <tr>
-    <th align="left" width="50%">AGENT WORKBENCH</th>
-    <th align="left" width="50%">GRAYCAT NOTES</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      Real-time observability for coding agents: event traces, tool calls, sub-agent trees, session replay, and execution cost.<br><br>
-      <code>TypeScript</code> <code>Bun</code> <code>WebSocket</code><br><br>
-      <a href="https://github.com/as13546/assignment1">View project →</a>
-    </td>
-    <td valign="top">
-      Working notes on agent systems, web engineering, and experiments.<br><br>
-      <code>Gmeek</code> <code>GitHub Pages</code><br><br>
-      <a href="https://as13546.github.io/graycat.github.io">Read notes →</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/focus-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/focus-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/focus-light.svg" width="100%" alt="Focus: Runtime, session execution, tool calls, permission control. Observability, traces, sub-agent trees, replay, cost. Context, retrieval, memory, evaluation.">
+  </picture>
+</p>
 
----
+<br>
 
-**02 / FOCUS**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/toolbox-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/toolbox-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/toolbox-light.svg" width="100%" alt="Toolbox: TypeScript, Bun, Python, SQLite, WebSocket, GitHub Actions.">
+  </picture>
+</p>
 
-- `01` **Runtime** — session execution, tool calls, permission control.
-- `02` **Observability** — traces, sub-agent trees, replay, cost.
-- `03` **Context** — retrieval, memory, evaluation.
+<br>
 
-**03 / TOOLBOX**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/connect-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/connect-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@8d982fc8309ba9220dbb6083f855ad4cc62be8ef/assets/connect-light.svg" width="100%" alt="Connect">
+  </picture>
+</p>
 
-`TypeScript` `Bun` `Python` `SQLite` `WebSocket` `GitHub Actions`
+<br>
 
----
-
-**04 / CONNECT**
-
-[GitHub](https://github.com/as13546) · [Notes](https://as13546.github.io/graycat.github.io) · [Repositories](https://github.com/as13546?tab=repositories)
+<p align="center">
+  <a href="https://github.com/as13546">GITHUB</a> &nbsp;·&nbsp; <a href="https://as13546.github.io/graycat.github.io">NOTES</a> &nbsp;·&nbsp; <a href="https://github.com/as13546?tab=repositories">REPOSITORIES</a>
+</p>
