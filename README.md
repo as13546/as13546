@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@3f5530cfeaa6fbfd3af00ce0cd730669facce944/assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@3f5530cfeaa6fbfd3af00ce0cd730669facce944/assets/hero-light.svg">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@3f5530cfeaa6fbfd3af00ce0cd730669facce944/assets/hero-light.svg" width="100%" alt="Leo Smith — AI agent systems, Guangzhou, China">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@f9c69c2d9ad5ff45cf7f2f738493ac0d3c929793/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@f9c69c2d9ad5ff45cf7f2f738493ac0d3c929793/assets/hero-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@f9c69c2d9ad5ff45cf7f2f738493ac0d3c929793/assets/hero-light.svg" width="100%" alt="Leo Smith — AI agent systems, Guangzhou, China">
   </picture>
 </p>
 
