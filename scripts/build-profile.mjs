@@ -8,340 +8,449 @@ const MONO = "ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace
 
 const themes = {
   dark: {
-    bg: "#060706",
-    bg2: "#0B0E0A",
-    panel: "#0D100C",
-    panel2: "#151A12",
-    ink: "#F3F1E8",
-    soft: "#C6CCBD",
-    muted: "#778074",
-    line: "#252A20",
-    line2: "#3A4432",
-    grid: "#14180F",
-    lime: "#D9FF6A",
-    lime2: "#8DBB35",
-    amber: "#FF7A45",
-    steel: "#9AA69D",
-    star: "#D9FF6A",
-    halo: "#4B681A",
-    paper: "#F1EEDF",
-    paperInk: "#161A12",
-    paperMuted: "#6E7568",
-    screen: "#070906",
-    shadow: "#000000",
+    bg: "#05070A",
+    bg2: "#0B0F14",
+    panel: "#0B0F14",
+    panel2: "#141A21",
+    ink: "#F1EDE4",
+    soft: "#C3C0B8",
+    muted: "#7C848D",
+    line: "#20262D",
+    line2: "#343C45",
+    copper: "#D98A5B",
+    copperDeep: "#8A4C2D",
+    cold: "#8FB7D7",
+    coldDeep: "#3E5D75",
+    planet0: "#252C33",
+    planet1: "#0D1116",
+    planet2: "#05070A",
+    star: "#DCE6EF",
+    paper: "#E9E2D3",
+    paperInk: "#171A1E",
+    paperLine: "#BDB3A2",
+    grain: "#FFFFFF",
+    grainOpacity: "0.035",
   },
   light: {
-    bg: "#F4F2E9",
-    bg2: "#EAE7DA",
-    panel: "#FCFBF5",
-    panel2: "#D9D5C5",
-    ink: "#090B08",
-    soft: "#364038",
-    muted: "#747E74",
-    line: "#D1CEBF",
-    line2: "#A6AA97",
-    grid: "#DFDCCE",
-    lime: "#526E00",
-    lime2: "#8AA900",
-    amber: "#B84D26",
-    steel: "#5B6A60",
-    star: "#6D7769",
-    halo: "#B7D477",
-    paper: "#FFFDF4",
-    paperInk: "#11150F",
-    paperMuted: "#6C7467",
-    screen: "#070906",
-    shadow: "#394032",
+    bg: "#F2EEE6",
+    bg2: "#E8E2D7",
+    panel: "#FBF8F0",
+    panel2: "#DED7CA",
+    ink: "#121418",
+    soft: "#454B52",
+    muted: "#6E757D",
+    line: "#D5CEC2",
+    line2: "#B8B0A3",
+    copper: "#A9572D",
+    copperDeep: "#7A3B1E",
+    cold: "#3F5A6D",
+    coldDeep: "#8AA6B8",
+    planet0: "#2A3037",
+    planet1: "#11151A",
+    planet2: "#07090C",
+    star: "#4A5663",
+    paper: "#FFFDF7",
+    paperInk: "#171A1E",
+    paperLine: "#C9BFAE",
+    grain: "#000000",
+    grainOpacity: "0.03",
   },
 };
 
 const escapeXml = (value) =>
-  value
+  String(value)
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
 
-const notchedPath = (width, height, cut = 18) =>
-  `M${cut + 1} 1H${width - cut - 1}L${width - 1} ${cut + 1}V${height - cut - 1}L${width - cut - 1} ${height - 1}H${cut + 1}L1 ${height - cut - 1}V${cut + 1}Z`;
+const polar = (cx, cy, r, angleDeg) => {
+  const angle = (angleDeg * Math.PI) / 180;
+  return {
+    x: cx + r * Math.cos(angle),
+    y: cy + r * Math.sin(angle),
+  };
+};
 
-const sharedDefs = (theme, width, height) => `
+const arcPath = (cx, cy, r, start, end) => {
+  const p1 = polar(cx, cy, r, start);
+  const p2 = polar(cx, cy, r, end);
+  const large = Math.abs(end - start) > 180 ? 1 : 0;
+  const sweep = end > start ? 1 : 0;
+  return `M${p1.x.toFixed(2)} ${p1.y.toFixed(2)}A${r} ${r} 0 ${large} ${sweep} ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`;
+};
+
+const defs = (theme, width, height, prefix) => `
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="${width}" y2="${height}" gradientUnits="userSpaceOnUse">
+    <linearGradient id="${prefix}bg" x1="0" y1="0" x2="${width}" y2="${height}" gradientUnits="userSpaceOnUse">
       <stop stop-color="${theme.bg}"/>
+      <stop offset="0.62" stop-color="${theme.bg2}"/>
+      <stop offset="1" stop-color="${theme.bg}"/>
+    </linearGradient>
+    <linearGradient id="${prefix}panel" x1="0" y1="0" x2="${width}" y2="${height}" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.panel}"/>
       <stop offset="1" stop-color="${theme.bg2}"/>
     </linearGradient>
-    <linearGradient id="titleFill" x1="44" y1="150" x2="450" y2="310" gradientUnits="userSpaceOnUse">
+    <linearGradient id="${prefix}title" x1="60" y1="150" x2="600" y2="360" gradientUnits="userSpaceOnUse">
       <stop stop-color="${theme.ink}"/>
       <stop offset="1" stop-color="${theme.soft}"/>
     </linearGradient>
-    <linearGradient id="plateFill" x1="558" y1="120" x2="802" y2="430" gradientUnits="userSpaceOnUse">
-      <stop stop-color="${theme.panel2}"/>
-      <stop offset="1" stop-color="${theme.panel}"/>
+    <linearGradient id="${prefix}rim" x1="700" y1="460" x2="1120" y2="-40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.copper}"/>
+      <stop offset="0.52" stop-color="${theme.copper}"/>
+      <stop offset="1" stop-color="${theme.cold}"/>
     </linearGradient>
-    <linearGradient id="beamFill" x1="680" y1="394" x2="680" y2="98" gradientUnits="userSpaceOnUse">
-      <stop stop-color="${theme.lime}" stop-opacity="0"/>
-      <stop offset="0.42" stop-color="${theme.lime}" stop-opacity="0.42"/>
-      <stop offset="1" stop-color="${theme.lime}" stop-opacity="0.06"/>
+    <linearGradient id="${prefix}rimHighlight" x1="760" y1="440" x2="1040" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.copper}" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="${theme.copper}" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(680 258) scale(235 190)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="${theme.halo}" stop-opacity="0.22"/>
-      <stop offset="0.55" stop-color="${theme.halo}" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="${theme.bg2}" stop-opacity="0"/>
+    <linearGradient id="${prefix}ring" x1="560" y1="220" x2="1400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.copper}" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="${theme.copper}" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="${theme.cold}" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="${prefix}planet" cx="34%" cy="26%" r="80%">
+      <stop stop-color="${theme.planet0}"/>
+      <stop offset="0.46" stop-color="${theme.planet1}"/>
+      <stop offset="1" stop-color="${theme.planet2}"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="${theme.grid}" stroke-width="0.8"/>
+    <radialGradient id="${prefix}surface" cx="28%" cy="20%" r="66%">
+      <stop stop-color="${theme.cold}" stop-opacity="0.16"/>
+      <stop offset="0.54" stop-color="${theme.cold}" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="${prefix}halo" cx="50%" cy="50%" r="50%">
+      <stop stop-color="${theme.copper}" stop-opacity="0.18"/>
+      <stop offset="0.56" stop-color="${theme.copperDeep}" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="${theme.bg}" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="${prefix}beam" x1="0" y1="260" x2="0" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.copper}" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="${theme.copper}" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="${prefix}grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="${theme.line}" stroke-width="0.7" opacity="0.5"/>
     </pattern>
-    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#000000" flood-opacity="0.28"/>
+    <filter id="${prefix}blur8" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
-    <filter id="softShadow" x="-40%" y="-80%" width="180%" height="260%">
-      <feGaussianBlur stdDeviation="7"/>
+    <filter id="${prefix}blur18" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
     </filter>
-    <clipPath id="frame">
-      <path d="${notchedPath(width, height, 18)}"/>
+    <filter id="${prefix}shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="${prefix}grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="${prefix}frame">
+      <rect width="${width}" height="${height}" rx="28"/>
+    </clipPath>
+    <clipPath id="${prefix}planet">
+      <circle cx="980" cy="170" r="330"/>
+    </clipPath>
+    <clipPath id="${prefix}frontRing">
+      <rect x="500" y="220" width="960" height="220"/>
     </clipPath>
     <style>
-      @keyframes drift {
-        0%, 100% { transform: translateY(0); }
-        52% { transform: translateY(2.4px); }
-      }
-      .drift {
-        animation: drift 18s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-      }
       @media (prefers-reduced-motion: reduce) {
         .motion { display: none; }
-        .drift { animation: none; }
       }
     </style>
   </defs>`;
 
-const frame = (theme, width, height, cut = 18) => `
-  <path d="${notchedPath(width, height, cut)}" fill="none" stroke="${theme.line2}" stroke-width="1.1"/>
-  <path d="M${cut + 16} 12H${width - cut - 16}" stroke="${theme.line}" stroke-width="0.8"/>
-  <path d="M${cut + 16} ${height - 12}H${width - cut - 16}" stroke="${theme.line}" stroke-width="0.8"/>`;
-
-const starField = (theme, width, height) => {
-  let seed = 83;
-  const next = () => {
-    seed = (seed * 1664525 + 1013904223) >>> 0;
-    return seed / 4294967296;
-  };
-  const dots = [];
-  for (let index = 0; index < 28; index += 1) {
-    const x = Math.round(next() * width);
-    const y = Math.round(next() * (height - 110));
-    const radius = next() > 0.9 ? 1.4 : 0.7;
-    const opacity = 0.08 + next() * 0.22;
-    dots.push(
-      `<circle cx="${x}" cy="${y}" r="${radius}" fill="${theme.star}" opacity="${opacity.toFixed(2)}"/>`,
-    );
-  }
-  return dots.join("\n");
-};
-
-const plate = (theme, y, label, glowTimes) => {
-  const top = `M680 ${y - 46}L802 ${y}L680 ${y + 46}L558 ${y}Z`;
-  const inner = `M680 ${y - 30}L762 ${y}L680 ${y + 30}L598 ${y}Z`;
-  const leftFace = `M558 ${y}L680 ${y + 46}L680 ${y + 58}L558 ${y + 12}Z`;
-  const rightFace = `M802 ${y}L680 ${y + 46}L680 ${y + 58}L802 ${y + 12}Z`;
-  return `<g>
-    <ellipse cx="680" cy="${y + 50}" rx="100" ry="13" fill="${theme.shadow}" opacity="0.2" filter="url(#softShadow)"/>
-    <path d="${leftFace}" fill="${theme.panel2}" stroke="${theme.line}" stroke-width="0.9"/>
-    <path d="${rightFace}" fill="${theme.bg2}" stroke="${theme.line}" stroke-width="0.9"/>
-    <path d="${top}" fill="url(#plateFill)" fill-opacity="0.94" stroke="${theme.line2}" stroke-width="1.15"/>
-    <path d="${inner}" stroke="${theme.line}" stroke-width="0.8"/>
-    <path d="M680 ${y - 46}V${y + 46}M558 ${y}H802" stroke="${theme.line}" stroke-width="0.7" opacity="0.7"/>
-    <circle cx="680" cy="${y}" r="4.2" fill="${theme.panel}" stroke="${theme.lime2}" stroke-width="1"/>
-    <circle cx="680" cy="${y}" r="1.8" fill="${theme.lime}" fill-opacity="0.82"/>
-    <text x="824" y="${y + 3}" fill="${theme.muted}" font-family="${MONO}" font-size="8.5" letter-spacing="1.8">${escapeXml(label)}</text>
-    <path d="${top}" class="motion" stroke="${theme.lime}" stroke-width="1.2" opacity="0">
-      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="${glowTimes}" dur="18s" repeatCount="indefinite"/>
-    </path>
-  </g>`;
+const stars = (theme) => {
+  const points = [
+    [704, 84, 1.2, 0.2, "11s", "0s"],
+    [1118, 86, 1.5, 0.16, "14s", "-4s"],
+    [756, 366, 0.9, 0.16, "9s", "-2s"],
+    [884, 50, 0.8, 0.12, "13s", "-7s"],
+    [1146, 330, 1.1, 0.14, "16s", "-5s"],
+    [650, 250, 0.8, 0.1, "12s", "-9s"],
+    [1058, 442, 0.9, 0.12, "15s", "-3s"],
+  ];
+  return points
+    .map(
+      ([x, y, radius, opacity, duration, begin]) => `<circle cx="${x}" cy="${y}" r="${radius}" fill="${theme.star}" opacity="${opacity}">
+        <animate attributeName="opacity" values="${opacity};${Math.min(opacity * 2.8, 0.48)};${opacity}" dur="${duration}" begin="${begin}" repeatCount="indefinite"/>
+      </circle>`,
+    )
+    .join("\n");
 };
 
 const hero = (theme) => {
-  const width = 900;
-  const height = 500;
-  const floor = Array.from({ length: 10 }, (_, index) => {
-    const x = 430 + index * 54;
-    return `<path d="M${x} 492L${680 + (x - 680) * 0.52} 394" stroke="${theme.grid}" stroke-width="0.8"/>`;
-  }).join("\n");
+  const width = 1200;
+  const height = 520;
+  const cx = 980;
+  const cy = 170;
+  const r = 330;
+
+  const bands = [
+    [930, 44, 300, 92, 0.055],
+    [950, 116, 330, 106, 0.04],
+    [900, 198, 280, 74, 0.035],
+    [1010, 274, 260, 68, 0.03],
+  ]
+    .map(
+      ([bandCx, bandCy, bandRx, bandRy, opacity]) =>
+        `<ellipse cx="${bandCx}" cy="${bandCy}" rx="${bandRx}" ry="${bandRy}" stroke="${theme.cold}" stroke-width="18" opacity="${opacity}" filter="url(#heroblur8)"/>`,
+    )
+    .join("\n");
+
+  const contours = [
+    "M700 200C820 170 1000 160 1140 190",
+    "M720 260C850 230 1010 220 1150 250",
+    "M760 320C880 290 1010 280 1140 310",
+    "M800 380C900 350 1000 345 1100 370",
+  ]
+    .map(
+      (d) =>
+        `<path d="${d}" stroke="${theme.cold}" stroke-width="0.9" opacity="0.08"/>`,
+    )
+    .join("\n");
+
+  const constellationPoints = [
+    [858, 244],
+    [918, 212],
+    [978, 248],
+    [1032, 292],
+    [958, 318],
+    [898, 300],
+  ];
+  const constellationLinks = [
+    [0, 1],
+    [1, 2],
+    [2, 3],
+    [3, 4],
+    [4, 5],
+    [5, 0],
+    [2, 4],
+  ];
+  const constellation = `${constellationLinks
+    .map(([from, to]) => {
+      const a = constellationPoints[from];
+      const b = constellationPoints[to];
+      return `<path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${theme.copper}" stroke-width="0.7" opacity="0.2"/>`;
+    })
+    .join("\n")}
+    ${constellationPoints
+      .map(
+        ([x, y], index) =>
+          `<circle cx="${x}" cy="${y}" r="${index === 2 ? 3.2 : 2.2}" fill="${theme.copper}" opacity="${index === 2 ? 0.65 : 0.34}"/>`,
+      )
+      .join("\n")}`;
 
   return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
-  <title id="title">Coding agent execution stack</title>
-  <desc id="description">An isometric four-layer execution stack. A single signal rises from intent through context, tools and runtime into the harness.</desc>
-  ${sharedDefs(theme, width, height)}
-  <g clip-path="url(#frame)">
-    <rect width="${width}" height="${height}" fill="url(#surface)"/>
-    <rect width="${width}" height="${height}" fill="url(#grid)" opacity="0.5"/>
-    <rect x="360" width="540" height="${height}" fill="url(#halo)"/>
-    ${starField(theme, width, height)}
-    <g opacity="0.42">
-      ${floor}
-      <ellipse cx="680" cy="432" rx="176" ry="30" stroke="${theme.grid}"/>
-      <ellipse cx="680" cy="432" rx="132" ry="22" stroke="${theme.grid}"/>
-      <ellipse cx="680" cy="430" rx="150" ry="24" fill="${theme.shadow}" opacity="0.2" filter="url(#softShadow)"/>
+  <title id="title">Event Horizon — coding agent execution layer</title>
+  <desc id="description">A dark planet with a copper and cold-blue rim, a glass orbital ring, and a slowly moving specular highlight. Large type reads EVENT HORIZON.</desc>
+  ${defs(theme, width, height, "hero")}
+  <g clip-path="url(#heroframe)">
+    <rect width="${width}" height="${height}" fill="url(#herobg)"/>
+    <rect width="${width}" height="${height}" fill="url(#herogrid)" opacity="0.28"/>
+    <ellipse cx="980" cy="230" rx="500" ry="330" fill="url(#herohalo)" class="motion">
+      <animate attributeName="opacity" values="0.62;0.9;0.62" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+    ${stars(theme)}
+    <g transform="rotate(-18 980 220)">
+      <ellipse cx="980" cy="220" rx="430" ry="105" stroke="url(#heroring)" stroke-width="1.2" opacity="0.3"/>
+      <ellipse cx="980" cy="220" rx="468" ry="118" stroke="${theme.line2}" stroke-width="0.7" opacity="0.18" stroke-dasharray="2 12"/>
     </g>
-
-    <path d="M44 48H286" stroke="${theme.line2}" stroke-width="0.8"/>
-    <path d="M44 48V38M286 48V38" stroke="${theme.line2}" stroke-width="0.8"/>
-    <text x="44" y="33" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="2.6">AGENT SYSTEMS / EXECUTION LAYER</text>
-    <circle cx="726" cy="43" r="2.8" fill="${theme.lime}"/>
-    <text x="856" y="47" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="2">LOCAL-FIRST / GZ</text>
-
-    <path d="M28 128V308" stroke="${theme.lime}" stroke-width="1.4"/>
-    <text x="44" y="138" fill="${theme.lime}" font-family="${MONO}" font-size="10" letter-spacing="2.8">SYSTEM / EXECUTION CORE</text>
-    <text x="44" y="218" fill="url(#titleFill)" font-family="${SANS}" font-size="68" font-weight="800" letter-spacing="0.5">EXECUTION</text>
-    <text x="44" y="292" fill="url(#titleFill)" font-family="${SANS}" font-size="68" font-weight="800" letter-spacing="0.5">LAYER</text>
-    <text x="45" y="330" fill="${theme.soft}" font-family="${MONO}" font-size="12.5" letter-spacing="3.2">FOR CODING AGENTS</text>
-    <path d="M44 356H430" stroke="${theme.line2}"/>
-    <text x="44" y="382" fill="${theme.muted}" font-family="${MONO}" font-size="8.8" letter-spacing="1.7">RUNTIME / OBSERVABILITY / CONTEXT / HARNESS</text>
-    <text x="44" y="468" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.7">23.1291 N / 113.2644 E</text>
-    <text x="856" y="468" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.7">STACK / FOUR LAYERS</text>
-
-    <g class="drift">
-      <path d="M680 104V410" stroke="url(#beamFill)"/>
-      <path d="M680 104V410" stroke="${theme.line2}" stroke-width="0.7" stroke-dasharray="1 8"/>
-      <circle cx="680" cy="104" r="25" stroke="${theme.line2}" stroke-dasharray="2 5"/>
-      <path d="M680 88L695 104L680 120L665 104Z" fill="${theme.bg2}" stroke="${theme.lime}" stroke-width="1.2"/>
-      <circle cx="680" cy="104" r="3.1" fill="${theme.lime}"/>
-      <text x="680" y="70" text-anchor="middle" fill="${theme.muted}" font-family="${MONO}" font-size="8.5" letter-spacing="2">HARNESS</text>
-      ${plate(theme, 386, "INTENT", "0;0.03;0.05;0.12;1")}
-      ${plate(theme, 314, "CONTEXT", "0;0.11;0.14;0.18;1")}
-      ${plate(theme, 242, "TOOLS", "0;0.22;0.25;0.29;1")}
-      ${plate(theme, 170, "RUNTIME", "0;0.33;0.36;0.40;1")}
-
-      <g class="motion">
-        <g>
-          <circle r="11" fill="${theme.lime}" fill-opacity="0.08"/>
-          <circle r="4.1" fill="${theme.lime}"/>
-          <circle r="1.6" fill="${theme.ink}"/>
-          <animateMotion path="M680 386V104" dur="18s" repeatCount="indefinite" keyPoints="0;0;0.2553;0.2553;0.5106;0.5106;0.7660;0.7660;1;1" keyTimes="0;0.03;0.11;0.14;0.22;0.25;0.33;0.36;0.45;1" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1"/>
-          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02;0.04;0.44;0.47;1" dur="18s" repeatCount="indefinite"/>
-        </g>
+    <circle cx="980" cy="170" r="330" fill="url(#heroplanet)"/>
+    <g clip-path="url(#heroplanet)">
+      <circle cx="980" cy="170" r="330" fill="url(#herosurface)"/>
+      ${bands}
+      <circle cx="1050" cy="130" r="330" fill="${theme.planet2}" opacity="0.34"/>
+      <ellipse cx="842" cy="112" rx="170" ry="86" fill="${theme.cold}" opacity="0.04" filter="url(#heroblur18)"/>
+      ${contours}
+      ${constellation}
+    </g>
+    <circle cx="980" cy="170" r="330" stroke="url(#herorim)" stroke-width="2.4" opacity="0.92"/>
+    <circle cx="980" cy="170" r="330" stroke="url(#herorim)" stroke-width="11" opacity="0.14" filter="url(#heroblur8)"/>
+    <g class="motion">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="90s" repeatCount="indefinite"/>
+        <path d="${arcPath(cx, cy, r, -72, 52)}" stroke="url(#herorimHighlight)" stroke-width="5" opacity="0.72" filter="url(#heroblur8)"/>
+        <path d="${arcPath(cx, cy, r, -72, 52)}" stroke="url(#herorimHighlight)" stroke-width="1.7" opacity="0.95"/>
       </g>
-      <circle cx="680" cy="104" r="9" class="motion" fill="${theme.amber}" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.82;0;0" keyTimes="0;0.44;0.47;0.54;1" dur="18s" repeatCount="indefinite"/>
-      </circle>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="132s" repeatCount="indefinite"/>
+        <path d="${arcPath(cx, cy, r, 118, 218)}" stroke="${theme.cold}" stroke-width="4" opacity="0.18" filter="url(#heroblur8)"/>
+        <path d="${arcPath(cx, cy, r, 118, 218)}" stroke="${theme.cold}" stroke-width="1.2" opacity="0.38"/>
+      </g>
     </g>
+    <g transform="rotate(-18 980 220)">
+      <g clip-path="url(#herofrontRing)">
+        <ellipse cx="980" cy="220" rx="430" ry="105" stroke="url(#heroring)" stroke-width="1.9" opacity="0.9"/>
+        <ellipse cx="980" cy="220" rx="430" ry="105" stroke="url(#heroring)" stroke-width="8" opacity="0.2" filter="url(#heroblur8)"/>
+      </g>
+    </g>
+    <circle cx="1098" cy="306" r="4.2" fill="${theme.copper}"/>
+    <circle cx="1098" cy="306" r="14" fill="${theme.copper}" opacity="0.16" filter="url(#heroblur8)"/>
+    <path d="M64 392H1136" stroke="${theme.line2}" stroke-width="0.8" opacity="0.5"/>
+    <rect x="64" y="44" width="8" height="8" fill="${theme.copper}"/>
+    <text x="84" y="58" fill="${theme.copper}" font-family="${MONO}" font-size="11" letter-spacing="2.2">EXECUTION LAYER / AGENT SYSTEMS</text>
+    <text x="1136" y="58" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">RUNTIME / OBSERVABILITY / CONTEXT / HARNESS</text>
+    <text x="60" y="246" fill="url(#herotitle)" font-family="${SANS}" font-size="112" font-weight="700" letter-spacing="-5">EVENT</text>
+    <text x="60" y="354" fill="url(#herotitle)" font-family="${SANS}" font-size="112" font-weight="700" letter-spacing="-5">HORIZON</text>
+    <path d="M64 384H196" stroke="${theme.copper}" stroke-width="1.3"/>
+    <text x="64" y="418" fill="${theme.soft}" font-family="${SANS}" font-size="16" letter-spacing="0.4">把一次运行变成可解释、可回放的事件流</text>
+    <text x="64" y="482" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">GUANGZHOU / CN</text>
+    <text x="236" y="482" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">23.1291°N 113.2644°E</text>
+    <text x="1136" y="482" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">LOCAL-FIRST / LONG-RUNNING</text>
   </g>
-  ${frame(theme, width, height)}
-</svg>
-`;
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" stroke="${theme.line}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" fill="${theme.grain}" filter="url(#herograin)" opacity="${theme.grainOpacity}"/>
+</svg>`;
 };
 
-const sectionBand = (theme, index, title, note) => {
-  const width = 900;
-  const height = 66;
-  const lineStart = 40 + title.length * 21;
-  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeXml(title)}">
-  <text x="1" y="43" fill="${theme.lime}" font-family="${MONO}" font-size="9.5" letter-spacing="1.8">${escapeXml(index)}</text>
-  <text x="38" y="46" fill="${theme.ink}" font-family="${MONO}" font-size="27" font-weight="700" letter-spacing="3.7">${escapeXml(title)}</text>
-  <path d="M${lineStart} 29H770" stroke="${theme.line2}"/>
-  <path d="M770 29L759 21M770 29L759 37" stroke="${theme.line2}"/>
-  <text x="896" y="43" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="8" letter-spacing="1.3">${escapeXml(note)}</text>
-</svg>
-`;
+const flow = (theme) => {
+  const width = 1200;
+  const height = 260;
+  const nodes = [
+    { x: 100, label: "REQUEST", detail: "prompt / cwd", color: theme.copper },
+    { x: 266, label: "RUNTIME", detail: "stream-json", color: theme.muted },
+    { x: 433, label: "CONTEXT", detail: "budget", color: theme.muted },
+    { x: 600, label: "MODEL / TOOLS", detail: "tool_use", color: theme.copper },
+    { x: 766, label: "PERMISSION", detail: "scope", color: theme.muted },
+    { x: 933, label: "TRACE", detail: "ops / replay", color: theme.cold },
+    { x: 1100, label: "EVAL", detail: "score", color: theme.cold },
+  ];
+  const arrivals = [0.02, 0.12, 0.24, 0.36, 0.48, 0.6, 0.72];
+  const keyPoints = "0;0;0.166;0.166;0.333;0.333;0.5;0.5;0.666;0.666;0.833;0.833;1;1";
+  const keyTimes = "0;0.02;0.12;0.14;0.24;0.26;0.36;0.38;0.48;0.5;0.6;0.62;0.72;1";
+  const keySplines = Array.from({ length: 13 }, (_, index) =>
+    index % 2 === 0 ? "0 0 1 1" : "0.4 0 0.2 1",
+  ).join(";");
+
+  const nodeMarks = nodes
+    .map(
+      (node, index) => `<g>
+        <circle cx="${node.x}" cy="120" r="22" fill="${node.color}" opacity="0" filter="url(#flowblur8)">
+          <animate attributeName="opacity" values="0;0;0.28;0;0" keyTimes="0;${Math.max(arrivals[index] - 0.01, 0)};${arrivals[index]};${Math.min(arrivals[index] + 0.05, 0.99)};1" dur="20s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="${node.x}" cy="120" r="14" fill="${theme.panel}" stroke="${theme.line2}" stroke-width="1"/>
+        <circle cx="${node.x}" cy="120" r="4" fill="${node.color}"/>
+        <path d="M${node.x} 134V151" stroke="${theme.line2}" stroke-width="0.8"/>
+        <text x="${node.x}" y="170" text-anchor="middle" fill="${theme.ink}" font-family="${MONO}" font-size="14" letter-spacing="1.1">${escapeXml(node.label)}</text>
+        <text x="${node.x}" y="189" text-anchor="middle" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="0.7">${escapeXml(node.detail)}</text>
+      </g>`,
+    )
+    .join("\n");
+
+  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seven-stage execution path from request to evaluation">
+  ${defs(theme, width, height, "flow")}
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="24" fill="url(#flowpanel)" stroke="${theme.line}"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="24" fill="url(#flowgrid)" opacity="0.2"/>
+  <text x="48" y="43" fill="${theme.copper}" font-family="${MONO}" font-size="11" letter-spacing="2">ONE RUN / EVENT PATH</text>
+  <text x="1152" y="43" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.3">07 STAGES / ONE TRACE</text>
+  <path d="M100 120H1100" stroke="${theme.line2}" stroke-width="1"/>
+  <path d="M100 120H1100" stroke="url(#flowring)" stroke-width="1.2" opacity="0.5"/>
+  ${nodeMarks}
+  <g class="motion">
+    <circle r="12" fill="${theme.copper}" opacity="0.12" filter="url(#flowblur8)"/>
+    <circle r="3.4" fill="${theme.copper}"/>
+    <animateMotion path="M100 120H1100" dur="20s" repeatCount="indefinite" keyPoints="${keyPoints}" keyTimes="${keyTimes}" calcMode="spline" keySplines="${keySplines}"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0;0" keyTimes="0;0.03;0.72;0.78;1" dur="20s" repeatCount="indefinite"/>
+  </g>
+  <text x="48" y="232" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.2">REQUEST → RUNTIME → CONTEXT → MODEL / TOOLS → PERMISSION → TRACE → EVAL</text>
+  <text x="1152" y="232" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.2">STATE / COST / FAILURE / REPLAY</text>
+</svg>`;
 };
 
-const eventTrace = (theme) => `
-  <g>
-    <path d="M506 66L858 44L840 164L486 188Z" fill="${theme.screen}" stroke="${theme.line2}" stroke-width="1.1"/>
-    <path d="M516 74L848 53L832 154L498 178Z" fill="${theme.screen}" stroke="${theme.line}"/>
-    <path d="M518 89L846 68" stroke="${theme.line}"/>
-    <circle cx="527" cy="87" r="2.1" fill="${theme.amber}"/>
-    <circle cx="537" cy="86" r="2.1" fill="${theme.muted}"/>
-    <circle cx="547" cy="85" r="2.1" fill="${theme.lime2}"/>
-    <text x="558" y="88" fill="${theme.steel}" font-family="${MONO}" font-size="8.5" letter-spacing="1.2">TRACE / EVENT OPS</text>
-    <path d="M533 101L525 168" stroke="${theme.line2}"/>
-    <circle cx="531" cy="116" r="2.6" fill="${theme.lime}"/>
-    <circle cx="529" cy="137" r="2.6" fill="${theme.muted}"/>
-    <circle cx="527" cy="158" r="2.6" fill="${theme.muted}"/>
-    <path d="M590 123L816 101" stroke="${theme.line2}"/>
-    <path d="M590 123L816 101" stroke="${theme.lime}" stroke-width="1.1" stroke-dasharray="42 12 92 16"/>
-    <circle cx="618" cy="120" r="3" fill="${theme.lime}"/>
-    <circle cx="678" cy="115" r="3" fill="${theme.steel}"/>
-    <circle cx="738" cy="109" r="3" fill="${theme.amber}"/>
-    <circle cx="798" cy="103" r="3" fill="${theme.lime}"/>
-    <path d="M678 115V96M738 109V88M798 103V82" stroke="${theme.line2}"/>
-    <text x="590" y="142" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="0.8">PROMPT</text>
-    <text x="665" y="142" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="0.8">TOOL</text>
-    <text x="726" y="142" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="0.8">RESULT</text>
-    <text x="790" y="142" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="0.8">COST</text>
-    <text x="816" y="168" text-anchor="end" fill="${theme.steel}" font-family="${MONO}" font-size="8" letter-spacing="1.1">SESSION REPLAY / INCREMENTAL OPS</text>
+const tracePanel = (theme, { x, y, width, height, rotate, fill, stroke, highlight }) => {
+  const centerX = x + width / 2;
+  const centerY = y + height / 2;
+  const dots = [x + 34, x + width * 0.3, x + width * 0.56, x + width * 0.78, x + width - 34]
+    .map(
+      (dotX, index) =>
+        `<circle cx="${dotX}" cy="${y + height / 2}" r="${index === 3 ? 3.2 : 2.2}" fill="${index === 3 ? theme.copper : theme.muted}" opacity="${index === 3 ? 0.95 : 0.55}"/>`,
+    )
+    .join("\n");
+  return `<g transform="rotate(${rotate} ${centerX} ${centerY})">
+    <rect x="${x}" y="${y}" width="${width}" height="${height}" rx="18" fill="${fill}" stroke="${stroke}" stroke-width="1"/>
+    <line x1="${x + 26}" y1="${y + height / 2}" x2="${x + width - 26}" y2="${y + height / 2}" stroke="${theme.line2}" stroke-width="0.9"/>
+    ${dots}
+    <text x="${x + 18}" y="${y + 18}" fill="${theme.muted}" font-family="${MONO}" font-size="7.5" letter-spacing="1">TRACE / ${highlight}</text>
   </g>`;
+};
 
-const paperStack = () => `
-  <g filter="url(#paperShadow)">
-    <g transform="translate(530 76) rotate(-7 155 60)">
-      <rect width="226" height="112" rx="4" fill="#C8CDBC"/>
-      <path d="M18 24H198M18 36H170M18 48H188" stroke="#8D9584" stroke-width="2"/>
-    </g>
-    <g transform="translate(548 65) rotate(-2 155 60)">
-      <rect width="226" height="112" rx="4" fill="#DDE0D3"/>
-      <path d="M18 24H198M18 36H162M18 48H182" stroke="#9CA393" stroke-width="2"/>
-    </g>
-    <g transform="translate(565 54) rotate(3 155 60)">
-      <rect width="226" height="112" rx="4" fill="#F1EEDF"/>
-      <text x="18" y="21" fill="#6E7568" font-family="${MONO}" font-size="6.5" letter-spacing="1.5">FIELD LOG / 03</text>
-      <path d="M18 32H205M18 47H188M18 59H199M18 71H162M18 83H192" stroke="#B8BDAD" stroke-width="2"/>
-      <path d="M174 43H204V86H174Z" stroke="#8F9788"/>
-      <path d="M174 64H204M189 43V86" stroke="#C0C5B5"/>
-      <circle cx="189" cy="64" r="5" fill="#D9FF6A"/>
-      <text x="18" y="101" fill="#6E7568" font-family="${MONO}" font-size="5.5" letter-spacing="1.1">SYSTEMS / WEB / EXPERIMENTS</text>
-    </g>
-  </g>`;
-
-const projectCard = (theme, { index, title, code, note, visual }) => {
-  const width = 900;
-  const height = 242;
-  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-${index}">
-  <title id="title-${index}">${escapeXml(title)}</title>
-  <desc>Project panel for ${escapeXml(title)}.</desc>
-  ${sharedDefs(theme, width, height)}
-  <g clip-path="url(#frame)">
-    <rect width="${width}" height="${height}" fill="${theme.panel}"/>
-    <rect width="${width}" height="${height}" fill="url(#grid)" opacity="0.34"/>
-    <path d="M32 41V154" stroke="${theme.lime}" stroke-width="1.2"/>
-    <text x="46" y="44" fill="${theme.lime}" font-family="${MONO}" font-size="9" letter-spacing="1.8">${escapeXml(index)}</text>
-    <text x="32" y="106" fill="${theme.ink}" font-family="${SANS}" font-size="39" font-weight="800" letter-spacing="0.2">${escapeXml(title)}</text>
-    <text x="32" y="132" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.8">${escapeXml(code)}</text>
-    <path d="M32 196H868" stroke="${theme.line}"/>
-    <text x="32" y="219" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.4">${escapeXml(note)}</text>
-    <path d="M838 34L858 54M858 54H846M858 54V42" stroke="${theme.lime}" stroke-width="1.1"/>
-    ${visual(theme)}
+const workbench = (theme) => {
+  const width = 1200;
+  const height = 300;
+  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Agent Workbench project">
+  ${defs(theme, width, height, "work")}
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" fill="url(#workpanel)" stroke="${theme.line}"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" fill="url(#workgrid)" opacity="0.2"/>
+  <ellipse cx="930" cy="160" rx="240" ry="110" fill="${theme.copper}" opacity="0.08" filter="url(#workblur18)"/>
+  <rect x="930" y="38" width="1" height="224" fill="url(#workbeam)" opacity="0.55"/>
+  <text x="56" y="54" fill="${theme.copper}" font-family="${MONO}" font-size="10.5" letter-spacing="2">01 / SELECTED SYSTEM</text>
+  <text x="56" y="116" fill="${theme.ink}" font-family="${SANS}" font-size="52" font-weight="700" letter-spacing="-1.8">AGENT WORKBENCH</text>
+  <text x="56" y="148" fill="${theme.soft}" font-family="${SANS}" font-size="14">把三种运行数据源归约为同一条可回放事件轨迹</text>
+  <text x="56" y="204" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.1">TYPESCRIPT / BUN / WEBSOCKET / STREAM-JSON</text>
+  <circle cx="60" cy="238" r="3" fill="${theme.copper}"/>
+  <text x="72" y="242" fill="${theme.soft}" font-family="${MONO}" font-size="10" letter-spacing="1">84 TESTS</text>
+  <circle cx="160" cy="238" r="3" fill="${theme.cold}"/>
+  <text x="172" y="242" fill="${theme.soft}" font-family="${MONO}" font-size="10" letter-spacing="1">REPLAY</text>
+  <circle cx="246" cy="238" r="3" fill="${theme.copper}"/>
+  <text x="258" y="242" fill="${theme.soft}" font-family="${MONO}" font-size="10" letter-spacing="1">AUTH / 403</text>
+  <text x="56" y="276" fill="${theme.copper}" font-family="${MONO}" font-size="10" letter-spacing="1.2">OPEN REPOSITORY ↗</text>
+  <text x="1136" y="58" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.2">LIVE / TRACE / COST</text>
+  ${tracePanel(theme, { x: 760, y: 168, width: 360, height: 58, rotate: -6, fill: theme.panel2, stroke: theme.line2, highlight: "03" })}
+  ${tracePanel(theme, { x: 740, y: 124, width: 380, height: 60, rotate: -6, fill: theme.panel, stroke: theme.line2, highlight: "02" })}
+  ${tracePanel(theme, { x: 720, y: 80, width: 400, height: 62, rotate: -6, fill: theme.panel, stroke: theme.copper, highlight: "01" })}
+  <g transform="rotate(-6 920 111)" class="motion">
+    <circle r="5" fill="${theme.copper}" opacity="0.2" filter="url(#workblur8)"/>
+    <circle r="2.4" fill="${theme.copper}"/>
+    <animateMotion path="M760 111H1080" dur="12s" repeatCount="indefinite" keyPoints="0;0.92;1;1" keyTimes="0;0.72;0.78;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.06;0.72;0.78;1" dur="12s" repeatCount="indefinite"/>
   </g>
-  ${frame(theme, width, height)}
-</svg>
-`;
+  <circle cx="1122" cy="248" r="3" fill="${theme.cold}"/>
+  <text x="1108" y="252" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1">SESSION / REPLAY</text>
+</svg>`;
+};
+
+const notes = (theme) => {
+  const width = 1200;
+  const height = 220;
+  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Field Notes engineering archive">
+  ${defs(theme, width, height, "notes")}
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="24" fill="url(#notespanel)" stroke="${theme.line}"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="24" fill="url(#notesgrid)" opacity="0.16"/>
+  <text x="56" y="50" fill="${theme.copper}" font-family="${MONO}" font-size="10.5" letter-spacing="2">02 / ENGINEERING ARCHIVE</text>
+  <text x="56" y="106" fill="${theme.ink}" font-family="${SANS}" font-size="44" font-weight="700" letter-spacing="-1.2">FIELD NOTES</text>
+  <text x="56" y="136" fill="${theme.soft}" font-family="${SANS}" font-size="14">工程判断、失败路径与可复用结论</text>
+  <text x="56" y="184" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.1">GMEEK / GITHUB PAGES / MARKDOWN</text>
+  <text x="1136" y="30" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.2">ARCHIVE / 02</text>
+  <g transform="rotate(-8 920 110)">
+    <rect x="806" y="46" width="270" height="132" rx="12" fill="${theme.paper}" opacity="0.48" stroke="${theme.paperLine}"/>
+  </g>
+  <g transform="rotate(4 940 108)">
+    <rect x="824" y="38" width="270" height="134" rx="12" fill="${theme.paper}" opacity="0.72" stroke="${theme.paperLine}"/>
+  </g>
+  <g transform="rotate(-3 930 110)" filter="url(#notesshadow)">
+    <rect x="812" y="42" width="280" height="138" rx="12" fill="${theme.paper}" stroke="${theme.paperLine}"/>
+    <circle cx="982" cy="92" r="28" fill="${theme.planet2}" stroke="${theme.copper}" stroke-width="1.8"/>
+    <path d="M958 104A28 28 0 0 1 976 65" stroke="${theme.cold}" stroke-width="1.1" opacity="0.8"/>
+    <path d="M842 142H1012M842 154H968M842 166H988" stroke="${theme.paperLine}" stroke-width="2"/>
+    <rect x="1052" y="42" width="12" height="48" fill="${theme.copper}"/>
+    <text x="836" y="66" fill="${theme.paperInk}" font-family="${MONO}" font-size="8" letter-spacing="1.2">NOTE / 02</text>
+  </g>
+  <circle cx="1124" cy="160" r="3" fill="${theme.cold}"/>
+  <text x="1136" y="204" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1">METHOD / FAILURE / DECISION</text>
+</svg>`;
 };
 
 const files = {};
 
 for (const [name, theme] of Object.entries(themes)) {
   files[`hero-${name}.svg`] = hero(theme);
-  files[`section-brief-${name}.svg`] = sectionBand(theme, "01", "SYSTEM BRIEF", "POSITION / METHOD");
-  files[`section-core-${name}.svg`] = sectionBand(theme, "02", "CORE SURFACES", "FOUR LAYERS");
-  files[`section-active-${name}.svg`] = sectionBand(theme, "03", "ACTIVE SYSTEMS", "SELECTED WORK");
-  files[`section-principles-${name}.svg`] = sectionBand(theme, "04", "WORKING PRINCIPLES", "DEFAULTS / TRADE-OFFS");
-  files[`section-orbit-${name}.svg`] = sectionBand(theme, "05", "CURRENT ORBIT", "OPEN QUESTIONS");
-  files[`section-signal-${name}.svg`] = sectionBand(theme, "06", "SIGNAL", "OPEN CHANNELS");
-  files[`workbench-${name}.svg`] = projectCard(theme, {
-    index: "01",
-    title: "AGENT WORKBENCH",
-    code: "OBSERVABILITY SURFACE",
-    note: "LIVE TRACE / TOOL CALLS / SESSION REPLAY / COST",
-    visual: eventTrace,
-  });
-  files[`field-notes-${name}.svg`] = projectCard(theme, {
-    index: "02",
-    title: "FIELD NOTES",
-    code: "ENGINEERING ARCHIVE",
-    note: "SYSTEM DESIGN / WEB ENGINEERING / EXPERIMENTS",
-    visual: paperStack,
-  });
+  files[`flow-${name}.svg`] = flow(theme);
+  files[`workbench-${name}.svg`] = workbench(theme);
+  files[`notes-${name}.svg`] = notes(theme);
 }
 
 fs.mkdirSync(OUT, { recursive: true });

@@ -1,200 +1,180 @@
-<svg width="900" height="500" viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
-  <title id="title">Coding agent execution stack</title>
-  <desc id="description">An isometric four-layer execution stack. A single signal rises from intent through context, tools and runtime into the harness.</desc>
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Event Horizon — coding agent execution layer</title>
+  <desc id="description">A dark planet with a copper and cold-blue rim, a glass orbital ring, and a slowly moving specular highlight. Large type reads EVENT HORIZON.</desc>
   
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="500" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#060706"/>
-      <stop offset="1" stop-color="#0B0E0A"/>
+    <linearGradient id="herobg" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070A"/>
+      <stop offset="0.62" stop-color="#0B0F14"/>
+      <stop offset="1" stop-color="#05070A"/>
     </linearGradient>
-    <linearGradient id="titleFill" x1="44" y1="150" x2="450" y2="310" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F3F1E8"/>
-      <stop offset="1" stop-color="#C6CCBD"/>
+    <linearGradient id="heropanel" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0F14"/>
+      <stop offset="1" stop-color="#0B0F14"/>
     </linearGradient>
-    <linearGradient id="plateFill" x1="558" y1="120" x2="802" y2="430" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#151A12"/>
-      <stop offset="1" stop-color="#0D100C"/>
+    <linearGradient id="herotitle" x1="60" y1="150" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1EDE4"/>
+      <stop offset="1" stop-color="#C3C0B8"/>
     </linearGradient>
-    <linearGradient id="beamFill" x1="680" y1="394" x2="680" y2="98" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#D9FF6A" stop-opacity="0"/>
-      <stop offset="0.42" stop-color="#D9FF6A" stop-opacity="0.42"/>
-      <stop offset="1" stop-color="#D9FF6A" stop-opacity="0.06"/>
+    <linearGradient id="herorim" x1="700" y1="460" x2="1120" y2="-40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D98A5B"/>
+      <stop offset="0.52" stop-color="#D98A5B"/>
+      <stop offset="1" stop-color="#8FB7D7"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(680 258) scale(235 190)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4B681A" stop-opacity="0.22"/>
-      <stop offset="0.55" stop-color="#4B681A" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#0B0E0A" stop-opacity="0"/>
+    <linearGradient id="herorimHighlight" x1="760" y1="440" x2="1040" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D98A5B" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#D98A5B" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#8FB7D7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="heroring" x1="560" y1="220" x2="1400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D98A5B" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="#D98A5B" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#8FB7D7" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#8FB7D7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="heroplanet" cx="34%" cy="26%" r="80%">
+      <stop stop-color="#252C33"/>
+      <stop offset="0.46" stop-color="#0D1116"/>
+      <stop offset="1" stop-color="#05070A"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#14180F" stroke-width="0.8"/>
+    <radialGradient id="herosurface" cx="28%" cy="20%" r="66%">
+      <stop stop-color="#8FB7D7" stop-opacity="0.16"/>
+      <stop offset="0.54" stop-color="#8FB7D7" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="#8FB7D7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="herohalo" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#D98A5B" stop-opacity="0.18"/>
+      <stop offset="0.56" stop-color="#8A4C2D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#05070A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="herobeam" x1="0" y1="260" x2="0" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D98A5B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D98A5B" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8FB7D7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="herogrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#20262D" stroke-width="0.7" opacity="0.5"/>
     </pattern>
-    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#000000" flood-opacity="0.28"/>
+    <filter id="heroblur8" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
-    <filter id="softShadow" x="-40%" y="-80%" width="180%" height="260%">
-      <feGaussianBlur stdDeviation="7"/>
+    <filter id="heroblur18" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
     </filter>
-    <clipPath id="frame">
-      <path d="M19 1H881L899 19V481L881 499H19L1 481V19Z"/>
+    <filter id="heroshadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="herograin" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="heroframe">
+      <rect width="1200" height="520" rx="28"/>
+    </clipPath>
+    <clipPath id="heroplanet">
+      <circle cx="980" cy="170" r="330"/>
+    </clipPath>
+    <clipPath id="herofrontRing">
+      <rect x="500" y="220" width="960" height="220"/>
     </clipPath>
     <style>
-      @keyframes drift {
-        0%, 100% { transform: translateY(0); }
-        52% { transform: translateY(2.4px); }
-      }
-      .drift {
-        animation: drift 18s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-      }
       @media (prefers-reduced-motion: reduce) {
         .motion { display: none; }
-        .drift { animation: none; }
       }
     </style>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="900" height="500" fill="url(#surface)"/>
-    <rect width="900" height="500" fill="url(#grid)" opacity="0.5"/>
-    <rect x="360" width="540" height="500" fill="url(#halo)"/>
-    <circle cx="241" cy="315" r="0.7" fill="#D9FF6A" opacity="0.24"/>
-<circle cx="631" cy="266" r="0.7" fill="#D9FF6A" opacity="0.23"/>
-<circle cx="658" cy="137" r="0.7" fill="#D9FF6A" opacity="0.21"/>
-<circle cx="624" cy="346" r="1.4" fill="#D9FF6A" opacity="0.12"/>
-<circle cx="378" cy="224" r="0.7" fill="#D9FF6A" opacity="0.13"/>
-<circle cx="797" cy="100" r="0.7" fill="#D9FF6A" opacity="0.12"/>
-<circle cx="681" cy="365" r="0.7" fill="#D9FF6A" opacity="0.14"/>
-<circle cx="604" cy="144" r="0.7" fill="#D9FF6A" opacity="0.28"/>
-<circle cx="293" cy="276" r="1.4" fill="#D9FF6A" opacity="0.13"/>
-<circle cx="635" cy="155" r="0.7" fill="#D9FF6A" opacity="0.24"/>
-<circle cx="21" cy="361" r="0.7" fill="#D9FF6A" opacity="0.08"/>
-<circle cx="188" cy="35" r="0.7" fill="#D9FF6A" opacity="0.08"/>
-<circle cx="15" cy="354" r="0.7" fill="#D9FF6A" opacity="0.20"/>
-<circle cx="78" cy="127" r="0.7" fill="#D9FF6A" opacity="0.24"/>
-<circle cx="475" cy="132" r="0.7" fill="#D9FF6A" opacity="0.09"/>
-<circle cx="777" cy="86" r="0.7" fill="#D9FF6A" opacity="0.16"/>
-<circle cx="371" cy="355" r="0.7" fill="#D9FF6A" opacity="0.26"/>
-<circle cx="380" cy="316" r="0.7" fill="#D9FF6A" opacity="0.22"/>
-<circle cx="507" cy="204" r="0.7" fill="#D9FF6A" opacity="0.28"/>
-<circle cx="509" cy="107" r="0.7" fill="#D9FF6A" opacity="0.22"/>
-<circle cx="115" cy="22" r="0.7" fill="#D9FF6A" opacity="0.22"/>
-<circle cx="344" cy="290" r="0.7" fill="#D9FF6A" opacity="0.24"/>
-<circle cx="474" cy="274" r="1.4" fill="#D9FF6A" opacity="0.20"/>
-<circle cx="386" cy="257" r="0.7" fill="#D9FF6A" opacity="0.22"/>
-<circle cx="266" cy="332" r="0.7" fill="#D9FF6A" opacity="0.14"/>
-<circle cx="653" cy="272" r="0.7" fill="#D9FF6A" opacity="0.18"/>
-<circle cx="661" cy="215" r="0.7" fill="#D9FF6A" opacity="0.15"/>
-<circle cx="507" cy="98" r="0.7" fill="#D9FF6A" opacity="0.11"/>
-    <g opacity="0.42">
-      <path d="M430 492L550 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M484 492L578.08 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M538 492L606.16 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M592 492L634.24 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M646 492L662.32 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M700 492L690.4 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M754 492L718.48 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M808 492L746.56 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M862 492L774.64 394" stroke="#14180F" stroke-width="0.8"/>
-<path d="M916 492L802.72 394" stroke="#14180F" stroke-width="0.8"/>
-      <ellipse cx="680" cy="432" rx="176" ry="30" stroke="#14180F"/>
-      <ellipse cx="680" cy="432" rx="132" ry="22" stroke="#14180F"/>
-      <ellipse cx="680" cy="430" rx="150" ry="24" fill="#000000" opacity="0.2" filter="url(#softShadow)"/>
-    </g>
-
-    <path d="M44 48H286" stroke="#3A4432" stroke-width="0.8"/>
-    <path d="M44 48V38M286 48V38" stroke="#3A4432" stroke-width="0.8"/>
-    <text x="44" y="33" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.6">AGENT SYSTEMS / EXECUTION LAYER</text>
-    <circle cx="726" cy="43" r="2.8" fill="#D9FF6A"/>
-    <text x="856" y="47" text-anchor="end" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2">LOCAL-FIRST / GZ</text>
-
-    <path d="M28 128V308" stroke="#D9FF6A" stroke-width="1.4"/>
-    <text x="44" y="138" fill="#D9FF6A" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.8">SYSTEM / EXECUTION CORE</text>
-    <text x="44" y="218" fill="url(#titleFill)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="0.5">EXECUTION</text>
-    <text x="44" y="292" fill="url(#titleFill)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="0.5">LAYER</text>
-    <text x="45" y="330" fill="#C6CCBD" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="3.2">FOR CODING AGENTS</text>
-    <path d="M44 356H430" stroke="#3A4432"/>
-    <text x="44" y="382" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.8" letter-spacing="1.7">RUNTIME / OBSERVABILITY / CONTEXT / HARNESS</text>
-    <text x="44" y="468" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.7">23.1291 N / 113.2644 E</text>
-    <text x="856" y="468" text-anchor="end" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.7">STACK / FOUR LAYERS</text>
-
-    <g class="drift">
-      <path d="M680 104V410" stroke="url(#beamFill)"/>
-      <path d="M680 104V410" stroke="#3A4432" stroke-width="0.7" stroke-dasharray="1 8"/>
-      <circle cx="680" cy="104" r="25" stroke="#3A4432" stroke-dasharray="2 5"/>
-      <path d="M680 88L695 104L680 120L665 104Z" fill="#0B0E0A" stroke="#D9FF6A" stroke-width="1.2"/>
-      <circle cx="680" cy="104" r="3.1" fill="#D9FF6A"/>
-      <text x="680" y="70" text-anchor="middle" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="2">HARNESS</text>
-      <g>
-    <ellipse cx="680" cy="436" rx="100" ry="13" fill="#000000" opacity="0.2" filter="url(#softShadow)"/>
-    <path d="M558 386L680 432L680 444L558 398Z" fill="#151A12" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M802 386L680 432L680 444L802 398Z" fill="#0B0E0A" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M680 340L802 386L680 432L558 386Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#3A4432" stroke-width="1.15"/>
-    <path d="M680 356L762 386L680 416L598 386Z" stroke="#252A20" stroke-width="0.8"/>
-    <path d="M680 340V432M558 386H802" stroke="#252A20" stroke-width="0.7" opacity="0.7"/>
-    <circle cx="680" cy="386" r="4.2" fill="#0D100C" stroke="#8DBB35" stroke-width="1"/>
-    <circle cx="680" cy="386" r="1.8" fill="#D9FF6A" fill-opacity="0.82"/>
-    <text x="824" y="389" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">INTENT</text>
-    <path d="M680 340L802 386L680 432L558 386Z" class="motion" stroke="#D9FF6A" stroke-width="1.2" opacity="0">
-      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.03;0.05;0.12;1" dur="18s" repeatCount="indefinite"/>
-    </path>
-  </g>
-      <g>
-    <ellipse cx="680" cy="364" rx="100" ry="13" fill="#000000" opacity="0.2" filter="url(#softShadow)"/>
-    <path d="M558 314L680 360L680 372L558 326Z" fill="#151A12" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M802 314L680 360L680 372L802 326Z" fill="#0B0E0A" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M680 268L802 314L680 360L558 314Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#3A4432" stroke-width="1.15"/>
-    <path d="M680 284L762 314L680 344L598 314Z" stroke="#252A20" stroke-width="0.8"/>
-    <path d="M680 268V360M558 314H802" stroke="#252A20" stroke-width="0.7" opacity="0.7"/>
-    <circle cx="680" cy="314" r="4.2" fill="#0D100C" stroke="#8DBB35" stroke-width="1"/>
-    <circle cx="680" cy="314" r="1.8" fill="#D9FF6A" fill-opacity="0.82"/>
-    <text x="824" y="317" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">CONTEXT</text>
-    <path d="M680 268L802 314L680 360L558 314Z" class="motion" stroke="#D9FF6A" stroke-width="1.2" opacity="0">
-      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.11;0.14;0.18;1" dur="18s" repeatCount="indefinite"/>
-    </path>
-  </g>
-      <g>
-    <ellipse cx="680" cy="292" rx="100" ry="13" fill="#000000" opacity="0.2" filter="url(#softShadow)"/>
-    <path d="M558 242L680 288L680 300L558 254Z" fill="#151A12" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M802 242L680 288L680 300L802 254Z" fill="#0B0E0A" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M680 196L802 242L680 288L558 242Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#3A4432" stroke-width="1.15"/>
-    <path d="M680 212L762 242L680 272L598 242Z" stroke="#252A20" stroke-width="0.8"/>
-    <path d="M680 196V288M558 242H802" stroke="#252A20" stroke-width="0.7" opacity="0.7"/>
-    <circle cx="680" cy="242" r="4.2" fill="#0D100C" stroke="#8DBB35" stroke-width="1"/>
-    <circle cx="680" cy="242" r="1.8" fill="#D9FF6A" fill-opacity="0.82"/>
-    <text x="824" y="245" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">TOOLS</text>
-    <path d="M680 196L802 242L680 288L558 242Z" class="motion" stroke="#D9FF6A" stroke-width="1.2" opacity="0">
-      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.22;0.25;0.29;1" dur="18s" repeatCount="indefinite"/>
-    </path>
-  </g>
-      <g>
-    <ellipse cx="680" cy="220" rx="100" ry="13" fill="#000000" opacity="0.2" filter="url(#softShadow)"/>
-    <path d="M558 170L680 216L680 228L558 182Z" fill="#151A12" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M802 170L680 216L680 228L802 182Z" fill="#0B0E0A" stroke="#252A20" stroke-width="0.9"/>
-    <path d="M680 124L802 170L680 216L558 170Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#3A4432" stroke-width="1.15"/>
-    <path d="M680 140L762 170L680 200L598 170Z" stroke="#252A20" stroke-width="0.8"/>
-    <path d="M680 124V216M558 170H802" stroke="#252A20" stroke-width="0.7" opacity="0.7"/>
-    <circle cx="680" cy="170" r="4.2" fill="#0D100C" stroke="#8DBB35" stroke-width="1"/>
-    <circle cx="680" cy="170" r="1.8" fill="#D9FF6A" fill-opacity="0.82"/>
-    <text x="824" y="173" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">RUNTIME</text>
-    <path d="M680 124L802 170L680 216L558 170Z" class="motion" stroke="#D9FF6A" stroke-width="1.2" opacity="0">
-      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.33;0.36;0.40;1" dur="18s" repeatCount="indefinite"/>
-    </path>
-  </g>
-
-      <g class="motion">
-        <g>
-          <circle r="11" fill="#D9FF6A" fill-opacity="0.08"/>
-          <circle r="4.1" fill="#D9FF6A"/>
-          <circle r="1.6" fill="#F3F1E8"/>
-          <animateMotion path="M680 386V104" dur="18s" repeatCount="indefinite" keyPoints="0;0;0.2553;0.2553;0.5106;0.5106;0.7660;0.7660;1;1" keyTimes="0;0.03;0.11;0.14;0.22;0.25;0.33;0.36;0.45;1" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1"/>
-          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02;0.04;0.44;0.47;1" dur="18s" repeatCount="indefinite"/>
-        </g>
-      </g>
-      <circle cx="680" cy="104" r="9" class="motion" fill="#FF7A45" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.82;0;0" keyTimes="0;0.44;0.47;0.54;1" dur="18s" repeatCount="indefinite"/>
+  <g clip-path="url(#heroframe)">
+    <rect width="1200" height="520" fill="url(#herobg)"/>
+    <rect width="1200" height="520" fill="url(#herogrid)" opacity="0.28"/>
+    <ellipse cx="980" cy="230" rx="500" ry="330" fill="url(#herohalo)" class="motion">
+      <animate attributeName="opacity" values="0.62;0.9;0.62" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="704" cy="84" r="1.2" fill="#DCE6EF" opacity="0.2">
+        <animate attributeName="opacity" values="0.2;0.48;0.2" dur="11s" begin="0s" repeatCount="indefinite"/>
       </circle>
+<circle cx="1118" cy="86" r="1.5" fill="#DCE6EF" opacity="0.16">
+        <animate attributeName="opacity" values="0.16;0.44799999999999995;0.16" dur="14s" begin="-4s" repeatCount="indefinite"/>
+      </circle>
+<circle cx="756" cy="366" r="0.9" fill="#DCE6EF" opacity="0.16">
+        <animate attributeName="opacity" values="0.16;0.44799999999999995;0.16" dur="9s" begin="-2s" repeatCount="indefinite"/>
+      </circle>
+<circle cx="884" cy="50" r="0.8" fill="#DCE6EF" opacity="0.12">
+        <animate attributeName="opacity" values="0.12;0.33599999999999997;0.12" dur="13s" begin="-7s" repeatCount="indefinite"/>
+      </circle>
+<circle cx="1146" cy="330" r="1.1" fill="#DCE6EF" opacity="0.14">
+        <animate attributeName="opacity" values="0.14;0.392;0.14" dur="16s" begin="-5s" repeatCount="indefinite"/>
+      </circle>
+<circle cx="650" cy="250" r="0.8" fill="#DCE6EF" opacity="0.1">
+        <animate attributeName="opacity" values="0.1;0.27999999999999997;0.1" dur="12s" begin="-9s" repeatCount="indefinite"/>
+      </circle>
+<circle cx="1058" cy="442" r="0.9" fill="#DCE6EF" opacity="0.12">
+        <animate attributeName="opacity" values="0.12;0.33599999999999997;0.12" dur="15s" begin="-3s" repeatCount="indefinite"/>
+      </circle>
+    <g transform="rotate(-18 980 220)">
+      <ellipse cx="980" cy="220" rx="430" ry="105" stroke="url(#heroring)" stroke-width="1.2" opacity="0.3"/>
+      <ellipse cx="980" cy="220" rx="468" ry="118" stroke="#343C45" stroke-width="0.7" opacity="0.18" stroke-dasharray="2 12"/>
     </g>
+    <circle cx="980" cy="170" r="330" fill="url(#heroplanet)"/>
+    <g clip-path="url(#heroplanet)">
+      <circle cx="980" cy="170" r="330" fill="url(#herosurface)"/>
+      <ellipse cx="930" cy="44" rx="300" ry="92" stroke="#8FB7D7" stroke-width="18" opacity="0.055" filter="url(#heroblur8)"/>
+<ellipse cx="950" cy="116" rx="330" ry="106" stroke="#8FB7D7" stroke-width="18" opacity="0.04" filter="url(#heroblur8)"/>
+<ellipse cx="900" cy="198" rx="280" ry="74" stroke="#8FB7D7" stroke-width="18" opacity="0.035" filter="url(#heroblur8)"/>
+<ellipse cx="1010" cy="274" rx="260" ry="68" stroke="#8FB7D7" stroke-width="18" opacity="0.03" filter="url(#heroblur8)"/>
+      <circle cx="1050" cy="130" r="330" fill="#05070A" opacity="0.34"/>
+      <ellipse cx="842" cy="112" rx="170" ry="86" fill="#8FB7D7" opacity="0.04" filter="url(#heroblur18)"/>
+      <path d="M700 200C820 170 1000 160 1140 190" stroke="#8FB7D7" stroke-width="0.9" opacity="0.08"/>
+<path d="M720 260C850 230 1010 220 1150 250" stroke="#8FB7D7" stroke-width="0.9" opacity="0.08"/>
+<path d="M760 320C880 290 1010 280 1140 310" stroke="#8FB7D7" stroke-width="0.9" opacity="0.08"/>
+<path d="M800 380C900 350 1000 345 1100 370" stroke="#8FB7D7" stroke-width="0.9" opacity="0.08"/>
+      <path d="M858 244L918 212" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+<path d="M918 212L978 248" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+<path d="M978 248L1032 292" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+<path d="M1032 292L958 318" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+<path d="M958 318L898 300" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+<path d="M898 300L858 244" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+<path d="M978 248L958 318" stroke="#D98A5B" stroke-width="0.7" opacity="0.2"/>
+    <circle cx="858" cy="244" r="2.2" fill="#D98A5B" opacity="0.34"/>
+<circle cx="918" cy="212" r="2.2" fill="#D98A5B" opacity="0.34"/>
+<circle cx="978" cy="248" r="3.2" fill="#D98A5B" opacity="0.65"/>
+<circle cx="1032" cy="292" r="2.2" fill="#D98A5B" opacity="0.34"/>
+<circle cx="958" cy="318" r="2.2" fill="#D98A5B" opacity="0.34"/>
+<circle cx="898" cy="300" r="2.2" fill="#D98A5B" opacity="0.34"/>
+    </g>
+    <circle cx="980" cy="170" r="330" stroke="url(#herorim)" stroke-width="2.4" opacity="0.92"/>
+    <circle cx="980" cy="170" r="330" stroke="url(#herorim)" stroke-width="11" opacity="0.14" filter="url(#heroblur8)"/>
+    <g class="motion">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 980 170" to="360 980 170" dur="90s" repeatCount="indefinite"/>
+        <path d="M1081.98 -143.85A330 330 0 0 1 1183.17 430.04" stroke="url(#herorimHighlight)" stroke-width="5" opacity="0.72" filter="url(#heroblur8)"/>
+        <path d="M1081.98 -143.85A330 330 0 0 1 1183.17 430.04" stroke="url(#herorimHighlight)" stroke-width="1.7" opacity="0.95"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 980 170" to="0 980 170" dur="132s" repeatCount="indefinite"/>
+        <path d="M825.07 461.37A330 330 0 0 1 719.96 -33.17" stroke="#8FB7D7" stroke-width="4" opacity="0.18" filter="url(#heroblur8)"/>
+        <path d="M825.07 461.37A330 330 0 0 1 719.96 -33.17" stroke="#8FB7D7" stroke-width="1.2" opacity="0.38"/>
+      </g>
+    </g>
+    <g transform="rotate(-18 980 220)">
+      <g clip-path="url(#herofrontRing)">
+        <ellipse cx="980" cy="220" rx="430" ry="105" stroke="url(#heroring)" stroke-width="1.9" opacity="0.9"/>
+        <ellipse cx="980" cy="220" rx="430" ry="105" stroke="url(#heroring)" stroke-width="8" opacity="0.2" filter="url(#heroblur8)"/>
+      </g>
+    </g>
+    <circle cx="1098" cy="306" r="4.2" fill="#D98A5B"/>
+    <circle cx="1098" cy="306" r="14" fill="#D98A5B" opacity="0.16" filter="url(#heroblur8)"/>
+    <path d="M64 392H1136" stroke="#343C45" stroke-width="0.8" opacity="0.5"/>
+    <rect x="64" y="44" width="8" height="8" fill="#D98A5B"/>
+    <text x="84" y="58" fill="#D98A5B" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.2">EXECUTION LAYER / AGENT SYSTEMS</text>
+    <text x="1136" y="58" text-anchor="end" fill="#7C848D" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.5">RUNTIME / OBSERVABILITY / CONTEXT / HARNESS</text>
+    <text x="60" y="246" fill="url(#herotitle)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="112" font-weight="700" letter-spacing="-5">EVENT</text>
+    <text x="60" y="354" fill="url(#herotitle)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="112" font-weight="700" letter-spacing="-5">HORIZON</text>
+    <path d="M64 384H196" stroke="#D98A5B" stroke-width="1.3"/>
+    <text x="64" y="418" fill="#C3C0B8" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" letter-spacing="0.4">把一次运行变成可解释、可回放的事件流</text>
+    <text x="64" y="482" fill="#7C848D" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.5">GUANGZHOU / CN</text>
+    <text x="236" y="482" fill="#7C848D" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.5">23.1291°N 113.2644°E</text>
+    <text x="1136" y="482" text-anchor="end" fill="#7C848D" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.5">LOCAL-FIRST / LONG-RUNNING</text>
   </g>
-  
-  <path d="M19 1H881L899 19V481L881 499H19L1 481V19Z" fill="none" stroke="#3A4432" stroke-width="1.1"/>
-  <path d="M34 12H866" stroke="#252A20" stroke-width="0.8"/>
-  <path d="M34 488H866" stroke="#252A20" stroke-width="0.8"/>
+  <rect x="0.5" y="0.5" width="1199" height="519" rx="28" stroke="#20262D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="519" rx="28" fill="#FFFFFF" filter="url(#herograin)" opacity="0.035"/>
 </svg>
