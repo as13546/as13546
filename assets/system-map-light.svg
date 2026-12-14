@@ -1,0 +1,93 @@
+<svg width="900" height="274" viewBox="0 0 900 274" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Agent execution loop</title>
+  <desc>Runtime, observability and context connected as one execution loop.</desc>
+  
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="274" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F7FA"/>
+      <stop offset="1" stop-color="#E5EFF5"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(950 214) rotate(90) scale(245)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#087F9F" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#255FC8" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#E5EFF5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="780" y1="348" x2="1108" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#087F9F" stop-opacity="0"/>
+      <stop offset="0.38" stop-color="#087F9F" stop-opacity="0.9"/>
+      <stop offset="0.78" stop-color="#255FC8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#255FC8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#DCE8EF" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <path d="M23 1H877L899 23V251L877 273H23L1 251V23Z"/>
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .motion { display: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="274" fill="#FFFFFF"/>
+    <rect width="900" height="274" fill="url(#grid)" opacity="0.34"/>
+    <path d="M76 126H824" stroke="#A8C2D2"/>
+    <path d="M302 126L316 118V134ZM596 126L610 118V134Z" fill="#C5D7E2"/>
+    <path d="M74 88H108M74 164H108M792 88H826M792 164H826" stroke="#C5D7E2" stroke-width="0.8"/>
+    <text x="40" y="34" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2">EXECUTION GRAPH / LIVE</text>
+    <text x="860" y="34" text-anchor="end" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2">SIGNAL PATH 03</text>
+    <g class="motion">
+      <circle r="3" fill="#087F9F">
+        <animateMotion path="M204 126H696" dur="6.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.2" fill="#B96628">
+        <animateMotion path="M696 126H204" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    
+    <g>
+      <circle cx="156" cy="126" r="48" stroke="#A8C2D2"/>
+      <circle cx="156" cy="126" r="35" stroke="#C5D7E2" stroke-dasharray="2 5"/>
+      <circle cx="156" cy="126" r="9" fill="#FFFFFF" stroke="#087F9F"/>
+      <circle cx="156" cy="126" r="3.2" fill="#087F9F">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="4s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="156" y="61" text-anchor="middle" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2">01</text>
+      <text x="156" y="221" text-anchor="middle" fill="#071723" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="25" font-weight="600" letter-spacing="2.4">RUNTIME</text>
+    </g>
+    <g>
+      <circle cx="450" cy="126" r="48" stroke="#A8C2D2"/>
+      <circle cx="450" cy="126" r="35" stroke="#087F9F" stroke-dasharray="0"/>
+      <circle cx="450" cy="126" r="9" fill="#FFFFFF" stroke="#087F9F"/>
+      <circle cx="450" cy="126" r="3.2" fill="#B96628">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="4s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <text x="450" y="61" text-anchor="middle" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2">02</text>
+      <text x="450" y="221" text-anchor="middle" fill="#071723" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="25" font-weight="600" letter-spacing="2.4">OBSERVABILITY</text>
+    </g>
+    <g>
+      <circle cx="744" cy="126" r="48" stroke="#A8C2D2"/>
+      <circle cx="744" cy="126" r="35" stroke="#C5D7E2" stroke-dasharray="2 5"/>
+      <circle cx="744" cy="126" r="9" fill="#FFFFFF" stroke="#087F9F"/>
+      <circle cx="744" cy="126" r="3.2" fill="#087F9F">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="4s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="744" y="61" text-anchor="middle" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2">03</text>
+      <text x="744" y="221" text-anchor="middle" fill="#071723" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="25" font-weight="600" letter-spacing="2.4">CONTEXT</text>
+    </g>
+    <text x="450" y="254" text-anchor="middle" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2.4">ONE LOOP / THREE SURFACES</text>
+  </g>
+  
+  <path d="M23 1H877L899 23V251L877 273H23L1 251V23Z" fill="none" stroke="#A8C2D2" stroke-width="1.2"/>
+  <path d="M40 14H860" stroke="#C5D7E2" stroke-width="1"/>
+  <path d="M40 260H860" stroke="#C5D7E2" stroke-width="1"/>
+</svg>

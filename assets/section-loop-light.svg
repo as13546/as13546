@@ -1,0 +1,7 @@
+<svg width="900" height="74" viewBox="0 0 900 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CORE LOOP">
+  <text x="2" y="47" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="2.4">02</text>
+  <text x="44" y="48" fill="#071723" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="28" font-weight="600" letter-spacing="4.2">CORE LOOP</text>
+  <path d="M249.20000000000002 35H808" stroke="#A8C2D2"/>
+  <path d="M858 35H896M896 35L886 25M896 35L886 45" stroke="#C5D7E2"/>
+  <text x="896" y="48" text-anchor="end" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.8">03 SURFACES</text>
+</svg>

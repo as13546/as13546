@@ -1,0 +1,7 @@
+<svg width="900" height="74" viewBox="0 0 900 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SIGNAL">
+  <text x="2" y="47" fill="#FFB36B" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="2.4">03</text>
+  <text x="44" y="48" fill="#E7F3FA" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="28" font-weight="600" letter-spacing="4.2">SIGNAL</text>
+  <path d="M180.8 35H808" stroke="#24506B"/>
+  <path d="M858 35H896M896 35L886 25M896 35L886 45" stroke="#163246"/>
+  <text x="896" y="48" text-anchor="end" fill="#6D879A" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.8">OPEN CHANNEL</text>
+</svg>

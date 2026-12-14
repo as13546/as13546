@@ -1,0 +1,70 @@
+<svg width="900" height="196" viewBox="0 0 900 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-02">
+  <title id="title-02">FIELD NOTES</title>
+  <desc>Project interface card for FIELD NOTES.</desc>
+  
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F7FA"/>
+      <stop offset="1" stop-color="#E5EFF5"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(950 214) rotate(90) scale(245)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#087F9F" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#255FC8" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#E5EFF5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="780" y1="348" x2="1108" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#087F9F" stop-opacity="0"/>
+      <stop offset="0.38" stop-color="#087F9F" stop-opacity="0.9"/>
+      <stop offset="0.78" stop-color="#255FC8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#255FC8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#DCE8EF" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <path d="M23 1H877L899 23V173L877 195H23L1 173V23Z"/>
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .motion { display: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="196" fill="#FFFFFF"/>
+    <rect width="900" height="196" fill="url(#grid)" opacity="0.38"/>
+    <path d="M40 45V151" stroke="#B96628" stroke-width="1.6"/>
+    <text x="58" y="49" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2.4">02</text>
+    <text x="40" y="112" fill="#071723" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="1.1">FIELD NOTES</text>
+    <text x="40" y="145" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.2">ENGINEERING ARCHIVE</text>
+    <path d="M40 169H860" stroke="#C5D7E2"/>
+    
+  <g>
+    <path d="M548 58H864" stroke="#A8C2D2"/>
+    <path d="M576 74H834M576 86H816M576 130H858M576 142H842" stroke="#C5D7E2" stroke-width="0.9"/>
+    <rect x="616" y="98" width="94" height="12" stroke="#A8C2D2"/>
+    <rect x="722" y="98" width="56" height="12" stroke="#A8C2D2"/>
+    <circle cx="810" cy="78" r="24" stroke="#087F9F" stroke-opacity="0.55"/>
+    <path d="M810 54A24 24 0 0 1 834 78" stroke="#087F9F" stroke-width="1.6"/>
+    <circle cx="810" cy="78" r="3.4" fill="#B96628"/>
+    <g class="motion">
+      <circle r="2.4" fill="#087F9F">
+        <animateMotion path="M810 54A24 24 0 0 1 834 78" dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="864" y="157" text-anchor="end" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">ARCHIVE / FIELD RECORDS</text>
+  </g>
+    <path d="M842 28L858 44M858 44H846M858 44V32" stroke="#087F9F" stroke-width="1.2"/>
+  </g>
+  
+  <path d="M23 1H877L899 23V173L877 195H23L1 173V23Z" fill="none" stroke="#A8C2D2" stroke-width="1.2"/>
+  <path d="M40 14H860" stroke="#C5D7E2" stroke-width="1"/>
+  <path d="M40 182H860" stroke="#C5D7E2" stroke-width="1"/>
+</svg>
