@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/hero-dark.svg?v=20261214g">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/hero-light.svg?v=20261214g">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/hero-dark.svg?v=20261214g" width="100%" alt="黑玻璃环结、暖冷边缘光与轨道信号组成的 Event Horizon 主视觉">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/hero-dark.svg?v=20261214g">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/hero-light.svg?v=20261214g">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/hero-dark.svg?v=20261214g" width="100%" alt="黑玻璃环结、暖冷边缘光与轨道信号组成的 Event Horizon 主视觉">
   </picture>
 </p>
 
@@ -58,9 +58,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/flow-dark.svg?v=20261214g">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/flow-light.svg?v=20261214g">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/flow-dark.svg?v=20261214g" width="100%" alt="一次运行的七个阶段：请求、运行时、上下文、模型与工具、权限、轨迹、评估">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/flow-dark.svg?v=20261214g">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/flow-light.svg?v=20261214g">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/flow-dark.svg?v=20261214g" width="100%" alt="一次运行的七个阶段：请求、运行时、上下文、模型与工具、权限、轨迹、评估">
   </picture>
 </p>
 
@@ -92,9 +92,9 @@
 <p align="center">
   <a href="https://github.com/as13546/assignment1">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/workbench-dark.svg?v=20261214g">
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/workbench-light.svg?v=20261214g">
-      <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/workbench-dark.svg?v=20261214g" width="100%" alt="Agent Workbench 项目卡片：三层轨迹面板、84 个测试、回放与鉴权">
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/workbench-dark.svg?v=20261214g">
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/workbench-light.svg?v=20261214g">
+      <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/workbench-dark.svg?v=20261214g" width="100%" alt="Agent Workbench 项目卡片：三层轨迹面板、84 个测试、回放与鉴权">
     </picture>
   </a>
 </p>
@@ -166,9 +166,9 @@ bun run src/server.ts --cwd /path/to/a/repo
 <p align="center">
   <a href="https://as13546.github.io/graycat.github.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/notes-dark.svg?v=20261214g">
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/notes-light.svg?v=20261214g">
-      <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/notes-dark.svg?v=20261214g" width="100%" alt="Field Notes 项目卡片：纸张档案层、工程记录与阅读入口">
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/notes-dark.svg?v=20261214g">
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/notes-light.svg?v=20261214g">
+      <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@34da40540e00095722fe110a7fbd49f778b1477b/assets/notes-dark.svg?v=20261214g" width="100%" alt="Field Notes 项目卡片：纸张档案层、工程记录与阅读入口">
     </picture>
   </a>
 </p>
