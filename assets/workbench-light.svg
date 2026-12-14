@@ -84,7 +84,7 @@
   <rect x="0.5" y="0.5" width="1199" height="299" rx="28" fill="url(#workpanel)" stroke="#D4CCBE"/>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="28" fill="url(#workgrid)" opacity="0.2"/>
   <ellipse cx="930" cy="160" rx="240" ry="110" fill="#B25B2E" opacity="0.08" filter="url(#workblur18)">
-    <animate attributeName="opacity" values="0.06;0.1;0.07;0.09;0.06" keyTimes="0;0.25;0.5;0.75;1" dur="18s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.06;0.09;0.07;0.085;0.06" keyTimes="0;0.29;0.55;0.81;1" dur="25s" repeatCount="indefinite"/>
   </ellipse>
   <rect x="930" y="38" width="1" height="224" fill="url(#workbeam)" opacity="0.55"/>
   <text x="56" y="54" fill="#B25B2E" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2">01 / SELECTED SYSTEM</text>
@@ -100,7 +100,7 @@
   <text x="56" y="276" fill="#B25B2E" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.2">OPEN REPOSITORY ↗</text>
   <text x="1136" y="58" text-anchor="end" fill="#6B727C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2">LIVE / TRACE / COST</text>
   <g class="motion">
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 2;0 0" keyTimes="0;0.25;0.5;0.75;1" dur="22s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" values="-0.25 920 160;0.15 920 160;-0.15 920 160;0 920 160" keyTimes="0;0.31;0.66;1" dur="38s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
     <g transform="rotate(-6 940 197)">
     <rect x="760" y="168" width="360" height="58" rx="18" fill="#DDD5C7" stroke="#B8AE9E" stroke-width="1"/>
     <line x1="786" y1="197" x2="1094" y2="197" stroke="#B8AE9E" stroke-width="0.9"/>
@@ -136,16 +136,16 @@
     <g class="motion">
       <circle r="5" fill="#B25B2E" opacity="0.2" filter="url(#workblur8)"/>
       <circle r="2.4" fill="#B25B2E"/>
-      <animateMotion path="M760 111H1080" dur="12s" repeatCount="indefinite" keyPoints="0;0.92;1;1" keyTimes="0;0.72;0.78;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
-      <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.06;0.72;0.78;1" dur="12s" repeatCount="indefinite"/>
+      <animateMotion path="M760 111H1080" dur="18s" repeatCount="indefinite" keyPoints="0;0.92;1;1" keyTimes="0;0.72;0.78;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.06;0.72;0.78;1" dur="18s" repeatCount="indefinite"/>
     </g>
   </g>
   <g transform="rotate(-6 920 154)">
     <g class="motion">
       <circle r="4.5" fill="#3E6385" opacity="0.16" filter="url(#workblur8)"/>
       <circle r="2.1" fill="#3E6385"/>
-      <animateMotion path="M780 154H1060" dur="17s" repeatCount="indefinite" keyPoints="0;0.9;1;1" keyTimes="0;0.78;0.84;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
-      <animate attributeName="opacity" values="0;0.8;0.8;0;0" keyTimes="0;0.07;0.78;0.84;1" dur="17s" repeatCount="indefinite"/>
+      <animateMotion path="M780 154H1060" dur="23s" repeatCount="indefinite" keyPoints="0;0.9;1;1" keyTimes="0;0.78;0.84;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" values="0;0.8;0.8;0;0" keyTimes="0;0.07;0.78;0.84;1" dur="23s" repeatCount="indefinite"/>
     </g>
   </g>
   <circle cx="1122" cy="248" r="3" fill="#3E6385"/>

@@ -82,20 +82,18 @@
     </style>
   </defs>
   <defs>
-    <linearGradient id="flowtrail" x1="-300" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#B25B2E" stop-opacity="0"/>
-      <stop offset="0.46" stop-color="#B25B2E" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#B25B2E" stop-opacity="0.95"/>
-      <stop offset="0.56" stop-color="#3E6385" stop-opacity="0.7"/>
+    <linearGradient id="flowtrail" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B25B2E" stop-opacity="0.05"/>
+      <stop offset="0.2" stop-color="#B25B2E" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#B25B2E" stop-opacity="0.32"/>
+      <stop offset="0.82" stop-color="#3E6385" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#3E6385" stop-opacity="0"/>
-      <animate attributeName="x1" values="-300;1200" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;1500" dur="16s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="url(#flowpanel)" stroke="#D4CCBE"/>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="url(#flowgrid)" opacity="0.2"/>
   <ellipse cx="600" cy="158" rx="520" ry="86" fill="#B25B2E" opacity="0.035">
-    <animate attributeName="opacity" values="0.03;0.06;0.04;0.055;0.03" keyTimes="0;0.25;0.5;0.75;1" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.03;0.055;0.038;0.05;0.03" keyTimes="0;0.28;0.53;0.79;1" dur="21s" repeatCount="indefinite"/>
   </ellipse>
   <text x="48" y="43" fill="#B25B2E" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2">ONE RUN / EVENT PATH</text>
   <text x="1152" y="43" text-anchor="end" fill="#6B727C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.3">07 STAGES / ONE TRACE</text>
@@ -104,7 +102,7 @@
   <path d="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" stroke="url(#flowtrail)" stroke-width="1.7" opacity="0.92"/>
   <g>
         <circle cx="90" cy="158" r="19" fill="#B25B2E" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="0s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="0s" repeatCount="indefinite"/>
         </circle>
         <circle cx="90" cy="158" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="90" cy="158" r="3.3" fill="#B25B2E"/>
@@ -114,7 +112,7 @@
       </g>
 <g>
         <circle cx="260" cy="174" r="19" fill="#6B727C" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="2.6666666666666665s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="4s" repeatCount="indefinite"/>
         </circle>
         <circle cx="260" cy="174" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="260" cy="174" r="3.3" fill="#6B727C"/>
@@ -124,7 +122,7 @@
       </g>
 <g>
         <circle cx="430" cy="162" r="19" fill="#6B727C" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="5.333333333333333s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="8s" repeatCount="indefinite"/>
         </circle>
         <circle cx="430" cy="162" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="430" cy="162" r="3.3" fill="#6B727C"/>
@@ -134,7 +132,7 @@
       </g>
 <g>
         <circle cx="600" cy="146" r="19" fill="#B25B2E" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="12s" repeatCount="indefinite"/>
         </circle>
         <circle cx="600" cy="146" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="600" cy="146" r="3.3" fill="#B25B2E"/>
@@ -144,7 +142,7 @@
       </g>
 <g>
         <circle cx="770" cy="160" r="19" fill="#6B727C" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="10.666666666666666s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="16s" repeatCount="indefinite"/>
         </circle>
         <circle cx="770" cy="160" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="770" cy="160" r="3.3" fill="#6B727C"/>
@@ -154,7 +152,7 @@
       </g>
 <g>
         <circle cx="940" cy="172" r="19" fill="#3E6385" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="13.333333333333334s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="20s" repeatCount="indefinite"/>
         </circle>
         <circle cx="940" cy="172" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="940" cy="172" r="3.3" fill="#3E6385"/>
@@ -164,7 +162,7 @@
       </g>
 <g>
         <circle cx="1110" cy="158" r="19" fill="#3E6385" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="16s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="24s" repeatCount="indefinite"/>
         </circle>
         <circle cx="1110" cy="158" r="10" fill="#FBF8F0" stroke="#B8AE9E" stroke-width="1"/>
         <circle cx="1110" cy="158" r="3.3" fill="#3E6385"/>
@@ -174,12 +172,12 @@
       </g>
   <g>
     <circle r="14" fill="#B25B2E" opacity="0.16" filter="url(#flowblur8)">
-      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.2;0.2;0" keyTimes="0;0.04;0.94;1" dur="16s" repeatCount="indefinite"/>
+      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+      <animate attributeName="opacity" values="0;0.2;0.2;0" keyTimes="0;0.03;0.92;1" dur="24s" repeatCount="indefinite"/>
     </circle>
     <circle r="3.2" fill="#B25B2E">
-      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.94;1" dur="16s" repeatCount="indefinite"/>
+      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.92;1" dur="24s" repeatCount="indefinite"/>
     </circle>
   </g>
   <path d="M48 248H1152" stroke="#B8AE9E" stroke-width="0.8" opacity="0.35"/>

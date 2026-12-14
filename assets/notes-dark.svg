@@ -2,33 +2,33 @@
   
   <defs>
     <linearGradient id="notesbg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#050608"/>
-      <stop offset="0.62" stop-color="#0B0D12"/>
-      <stop offset="1" stop-color="#050608"/>
+      <stop stop-color="#050607"/>
+      <stop offset="0.62" stop-color="#0A0C10"/>
+      <stop offset="1" stop-color="#050607"/>
     </linearGradient>
     <linearGradient id="notespanel" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B0D12"/>
-      <stop offset="1" stop-color="#0B0D12"/>
+      <stop stop-color="#0B0D11"/>
+      <stop offset="1" stop-color="#0A0C10"/>
     </linearGradient>
     <linearGradient id="notestitle" x1="60" y1="150" x2="600" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F5F1E8"/>
-      <stop offset="1" stop-color="#C9C4B8"/>
+      <stop stop-color="#F3EFE6"/>
+      <stop offset="1" stop-color="#C8C3B8"/>
     </linearGradient>
     <linearGradient id="notesrim" x1="700" y1="460" x2="1120" y2="-40" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B"/>
-      <stop offset="0.52" stop-color="#F2A36B"/>
-      <stop offset="1" stop-color="#9DC8FF"/>
+      <stop stop-color="#E79A63"/>
+      <stop offset="0.52" stop-color="#E79A63"/>
+      <stop offset="1" stop-color="#9BC3F0"/>
     </linearGradient>
     <linearGradient id="notesrimHighlight" x1="760" y1="440" x2="1040" y2="40" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.45" stop-color="#F2A36B" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#E79A63" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="notesring" x1="560" y1="220" x2="1400" y2="220" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.24" stop-color="#F2A36B" stop-opacity="0.9"/>
-      <stop offset="0.7" stop-color="#9DC8FF" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="#E79A63" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#9BC3F0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="notesplanet" cx="34%" cy="26%" r="80%">
       <stop stop-color="#252C33"/>
@@ -36,22 +36,22 @@
       <stop offset="1" stop-color="#05070A"/>
     </radialGradient>
     <radialGradient id="notessurface" cx="28%" cy="20%" r="66%">
-      <stop stop-color="#9DC8FF" stop-opacity="0.16"/>
-      <stop offset="0.54" stop-color="#9DC8FF" stop-opacity="0.035"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#9BC3F0" stop-opacity="0.16"/>
+      <stop offset="0.54" stop-color="#9BC3F0" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="noteshalo" cx="50%" cy="50%" r="50%">
-      <stop stop-color="#F2A36B" stop-opacity="0.18"/>
-      <stop offset="0.56" stop-color="#8F4A2A" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#050608" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0.18"/>
+      <stop offset="0.56" stop-color="#7C3F24" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#050607" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="notesbeam" x1="0" y1="260" x2="0" y2="30" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#F2A36B" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E79A63" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
     <pattern id="notesgrid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#1E232B" stroke-width="0.7" opacity="0.5"/>
+      <path d="M48 0H0V48" fill="none" stroke="#1B2027" stroke-width="0.7" opacity="0.5"/>
     </pattern>
     <filter id="notesblur8" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="8"/>
@@ -81,20 +81,26 @@
       }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="1199" height="219" rx="24" fill="url(#notespanel)" stroke="#1E232B"/>
+  <defs>
+    <linearGradient id="notesglare" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="24" fill="url(#notespanel)" stroke="#1B2027"/>
   <rect x="0.5" y="0.5" width="1199" height="219" rx="24" fill="url(#notesgrid)" opacity="0.16"/>
-  <text x="56" y="50" fill="#F2A36B" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2">02 / ENGINEERING ARCHIVE</text>
-  <text x="56" y="106" fill="#F5F1E8" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2">FIELD NOTES</text>
-  <text x="56" y="136" fill="#C9C4B8" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14">工程判断、失败路径与可复用结论</text>
-  <text x="56" y="184" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.1">GMEEK / GITHUB PAGES / MARKDOWN</text>
-  <text x="1136" y="30" text-anchor="end" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2">ARCHIVE / 02</text>
-  <ellipse cx="930" cy="110" rx="210" ry="96" fill="#F2A36B" opacity="0.03">
-    <animate attributeName="opacity" values="0.02;0.035;0.025;0.03;0.02" keyTimes="0;0.25;0.5;0.75;1" dur="16s" repeatCount="indefinite"/>
+  <text x="56" y="50" fill="#E79A63" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2">02 / ENGINEERING ARCHIVE</text>
+  <text x="56" y="106" fill="#F3EFE6" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2">FIELD NOTES</text>
+  <text x="56" y="136" fill="#C8C3B8" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14">工程判断、失败路径与可复用结论</text>
+  <text x="56" y="184" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.1">GMEEK / GITHUB PAGES / MARKDOWN</text>
+  <text x="1136" y="30" text-anchor="end" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2">ARCHIVE / 02</text>
+  <ellipse cx="930" cy="110" rx="210" ry="96" fill="#E79A63" opacity="0.03">
+    <animate attributeName="opacity" values="0.02;0.034;0.024;0.03;0.02" keyTimes="0;0.27;0.54;0.8;1" dur="23s" repeatCount="indefinite"/>
   </ellipse>
   <g class="motion">
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 2;0 0" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
     <g>
-      <animateTransform attributeName="transform" type="rotate" values="0 930 110;0.22 930 110;0 930 110;-0.18 930 110;0 930 110" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="-0.12 930 110;0.1 930 110;-0.08 930 110;0 930 110" keyTimes="0;0.33;0.68;1" dur="38s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
       <g transform="rotate(-8 920 110)">
         <rect x="806" y="46" width="270" height="132" rx="12" fill="#E9E2D3" opacity="0.48" stroke="#BDB3A2"/>
       </g>
@@ -103,16 +109,20 @@
       </g>
       <g transform="rotate(-3 930 110)" filter="url(#notesshadow)">
         <rect x="812" y="42" width="280" height="138" rx="12" fill="#E9E2D3" stroke="#BDB3A2"/>
-        <circle cx="982" cy="92" r="28" fill="#05070A" stroke="#F2A36B" stroke-width="1.8"/>
-        <path d="M958 104A28 28 0 0 1 976 65" stroke="#9DC8FF" stroke-width="1.1" opacity="0.8"/>
+        <rect x="812" y="42" width="46" height="138" fill="url(#notesglare)" opacity="0">
+          <animate attributeName="x" values="812;1046" dur="27s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.55;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.14;0" keyTimes="0;0.5;1" dur="27s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="982" cy="92" r="28" fill="#05070A" stroke="#E79A63" stroke-width="1.8"/>
+        <path d="M958 104A28 28 0 0 1 976 65" stroke="#9BC3F0" stroke-width="1.1" opacity="0.8"/>
         <path d="M842 142H1012M842 154H968M842 166H988" stroke="#BDB3A2" stroke-width="2"/>
-        <rect x="1052" y="42" width="12" height="48" fill="#F2A36B"/>
+        <rect x="1052" y="42" width="12" height="48" fill="#E79A63"/>
         <text x="836" y="66" fill="#171A1E" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" letter-spacing="1.2">NOTE / 02</text>
       </g>
     </g>
   </g>
-  <circle cx="1124" cy="160" r="3" fill="#9DC8FF">
-    <animate attributeName="opacity" values="0.35;0.8;0.35" dur="12s" repeatCount="indefinite"/>
+  <circle cx="1124" cy="160" r="3" fill="#9BC3F0">
+    <animate attributeName="opacity" values="0.35;0.66;0.4;0.58;0.35" keyTimes="0;0.28;0.52;0.78;1" dur="15s" repeatCount="indefinite"/>
   </circle>
-  <text x="1136" y="204" text-anchor="end" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1">METHOD / FAILURE / DECISION</text>
+  <text x="1136" y="204" text-anchor="end" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1">METHOD / FAILURE / DECISION</text>
 </svg>

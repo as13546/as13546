@@ -81,6 +81,13 @@
       }
     </style>
   </defs>
+  <defs>
+    <linearGradient id="notesglare" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
   <rect x="0.5" y="0.5" width="1199" height="219" rx="24" fill="url(#notespanel)" stroke="#D4CCBE"/>
   <rect x="0.5" y="0.5" width="1199" height="219" rx="24" fill="url(#notesgrid)" opacity="0.16"/>
   <text x="56" y="50" fill="#B25B2E" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2">02 / ENGINEERING ARCHIVE</text>
@@ -89,12 +96,11 @@
   <text x="56" y="184" fill="#6B727C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.1">GMEEK / GITHUB PAGES / MARKDOWN</text>
   <text x="1136" y="30" text-anchor="end" fill="#6B727C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2">ARCHIVE / 02</text>
   <ellipse cx="930" cy="110" rx="210" ry="96" fill="#B25B2E" opacity="0.03">
-    <animate attributeName="opacity" values="0.02;0.035;0.025;0.03;0.02" keyTimes="0;0.25;0.5;0.75;1" dur="16s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.02;0.034;0.024;0.03;0.02" keyTimes="0;0.27;0.54;0.8;1" dur="23s" repeatCount="indefinite"/>
   </ellipse>
   <g class="motion">
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 2;0 0" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
     <g>
-      <animateTransform attributeName="transform" type="rotate" values="0 930 110;0.22 930 110;0 930 110;-0.18 930 110;0 930 110" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="-0.12 930 110;0.1 930 110;-0.08 930 110;0 930 110" keyTimes="0;0.33;0.68;1" dur="38s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
       <g transform="rotate(-8 920 110)">
         <rect x="806" y="46" width="270" height="132" rx="12" fill="#FFFDF7" opacity="0.48" stroke="#C9BFAE"/>
       </g>
@@ -103,6 +109,10 @@
       </g>
       <g transform="rotate(-3 930 110)" filter="url(#notesshadow)">
         <rect x="812" y="42" width="280" height="138" rx="12" fill="#FFFDF7" stroke="#C9BFAE"/>
+        <rect x="812" y="42" width="46" height="138" fill="url(#notesglare)" opacity="0">
+          <animate attributeName="x" values="812;1046" dur="27s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.55;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.14;0" keyTimes="0;0.5;1" dur="27s" repeatCount="indefinite"/>
+        </rect>
         <circle cx="982" cy="92" r="28" fill="#07090C" stroke="#B25B2E" stroke-width="1.8"/>
         <path d="M958 104A28 28 0 0 1 976 65" stroke="#3E6385" stroke-width="1.1" opacity="0.8"/>
         <path d="M842 142H1012M842 154H968M842 166H988" stroke="#C9BFAE" stroke-width="2"/>
@@ -112,7 +122,7 @@
     </g>
   </g>
   <circle cx="1124" cy="160" r="3" fill="#3E6385">
-    <animate attributeName="opacity" values="0.35;0.8;0.35" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;0.66;0.4;0.58;0.35" keyTimes="0;0.28;0.52;0.78;1" dur="15s" repeatCount="indefinite"/>
   </circle>
   <text x="1136" y="204" text-anchor="end" fill="#6B727C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1">METHOD / FAILURE / DECISION</text>
 </svg>

@@ -2,33 +2,33 @@
   
   <defs>
     <linearGradient id="flowbg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#050608"/>
-      <stop offset="0.62" stop-color="#0B0D12"/>
-      <stop offset="1" stop-color="#050608"/>
+      <stop stop-color="#050607"/>
+      <stop offset="0.62" stop-color="#0A0C10"/>
+      <stop offset="1" stop-color="#050607"/>
     </linearGradient>
     <linearGradient id="flowpanel" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B0D12"/>
-      <stop offset="1" stop-color="#0B0D12"/>
+      <stop stop-color="#0B0D11"/>
+      <stop offset="1" stop-color="#0A0C10"/>
     </linearGradient>
     <linearGradient id="flowtitle" x1="60" y1="150" x2="600" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F5F1E8"/>
-      <stop offset="1" stop-color="#C9C4B8"/>
+      <stop stop-color="#F3EFE6"/>
+      <stop offset="1" stop-color="#C8C3B8"/>
     </linearGradient>
     <linearGradient id="flowrim" x1="700" y1="460" x2="1120" y2="-40" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B"/>
-      <stop offset="0.52" stop-color="#F2A36B"/>
-      <stop offset="1" stop-color="#9DC8FF"/>
+      <stop stop-color="#E79A63"/>
+      <stop offset="0.52" stop-color="#E79A63"/>
+      <stop offset="1" stop-color="#9BC3F0"/>
     </linearGradient>
     <linearGradient id="flowrimHighlight" x1="760" y1="440" x2="1040" y2="40" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.45" stop-color="#F2A36B" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#E79A63" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="flowring" x1="560" y1="220" x2="1400" y2="220" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.24" stop-color="#F2A36B" stop-opacity="0.9"/>
-      <stop offset="0.7" stop-color="#9DC8FF" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="#E79A63" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#9BC3F0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="flowplanet" cx="34%" cy="26%" r="80%">
       <stop stop-color="#252C33"/>
@@ -36,22 +36,22 @@
       <stop offset="1" stop-color="#05070A"/>
     </radialGradient>
     <radialGradient id="flowsurface" cx="28%" cy="20%" r="66%">
-      <stop stop-color="#9DC8FF" stop-opacity="0.16"/>
-      <stop offset="0.54" stop-color="#9DC8FF" stop-opacity="0.035"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#9BC3F0" stop-opacity="0.16"/>
+      <stop offset="0.54" stop-color="#9BC3F0" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="flowhalo" cx="50%" cy="50%" r="50%">
-      <stop stop-color="#F2A36B" stop-opacity="0.18"/>
-      <stop offset="0.56" stop-color="#8F4A2A" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#050608" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0.18"/>
+      <stop offset="0.56" stop-color="#7C3F24" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#050607" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="flowbeam" x1="0" y1="260" x2="0" y2="30" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#F2A36B" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
+      <stop stop-color="#E79A63" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E79A63" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
     <pattern id="flowgrid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#1E232B" stroke-width="0.7" opacity="0.5"/>
+      <path d="M48 0H0V48" fill="none" stroke="#1B2027" stroke-width="0.7" opacity="0.5"/>
     </pattern>
     <filter id="flowblur8" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="8"/>
@@ -82,107 +82,105 @@
     </style>
   </defs>
   <defs>
-    <linearGradient id="flowtrail" x1="-300" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.46" stop-color="#F2A36B" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#F2A36B" stop-opacity="0.95"/>
-      <stop offset="0.56" stop-color="#9DC8FF" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#9DC8FF" stop-opacity="0"/>
-      <animate attributeName="x1" values="-300;1200" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;1500" dur="16s" repeatCount="indefinite"/>
+    <linearGradient id="flowtrail" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E79A63" stop-opacity="0.05"/>
+      <stop offset="0.2" stop-color="#E79A63" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#E79A63" stop-opacity="0.32"/>
+      <stop offset="0.82" stop-color="#9BC3F0" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#9BC3F0" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="url(#flowpanel)" stroke="#1E232B"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="url(#flowpanel)" stroke="#1B2027"/>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="url(#flowgrid)" opacity="0.2"/>
-  <ellipse cx="600" cy="158" rx="520" ry="86" fill="#F2A36B" opacity="0.035">
-    <animate attributeName="opacity" values="0.03;0.06;0.04;0.055;0.03" keyTimes="0;0.25;0.5;0.75;1" dur="14s" repeatCount="indefinite"/>
+  <ellipse cx="600" cy="158" rx="520" ry="86" fill="#E79A63" opacity="0.035">
+    <animate attributeName="opacity" values="0.03;0.055;0.038;0.05;0.03" keyTimes="0;0.28;0.53;0.79;1" dur="21s" repeatCount="indefinite"/>
   </ellipse>
-  <text x="48" y="43" fill="#F2A36B" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2">ONE RUN / EVENT PATH</text>
-  <text x="1152" y="43" text-anchor="end" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.3">07 STAGES / ONE TRACE</text>
-  <path d="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" stroke="#343B46" stroke-width="1" opacity="0.35"/>
-  <path d="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" stroke="#343B46" stroke-width="0.8" stroke-dasharray="1 9" opacity="0.22"/>
+  <text x="48" y="43" fill="#E79A63" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2">ONE RUN / EVENT PATH</text>
+  <text x="1152" y="43" text-anchor="end" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.3">07 STAGES / ONE TRACE</text>
+  <path d="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" stroke="#333A43" stroke-width="1" opacity="0.35"/>
+  <path d="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" stroke="#333A43" stroke-width="0.8" stroke-dasharray="1 9" opacity="0.22"/>
   <path d="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" stroke="url(#flowtrail)" stroke-width="1.7" opacity="0.92"/>
   <g>
-        <circle cx="90" cy="158" r="19" fill="#F2A36B" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="0s" repeatCount="indefinite"/>
+        <circle cx="90" cy="158" r="19" fill="#E79A63" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="0s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="90" cy="158" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="90" cy="158" r="3.3" fill="#F2A36B"/>
-        <text x="90" y="122" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">REQUEST</text>
-        <text x="90" y="138" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">prompt / cwd</text>
-        <text x="90" y="192" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">01</text>
+        <circle cx="90" cy="158" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="90" cy="158" r="3.3" fill="#E79A63"/>
+        <text x="90" y="122" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">REQUEST</text>
+        <text x="90" y="138" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">prompt / cwd</text>
+        <text x="90" y="192" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">01</text>
       </g>
 <g>
-        <circle cx="260" cy="174" r="19" fill="#7E8792" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="2.6666666666666665s" repeatCount="indefinite"/>
+        <circle cx="260" cy="174" r="19" fill="#79828C" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="4s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="260" cy="174" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="260" cy="174" r="3.3" fill="#7E8792"/>
-        <text x="260" y="216" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">RUNTIME</text>
-        <text x="260" y="232" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">stream-json</text>
-        <text x="260" y="146" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">02</text>
+        <circle cx="260" cy="174" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="260" cy="174" r="3.3" fill="#79828C"/>
+        <text x="260" y="216" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">RUNTIME</text>
+        <text x="260" y="232" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">stream-json</text>
+        <text x="260" y="146" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">02</text>
       </g>
 <g>
-        <circle cx="430" cy="162" r="19" fill="#7E8792" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="5.333333333333333s" repeatCount="indefinite"/>
+        <circle cx="430" cy="162" r="19" fill="#79828C" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="8s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="430" cy="162" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="430" cy="162" r="3.3" fill="#7E8792"/>
-        <text x="430" y="126" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">CONTEXT</text>
-        <text x="430" y="142" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">budget</text>
-        <text x="430" y="196" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">03</text>
+        <circle cx="430" cy="162" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="430" cy="162" r="3.3" fill="#79828C"/>
+        <text x="430" y="126" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">CONTEXT</text>
+        <text x="430" y="142" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">budget</text>
+        <text x="430" y="196" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">03</text>
       </g>
 <g>
-        <circle cx="600" cy="146" r="19" fill="#F2A36B" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="8s" repeatCount="indefinite"/>
+        <circle cx="600" cy="146" r="19" fill="#E79A63" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="12s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="600" cy="146" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="600" cy="146" r="3.3" fill="#F2A36B"/>
-        <text x="600" y="188" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">MODEL / TOOLS</text>
-        <text x="600" y="204" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">tool_use</text>
-        <text x="600" y="118" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">04</text>
+        <circle cx="600" cy="146" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="600" cy="146" r="3.3" fill="#E79A63"/>
+        <text x="600" y="188" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">MODEL / TOOLS</text>
+        <text x="600" y="204" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">tool_use</text>
+        <text x="600" y="118" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">04</text>
       </g>
 <g>
-        <circle cx="770" cy="160" r="19" fill="#7E8792" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="10.666666666666666s" repeatCount="indefinite"/>
+        <circle cx="770" cy="160" r="19" fill="#79828C" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="16s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="770" cy="160" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="770" cy="160" r="3.3" fill="#7E8792"/>
-        <text x="770" y="124" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">PERMISSION</text>
-        <text x="770" y="140" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">scope</text>
-        <text x="770" y="194" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">05</text>
+        <circle cx="770" cy="160" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="770" cy="160" r="3.3" fill="#79828C"/>
+        <text x="770" y="124" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">PERMISSION</text>
+        <text x="770" y="140" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">scope</text>
+        <text x="770" y="194" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">05</text>
       </g>
 <g>
-        <circle cx="940" cy="172" r="19" fill="#9DC8FF" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="13.333333333333334s" repeatCount="indefinite"/>
+        <circle cx="940" cy="172" r="19" fill="#9BC3F0" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="20s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="940" cy="172" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="940" cy="172" r="3.3" fill="#9DC8FF"/>
-        <text x="940" y="214" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">TRACE</text>
-        <text x="940" y="230" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">ops / replay</text>
-        <text x="940" y="144" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">06</text>
+        <circle cx="940" cy="172" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="940" cy="172" r="3.3" fill="#9BC3F0"/>
+        <text x="940" y="214" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">TRACE</text>
+        <text x="940" y="230" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">ops / replay</text>
+        <text x="940" y="144" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">06</text>
       </g>
 <g>
-        <circle cx="1110" cy="158" r="19" fill="#9DC8FF" opacity="0">
-          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="16s" repeatCount="indefinite"/>
+        <circle cx="1110" cy="158" r="19" fill="#9BC3F0" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0.04;0" keyTimes="0;0.015;0.08;1" dur="24s" begin="24s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="1110" cy="158" r="10" fill="#0B0D12" stroke="#343B46" stroke-width="1"/>
-        <circle cx="1110" cy="158" r="3.3" fill="#9DC8FF"/>
-        <text x="1110" y="122" text-anchor="middle" fill="#F5F1E8" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">EVAL</text>
-        <text x="1110" y="138" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">score</text>
-        <text x="1110" y="192" text-anchor="middle" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">07</text>
+        <circle cx="1110" cy="158" r="10" fill="#0B0D11" stroke="#333A43" stroke-width="1"/>
+        <circle cx="1110" cy="158" r="3.3" fill="#9BC3F0"/>
+        <text x="1110" y="122" text-anchor="middle" fill="#F3EFE6" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="1.1">EVAL</text>
+        <text x="1110" y="138" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="0.6">score</text>
+        <text x="1110" y="192" text-anchor="middle" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">07</text>
       </g>
   <g>
-    <circle r="14" fill="#F2A36B" opacity="0.16" filter="url(#flowblur8)">
-      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.2;0.2;0" keyTimes="0;0.04;0.94;1" dur="16s" repeatCount="indefinite"/>
+    <circle r="14" fill="#E79A63" opacity="0.16" filter="url(#flowblur8)">
+      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+      <animate attributeName="opacity" values="0;0.2;0.2;0" keyTimes="0;0.03;0.92;1" dur="24s" repeatCount="indefinite"/>
     </circle>
-    <circle r="3.2" fill="#F2A36B">
-      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.94;1" dur="16s" repeatCount="indefinite"/>
+    <circle r="3.2" fill="#E79A63">
+      <animateMotion path="M90 158C118.33 160.67 203.33 173.33 260 174C316.67 174.67 373.33 166.67 430 162C486.67 157.33 543.33 146.33 600 146C656.67 145.67 713.33 155.67 770 160C826.67 164.33 883.33 172.33 940 172C996.67 171.67 1081.67 160.33 1110 158" dur="24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.92;1" dur="24s" repeatCount="indefinite"/>
     </circle>
   </g>
-  <path d="M48 248H1152" stroke="#343B46" stroke-width="0.8" opacity="0.35"/>
-  <text x="48" y="272" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2">REQUEST → RUNTIME → CONTEXT → MODEL / TOOLS → PERMISSION → TRACE → EVAL</text>
-  <text x="1152" y="272" text-anchor="end" fill="#7E8792" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2">STATE / COST / FAILURE / REPLAY</text>
+  <path d="M48 248H1152" stroke="#333A43" stroke-width="0.8" opacity="0.35"/>
+  <text x="48" y="272" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2">REQUEST → RUNTIME → CONTEXT → MODEL / TOOLS → PERMISSION → TRACE → EVAL</text>
+  <text x="1152" y="272" text-anchor="end" fill="#79828C" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2">STATE / COST / FAILURE / REPLAY</text>
 </svg>
