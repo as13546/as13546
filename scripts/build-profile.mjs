@@ -3,24 +3,28 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const OUT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "assets");
-const SANS = "'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif";
+const SANS = "'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif";
 const MONO = "ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace";
+const HERO_OBJECT = fs
+  .readFileSync(path.join(OUT, "hero-object.png"))
+  .toString("base64");
 
 const themes = {
   dark: {
-    bg: "#05070A",
-    bg2: "#0B0F14",
-    panel: "#0B0F14",
-    panel2: "#141A21",
-    ink: "#F1EDE4",
-    soft: "#C3C0B8",
-    muted: "#7C848D",
-    line: "#20262D",
-    line2: "#343C45",
-    copper: "#D98A5B",
-    copperDeep: "#8A4C2D",
-    cold: "#8FB7D7",
-    coldDeep: "#3E5D75",
+    mode: "dark",
+    bg: "#050608",
+    bg2: "#0B0D12",
+    panel: "#0B0D12",
+    panel2: "#151922",
+    ink: "#F5F1E8",
+    soft: "#C9C4B8",
+    muted: "#7E8792",
+    line: "#1E232B",
+    line2: "#343B46",
+    copper: "#F2A36B",
+    copperDeep: "#8F4A2A",
+    cold: "#9DC8FF",
+    coldDeep: "#476A8F",
     planet0: "#252C33",
     planet1: "#0D1116",
     planet2: "#05070A",
@@ -32,19 +36,20 @@ const themes = {
     grainOpacity: "0.035",
   },
   light: {
-    bg: "#F2EEE6",
-    bg2: "#E8E2D7",
+    mode: "light",
+    bg: "#F1ECE2",
+    bg2: "#E7E0D3",
     panel: "#FBF8F0",
-    panel2: "#DED7CA",
-    ink: "#121418",
-    soft: "#454B52",
-    muted: "#6E757D",
-    line: "#D5CEC2",
-    line2: "#B8B0A3",
-    copper: "#A9572D",
-    copperDeep: "#7A3B1E",
-    cold: "#3F5A6D",
-    coldDeep: "#8AA6B8",
+    panel2: "#DDD5C7",
+    ink: "#101216",
+    soft: "#424850",
+    muted: "#6B727C",
+    line: "#D4CCBE",
+    line2: "#B8AE9E",
+    copper: "#B25B2E",
+    copperDeep: "#7F3B1E",
+    cold: "#3E6385",
+    coldDeep: "#88A9C2",
     planet0: "#2A3037",
     planet1: "#11151A",
     planet2: "#07090C",
@@ -182,7 +187,7 @@ const stars = (theme) => {
     .join("\n");
 };
 
-const hero = (theme) => {
+const legacyHero = (theme) => {
   const width = 1200;
   const height = 520;
   const cx = 980;
@@ -307,7 +312,136 @@ const hero = (theme) => {
 </svg>`;
 };
 
-const flow = (theme) => {
+const hero = (theme) => {
+  const width = 1200;
+  const height = 560;
+  const ease = "0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1";
+  const glowMin = theme.mode === "dark" ? 0.5 : 0.35;
+  const glowMax = theme.mode === "dark" ? 0.78 : 0.58;
+  const particles = [
+    [676, 108, 1.7, theme.cold, 0.34, 32, "0s", 5, -8],
+    [744, 72, 1.2, theme.copper, 0.4, 27, "-6s", -4, 6],
+    [1046, 78, 1.5, theme.cold, 0.42, 36, "-12s", 6, 5],
+    [1142, 142, 1.1, theme.copper, 0.36, 30, "-3s", -5, -6],
+    [1168, 306, 1.8, theme.cold, 0.3, 40, "-18s", -6, 4],
+    [1082, 446, 1.2, theme.copper, 0.4, 29, "-9s", 4, -5],
+    [884, 470, 1.4, theme.cold, 0.32, 34, "-15s", -5, -4],
+    [742, 396, 1.0, theme.copper, 0.38, 26, "-21s", 5, 5],
+    [650, 268, 1.2, theme.cold, 0.28, 38, "-7s", 4, -7],
+  ];
+
+  const particleMarks = particles
+    .map(
+      ([x, y, radius, color, opacity, duration, begin, dx, dy]) => `<g>
+        <circle cx="${x}" cy="${y}" r="${radius}" fill="${color}" opacity="${opacity}">
+          <animateTransform attributeName="transform" type="translate" values="0 0;${dx} ${dy};0 0;${-dx} ${-dy};0 0" keyTimes="0;0.28;0.52;0.78;1" dur="${duration}s" begin="${begin}" calcMode="spline" keySplines="${ease}" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="${opacity};${Math.min(opacity * 1.9, 0.75)};${opacity * 0.65};${opacity * 1.4};${opacity}" keyTimes="0;0.28;0.52;0.78;1" dur="${duration}s" begin="${begin}" calcMode="spline" keySplines="${ease}" repeatCount="indefinite"/>
+        </circle>
+      </g>`,
+    )
+    .join("\n");
+
+  const crossMarks = [
+    [820, 150],
+    [1118, 220],
+    [980, 414],
+  ]
+    .map(
+      ([x, y]) => `<g stroke="${theme.muted}" stroke-width="0.8" opacity="0.32">
+        <path d="M${x - 4} ${y}H${x + 4}M${x} ${y - 4}V${y + 4}"/>
+      </g>`,
+    )
+    .join("\n");
+
+  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Event Horizon — coding agent execution layer</title>
+  <desc id="description">A black glass torus knot with amber and ice-blue rim light, orbital signal paths, and large type reading EVENT HORIZON.</desc>
+  ${defs(theme, width, height, "hero")}
+  <defs>
+    <radialGradient id="heroobjectglow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="${theme.mode === "dark" ? theme.copper : theme.panel}" stop-opacity="${theme.mode === "dark" ? "0.22" : "0.9"}"/>
+      <stop offset="0.55" stop-color="${theme.mode === "dark" ? theme.cold : theme.paper}" stop-opacity="${theme.mode === "dark" ? "0.05" : "0.4"}"/>
+      <stop offset="1" stop-color="${theme.bg}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="herocoolglow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="${theme.cold}" stop-opacity="${theme.mode === "dark" ? "0.14" : "0.18"}"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroorbit" x1="500" y1="260" x2="1360" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.copper}" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="${theme.copper}" stop-opacity="0.8"/>
+      <stop offset="0.7" stop-color="${theme.cold}" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="heroleftfade" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${theme.bg}" stop-opacity="0.96"/>
+      <stop offset="0.48" stop-color="${theme.bg}" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="${theme.bg}" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="herovignette" cx="50%" cy="45%" r="75%">
+      <stop stop-color="${theme.bg}" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="${theme.bg}" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="${theme.bg}" stop-opacity="0.62"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#heroframe)">
+    <rect width="${width}" height="${height}" fill="url(#herobg)"/>
+    <rect width="${width}" height="${height}" fill="url(#herogrid)" opacity="${theme.mode === "dark" ? "0.2" : "0.26"}"/>
+    <rect x="860" y="0" width="140" height="${height}" fill="url(#herobeam)" opacity="${theme.mode === "dark" ? "0.12" : "0.05"}"/>
+    <ellipse cx="940" cy="252" rx="430" ry="310" fill="url(#heroobjectglow)" class="motion">
+      <animate attributeName="opacity" values="${glowMin};${glowMax};${glowMin + 0.06};${glowMax - 0.04};${glowMin}" keyTimes="0;0.25;0.5;0.75;1" dur="20s" calcMode="spline" keySplines="${ease}" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1030" cy="220" rx="330" ry="250" fill="url(#herocoolglow)" class="motion">
+      <animate attributeName="opacity" values="0.6;0.9;0.7;0.85;0.6" keyTimes="0;0.3;0.55;0.8;1" dur="26s" calcMode="spline" keySplines="${ease}" repeatCount="indefinite"/>
+    </ellipse>
+    <g class="motion">
+      <g transform="rotate(-18 930 260)">
+        <ellipse cx="930" cy="260" rx="430" ry="118" stroke="url(#heroorbit)" stroke-width="1.1" opacity="0.38"/>
+        <ellipse cx="930" cy="260" rx="470" ry="135" stroke="${theme.line2}" stroke-width="0.7" opacity="0.2" stroke-dasharray="2 12"/>
+        <circle r="2.2" fill="${theme.copper}">
+          <animateMotion path="M930 142A430 118 0 1 1 929.9 378A430 118 0 1 1 930 142" dur="38s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.88;1" dur="38s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="1.6" fill="${theme.cold}">
+          <animateMotion path="M930 125A470 135 0 1 0 929.9 395A470 135 0 1 0 930 125" dur="46s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.7;0.7;0" keyTimes="0;0.1;0.86;1" dur="46s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+    <g class="motion">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0;0 6;0 0" keyTimes="0;0.26;0.52;0.78;1" dur="28s" calcMode="spline" keySplines="${ease}" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-0.5 930 260;0.18 930 260;-0.18 930 260;-0.5 930 260" keyTimes="0;0.34;0.68;1" dur="36s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+          <image x="500" y="-60" width="900" height="643" href="data:image/png;base64,${HERO_OBJECT}" opacity="0.97"/>
+        </g>
+      </g>
+    </g>
+    <g class="motion">${particleMarks}</g>
+    ${crossMarks}
+    <rect width="720" height="${height}" fill="url(#heroleftfade)"/>
+    <rect width="${width}" height="${height}" fill="url(#herovignette)"/>
+    <rect x="64" y="44" width="8" height="8" fill="${theme.copper}"/>
+    <text x="84" y="58" fill="${theme.copper}" font-family="${MONO}" font-size="11" letter-spacing="2.2">EXECUTION LAYER / AGENT SYSTEMS</text>
+    <text x="84" y="82" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.4">SIGNAL / 01 · 2026 Q4</text>
+    <rect x="684" y="40" width="452" height="28" rx="14" fill="${theme.mode === "dark" ? theme.bg : theme.panel}" opacity="${theme.mode === "dark" ? "0.62" : "0.86"}" stroke="${theme.line}" stroke-width="0.6"/>
+    <text x="1136" y="58" text-anchor="end" fill="${theme.soft}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">RUNTIME / OBSERVABILITY / CONTEXT / HARNESS</text>
+    <text x="60" y="246" fill="url(#herotitle)" font-family="${SANS}" font-size="118" font-weight="700" letter-spacing="-5.5">EVENT</text>
+    <text x="60" y="362" fill="url(#herotitle)" font-family="${SANS}" font-size="118" font-weight="700" letter-spacing="-5.5">HORIZON</text>
+    <path d="M64 392H196" stroke="${theme.copper}" stroke-width="1.3"/>
+    <text x="64" y="428" fill="${theme.soft}" font-family="${SANS}" font-size="18" letter-spacing="0.3">构建编码智能体的执行层</text>
+    <text x="64" y="456" fill="${theme.muted}" font-family="${SANS}" font-size="14" letter-spacing="0.2">把请求、上下文、工具调用、权限与成本放进同一条事件流</text>
+    <path d="M64 492H1136" stroke="${theme.line2}" stroke-width="0.8" opacity="0.5"/>
+    <text x="64" y="518" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">GUANGZHOU / CN</text>
+    <text x="236" y="518" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">23.1291°N 113.2644°E</text>
+    <text x="1136" y="518" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5">LOCAL-FIRST / LONG-RUNNING</text>
+  </g>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" stroke="${theme.line}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" fill="${theme.grain}" filter="url(#herograin)" opacity="${theme.grainOpacity}"/>
+</svg>`;
+};
+
+const legacyFlow = (theme) => {
   const width = 1200;
   const height = 260;
   const nodes = [
@@ -378,6 +512,101 @@ const tracePanel = (theme, { x, y, width, height, rotate, fill, stroke, highligh
   </g>`;
 };
 
+const flow = (theme) => {
+  const width = 1200;
+  const height = 300;
+  const stages = [
+    { label: "REQUEST", detail: "prompt / cwd", color: theme.copper },
+    { label: "RUNTIME", detail: "stream-json", color: theme.muted },
+    { label: "CONTEXT", detail: "budget", color: theme.muted },
+    { label: "MODEL / TOOLS", detail: "tool_use", color: theme.copper },
+    { label: "PERMISSION", detail: "scope", color: theme.muted },
+    { label: "TRACE", detail: "ops / replay", color: theme.cold },
+    { label: "EVAL", detail: "score", color: theme.cold },
+  ];
+  const wave = [0, 16, 4, -12, 2, 14, 0];
+  const points = stages.map((_, index) => ({
+    x: 90 + index * 170,
+    y: 158 + wave[index],
+  }));
+
+  const smoothPath = (nodes) => {
+    let d = `M${nodes[0].x} ${nodes[0].y}`;
+    for (let index = 0; index < nodes.length - 1; index += 1) {
+      const p0 = nodes[index - 1] || nodes[index];
+      const p1 = nodes[index];
+      const p2 = nodes[index + 1];
+      const p3 = nodes[index + 2] || p2;
+      const cp1x = p1.x + (p2.x - p0.x) / 6;
+      const cp1y = p1.y + (p2.y - p0.y) / 6;
+      const cp2x = p2.x - (p3.x - p1.x) / 6;
+      const cp2y = p2.y - (p3.y - p1.y) / 6;
+      d += `C${cp1x.toFixed(2)} ${cp1y.toFixed(2)} ${cp2x.toFixed(2)} ${cp2y.toFixed(2)} ${p2.x} ${p2.y}`;
+    }
+    return d;
+  };
+
+  const path = smoothPath(points);
+  const nodes = points
+    .map((point, index) => {
+      const above = index % 2 === 0;
+      const labelY = above ? point.y - 36 : point.y + 42;
+      const detailY = above ? point.y - 20 : point.y + 58;
+      const indexY = above ? point.y + 34 : point.y - 28;
+      const begin = (index / (points.length - 1)) * 16;
+      return `<g>
+        <circle cx="${point.x}" cy="${point.y}" r="19" fill="${stages[index].color}" opacity="0">
+          <animate attributeName="opacity" values="0;0.2;0.05;0" keyTimes="0;0.025;0.14;1" dur="16s" begin="${begin}s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="${point.x}" cy="${point.y}" r="10" fill="${theme.panel}" stroke="${theme.line2}" stroke-width="1"/>
+        <circle cx="${point.x}" cy="${point.y}" r="3.3" fill="${stages[index].color}"/>
+        <text x="${point.x}" y="${labelY}" text-anchor="middle" fill="${theme.ink}" font-family="${MONO}" font-size="12.5" letter-spacing="1.1">${escapeXml(stages[index].label)}</text>
+        <text x="${point.x}" y="${detailY}" text-anchor="middle" fill="${theme.muted}" font-family="${MONO}" font-size="10" letter-spacing="0.6">${escapeXml(stages[index].detail)}</text>
+        <text x="${point.x}" y="${indexY}" text-anchor="middle" fill="${theme.muted}" font-family="${MONO}" font-size="8.5" letter-spacing="1">0${index + 1}</text>
+      </g>`;
+    })
+    .join("\n");
+
+  return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seven-stage execution path from request to evaluation">
+  ${defs(theme, width, height, "flow")}
+  <defs>
+    <linearGradient id="flowtrail" x1="-300" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="${theme.copper}" stop-opacity="0"/>
+      <stop offset="0.46" stop-color="${theme.copper}" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="${theme.copper}" stop-opacity="0.95"/>
+      <stop offset="0.56" stop-color="${theme.cold}" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="${theme.cold}" stop-opacity="0"/>
+      <animate attributeName="x1" values="-300;1200" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1500" dur="16s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="24" fill="url(#flowpanel)" stroke="${theme.line}"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="24" fill="url(#flowgrid)" opacity="0.2"/>
+  <ellipse cx="600" cy="158" rx="520" ry="86" fill="${theme.copper}" opacity="0.035">
+    <animate attributeName="opacity" values="0.03;0.06;0.04;0.055;0.03" keyTimes="0;0.25;0.5;0.75;1" dur="14s" repeatCount="indefinite"/>
+  </ellipse>
+  <text x="48" y="43" fill="${theme.copper}" font-family="${MONO}" font-size="11" letter-spacing="2">ONE RUN / EVENT PATH</text>
+  <text x="1152" y="43" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.3">07 STAGES / ONE TRACE</text>
+  <path d="${path}" stroke="${theme.line2}" stroke-width="1" opacity="0.35"/>
+  <path d="${path}" stroke="${theme.line2}" stroke-width="0.8" stroke-dasharray="1 9" opacity="0.22"/>
+  <path d="${path}" stroke="url(#flowtrail)" stroke-width="1.7" opacity="0.92"/>
+  ${nodes}
+  <g>
+    <circle r="14" fill="${theme.copper}" opacity="0.16" filter="url(#flowblur8)">
+      <animateMotion path="${path}" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.2;0.2;0" keyTimes="0;0.04;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="${theme.copper}">
+      <animateMotion path="${path}" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <path d="M48 248H1152" stroke="${theme.line2}" stroke-width="0.8" opacity="0.35"/>
+  <text x="48" y="272" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.2">REQUEST → RUNTIME → CONTEXT → MODEL / TOOLS → PERMISSION → TRACE → EVAL</text>
+  <text x="1152" y="272" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9.5" letter-spacing="1.2">STATE / COST / FAILURE / REPLAY</text>
+</svg>`;
+};
+
 const workbench = (theme) => {
   const width = 1200;
   const height = 300;
@@ -385,7 +614,9 @@ const workbench = (theme) => {
   ${defs(theme, width, height, "work")}
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" fill="url(#workpanel)" stroke="${theme.line}"/>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="28" fill="url(#workgrid)" opacity="0.2"/>
-  <ellipse cx="930" cy="160" rx="240" ry="110" fill="${theme.copper}" opacity="0.08" filter="url(#workblur18)"/>
+  <ellipse cx="930" cy="160" rx="240" ry="110" fill="${theme.copper}" opacity="0.08" filter="url(#workblur18)">
+    <animate attributeName="opacity" values="0.06;0.1;0.07;0.09;0.06" keyTimes="0;0.25;0.5;0.75;1" dur="18s" repeatCount="indefinite"/>
+  </ellipse>
   <rect x="930" y="38" width="1" height="224" fill="url(#workbeam)" opacity="0.55"/>
   <text x="56" y="54" fill="${theme.copper}" font-family="${MONO}" font-size="10.5" letter-spacing="2">01 / SELECTED SYSTEM</text>
   <text x="56" y="116" fill="${theme.ink}" font-family="${SANS}" font-size="52" font-weight="700" letter-spacing="-1.8">AGENT WORKBENCH</text>
@@ -399,14 +630,27 @@ const workbench = (theme) => {
   <text x="258" y="242" fill="${theme.soft}" font-family="${MONO}" font-size="10" letter-spacing="1">AUTH / 403</text>
   <text x="56" y="276" fill="${theme.copper}" font-family="${MONO}" font-size="10" letter-spacing="1.2">OPEN REPOSITORY ↗</text>
   <text x="1136" y="58" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.2">LIVE / TRACE / COST</text>
-  ${tracePanel(theme, { x: 760, y: 168, width: 360, height: 58, rotate: -6, fill: theme.panel2, stroke: theme.line2, highlight: "03" })}
-  ${tracePanel(theme, { x: 740, y: 124, width: 380, height: 60, rotate: -6, fill: theme.panel, stroke: theme.line2, highlight: "02" })}
-  ${tracePanel(theme, { x: 720, y: 80, width: 400, height: 62, rotate: -6, fill: theme.panel, stroke: theme.copper, highlight: "01" })}
-  <g transform="rotate(-6 920 111)" class="motion">
-    <circle r="5" fill="${theme.copper}" opacity="0.2" filter="url(#workblur8)"/>
-    <circle r="2.4" fill="${theme.copper}"/>
-    <animateMotion path="M760 111H1080" dur="12s" repeatCount="indefinite" keyPoints="0;0.92;1;1" keyTimes="0;0.72;0.78;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
-    <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.06;0.72;0.78;1" dur="12s" repeatCount="indefinite"/>
+  <g class="motion">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 2;0 0" keyTimes="0;0.25;0.5;0.75;1" dur="22s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+    ${tracePanel(theme, { x: 760, y: 168, width: 360, height: 58, rotate: -6, fill: theme.panel2, stroke: theme.line2, highlight: "03" })}
+    ${tracePanel(theme, { x: 740, y: 124, width: 380, height: 60, rotate: -6, fill: theme.panel, stroke: theme.line2, highlight: "02" })}
+    ${tracePanel(theme, { x: 720, y: 80, width: 400, height: 62, rotate: -6, fill: theme.panel, stroke: theme.copper, highlight: "01" })}
+  </g>
+  <g transform="rotate(-6 920 111)">
+    <g class="motion">
+      <circle r="5" fill="${theme.copper}" opacity="0.2" filter="url(#workblur8)"/>
+      <circle r="2.4" fill="${theme.copper}"/>
+      <animateMotion path="M760 111H1080" dur="12s" repeatCount="indefinite" keyPoints="0;0.92;1;1" keyTimes="0;0.72;0.78;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.06;0.72;0.78;1" dur="12s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <g transform="rotate(-6 920 154)">
+    <g class="motion">
+      <circle r="4.5" fill="${theme.cold}" opacity="0.16" filter="url(#workblur8)"/>
+      <circle r="2.1" fill="${theme.cold}"/>
+      <animateMotion path="M780 154H1060" dur="17s" repeatCount="indefinite" keyPoints="0;0.9;1;1" keyTimes="0;0.78;0.84;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" values="0;0.8;0.8;0;0" keyTimes="0;0.07;0.78;0.84;1" dur="17s" repeatCount="indefinite"/>
+    </g>
   </g>
   <circle cx="1122" cy="248" r="3" fill="${theme.cold}"/>
   <text x="1108" y="252" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1">SESSION / REPLAY</text>
@@ -425,21 +669,32 @@ const notes = (theme) => {
   <text x="56" y="136" fill="${theme.soft}" font-family="${SANS}" font-size="14">工程判断、失败路径与可复用结论</text>
   <text x="56" y="184" fill="${theme.muted}" font-family="${MONO}" font-size="10.5" letter-spacing="1.1">GMEEK / GITHUB PAGES / MARKDOWN</text>
   <text x="1136" y="30" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1.2">ARCHIVE / 02</text>
-  <g transform="rotate(-8 920 110)">
-    <rect x="806" y="46" width="270" height="132" rx="12" fill="${theme.paper}" opacity="0.48" stroke="${theme.paperLine}"/>
+  <ellipse cx="930" cy="110" rx="210" ry="96" fill="${theme.copper}" opacity="0.03">
+    <animate attributeName="opacity" values="0.02;0.035;0.025;0.03;0.02" keyTimes="0;0.25;0.5;0.75;1" dur="16s" repeatCount="indefinite"/>
+  </ellipse>
+  <g class="motion">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 2;0 0" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 930 110;0.22 930 110;0 930 110;-0.18 930 110;0 930 110" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      <g transform="rotate(-8 920 110)">
+        <rect x="806" y="46" width="270" height="132" rx="12" fill="${theme.paper}" opacity="0.48" stroke="${theme.paperLine}"/>
+      </g>
+      <g transform="rotate(4 940 108)">
+        <rect x="824" y="38" width="270" height="134" rx="12" fill="${theme.paper}" opacity="0.72" stroke="${theme.paperLine}"/>
+      </g>
+      <g transform="rotate(-3 930 110)" filter="url(#notesshadow)">
+        <rect x="812" y="42" width="280" height="138" rx="12" fill="${theme.paper}" stroke="${theme.paperLine}"/>
+        <circle cx="982" cy="92" r="28" fill="${theme.planet2}" stroke="${theme.copper}" stroke-width="1.8"/>
+        <path d="M958 104A28 28 0 0 1 976 65" stroke="${theme.cold}" stroke-width="1.1" opacity="0.8"/>
+        <path d="M842 142H1012M842 154H968M842 166H988" stroke="${theme.paperLine}" stroke-width="2"/>
+        <rect x="1052" y="42" width="12" height="48" fill="${theme.copper}"/>
+        <text x="836" y="66" fill="${theme.paperInk}" font-family="${MONO}" font-size="8" letter-spacing="1.2">NOTE / 02</text>
+      </g>
+    </g>
   </g>
-  <g transform="rotate(4 940 108)">
-    <rect x="824" y="38" width="270" height="134" rx="12" fill="${theme.paper}" opacity="0.72" stroke="${theme.paperLine}"/>
-  </g>
-  <g transform="rotate(-3 930 110)" filter="url(#notesshadow)">
-    <rect x="812" y="42" width="280" height="138" rx="12" fill="${theme.paper}" stroke="${theme.paperLine}"/>
-    <circle cx="982" cy="92" r="28" fill="${theme.planet2}" stroke="${theme.copper}" stroke-width="1.8"/>
-    <path d="M958 104A28 28 0 0 1 976 65" stroke="${theme.cold}" stroke-width="1.1" opacity="0.8"/>
-    <path d="M842 142H1012M842 154H968M842 166H988" stroke="${theme.paperLine}" stroke-width="2"/>
-    <rect x="1052" y="42" width="12" height="48" fill="${theme.copper}"/>
-    <text x="836" y="66" fill="${theme.paperInk}" font-family="${MONO}" font-size="8" letter-spacing="1.2">NOTE / 02</text>
-  </g>
-  <circle cx="1124" cy="160" r="3" fill="${theme.cold}"/>
+  <circle cx="1124" cy="160" r="3" fill="${theme.cold}">
+    <animate attributeName="opacity" values="0.35;0.8;0.35" dur="12s" repeatCount="indefinite"/>
+  </circle>
   <text x="1136" y="204" text-anchor="end" fill="${theme.muted}" font-family="${MONO}" font-size="9" letter-spacing="1">METHOD / FAILURE / DECISION</text>
 </svg>`;
 };
