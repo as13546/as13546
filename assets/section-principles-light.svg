@@ -1,0 +1,7 @@
+<svg width="900" height="66" viewBox="0 0 900 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="WORKING PRINCIPLES">
+  <text x="1" y="43" fill="#526E00" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.8">04</text>
+  <text x="38" y="46" fill="#090B08" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="27" font-weight="700" letter-spacing="3.7">WORKING PRINCIPLES</text>
+  <path d="M418 29H770" stroke="#A6AA97"/>
+  <path d="M770 29L759 21M770 29L759 37" stroke="#A6AA97"/>
+  <text x="896" y="43" text-anchor="end" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" letter-spacing="1.3">DEFAULTS / TRADE-OFFS</text>
+</svg>

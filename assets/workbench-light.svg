@@ -1,79 +1,95 @@
-<svg width="900" height="196" viewBox="0 0 900 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-01">
+<svg width="900" height="242" viewBox="0 0 900 242" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-01">
   <title id="title-01">AGENT WORKBENCH</title>
-  <desc>Project interface card for AGENT WORKBENCH.</desc>
+  <desc>Project panel for AGENT WORKBENCH.</desc>
   
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="196" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F1F7FA"/>
-      <stop offset="1" stop-color="#E5EFF5"/>
+    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F2E9"/>
+      <stop offset="1" stop-color="#EAE7DA"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(950 214) rotate(90) scale(245)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#087F9F" stop-opacity="0.18"/>
-      <stop offset="0.48" stop-color="#255FC8" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#E5EFF5" stop-opacity="0"/>
+    <linearGradient id="titleFill" x1="44" y1="150" x2="450" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090B08"/>
+      <stop offset="1" stop-color="#364038"/>
+    </linearGradient>
+    <linearGradient id="plateFill" x1="558" y1="120" x2="802" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9D5C5"/>
+      <stop offset="1" stop-color="#FCFBF5"/>
+    </linearGradient>
+    <linearGradient id="beamFill" x1="680" y1="394" x2="680" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#526E00" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#526E00" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#526E00" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(680 258) scale(235 190)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7D477" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#B7D477" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#EAE7DA" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="arc" x1="780" y1="348" x2="1108" y2="86" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#087F9F" stop-opacity="0"/>
-      <stop offset="0.38" stop-color="#087F9F" stop-opacity="0.9"/>
-      <stop offset="0.78" stop-color="#255FC8" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#255FC8" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#DCE8EF" stroke-width="1"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#DFDCCE" stroke-width="0.8"/>
     </pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="softShadow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
     </filter>
     <clipPath id="frame">
-      <path d="M23 1H877L899 23V173L877 195H23L1 173V23Z"/>
+      <path d="M19 1H881L899 19V223L881 241H19L1 223V19Z"/>
     </clipPath>
     <style>
+      @keyframes drift {
+        0%, 100% { transform: translateY(0); }
+        52% { transform: translateY(2.4px); }
+      }
+      .drift {
+        animation: drift 18s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
       @media (prefers-reduced-motion: reduce) {
         .motion { display: none; }
+        .drift { animation: none; }
       }
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="900" height="196" fill="#FFFFFF"/>
-    <rect width="900" height="196" fill="url(#grid)" opacity="0.38"/>
-    <path d="M40 45V151" stroke="#B96628" stroke-width="1.6"/>
-    <text x="58" y="49" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2.4">01</text>
-    <text x="40" y="112" fill="#071723" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="1.1">AGENT WORKBENCH</text>
-    <text x="40" y="145" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.2">OBSERVABILITY SURFACE</text>
-    <path d="M40 169H860" stroke="#C5D7E2"/>
+    <rect width="900" height="242" fill="#FCFBF5"/>
+    <rect width="900" height="242" fill="url(#grid)" opacity="0.34"/>
+    <path d="M32 41V154" stroke="#526E00" stroke-width="1.2"/>
+    <text x="46" y="44" fill="#526E00" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">01</text>
+    <text x="32" y="106" fill="#090B08" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="0.2">AGENT WORKBENCH</text>
+    <text x="32" y="132" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">OBSERVABILITY SURFACE</text>
+    <path d="M32 196H868" stroke="#D1CEBF"/>
+    <text x="32" y="219" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.4">LIVE TRACE / TOOL CALLS / SESSION REPLAY / COST</text>
+    <path d="M838 34L858 54M858 54H846M858 54V42" stroke="#526E00" stroke-width="1.1"/>
     
   <g>
-    <path d="M548 108H864" stroke="#A8C2D2"/>
-    <path d="M548 89V127M864 89V127" stroke="#C5D7E2"/>
-    <path d="M568 67H606M568 73H594M828 67H848M828 73H856" stroke="#C5D7E2" stroke-width="0.8"/>
-    
-    <path d="M582 108V74" stroke="#A8C2D2" stroke-width="1.2"/>
-    <circle cx="582" cy="108" r="3.4" fill="#2F4859"/>
-    <text x="582" y="126" text-anchor="middle" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">RUN</text>
-    <path d="M636 108V56" stroke="#087F9F" stroke-width="2.2"/>
-    <circle cx="636" cy="108" r="3.4" fill="#087F9F"/>
-    <text x="636" y="126" text-anchor="middle" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">TOOL</text>
-    <path d="M690 108V82" stroke="#A8C2D2" stroke-width="1.2"/>
-    <circle cx="690" cy="108" r="3.4" fill="#2F4859"/>
-    <text x="690" y="126" text-anchor="middle" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">TRACE</text>
-    <path d="M744 108V46" stroke="#A8C2D2" stroke-width="1.2"/>
-    <circle cx="744" cy="108" r="3.4" fill="#2F4859"/>
-    <text x="744" y="126" text-anchor="middle" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1">CTX</text>
-    <g class="motion">
-      <circle r="3.2" fill="#B96628">
-        <animateMotion path="M548 108H864" dur="7.5s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-    <text x="864" y="157" text-anchor="end" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">EVENT TRACE / 04 NODES</text>
+    <path d="M506 66L858 44L840 164L486 188Z" fill="#070906" stroke="#A6AA97" stroke-width="1.1"/>
+    <path d="M516 74L848 53L832 154L498 178Z" fill="#070906" stroke="#D1CEBF"/>
+    <path d="M518 89L846 68" stroke="#D1CEBF"/>
+    <circle cx="527" cy="87" r="2.1" fill="#B84D26"/>
+    <circle cx="537" cy="86" r="2.1" fill="#747E74"/>
+    <circle cx="547" cy="85" r="2.1" fill="#8AA900"/>
+    <text x="558" y="88" fill="#5B6A60" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.2">TRACE / EVENT OPS</text>
+    <path d="M533 101L525 168" stroke="#A6AA97"/>
+    <circle cx="531" cy="116" r="2.6" fill="#526E00"/>
+    <circle cx="529" cy="137" r="2.6" fill="#747E74"/>
+    <circle cx="527" cy="158" r="2.6" fill="#747E74"/>
+    <path d="M590 123L816 101" stroke="#A6AA97"/>
+    <path d="M590 123L816 101" stroke="#526E00" stroke-width="1.1" stroke-dasharray="42 12 92 16"/>
+    <circle cx="618" cy="120" r="3" fill="#526E00"/>
+    <circle cx="678" cy="115" r="3" fill="#5B6A60"/>
+    <circle cx="738" cy="109" r="3" fill="#B84D26"/>
+    <circle cx="798" cy="103" r="3" fill="#526E00"/>
+    <path d="M678 115V96M738 109V88M798 103V82" stroke="#A6AA97"/>
+    <text x="590" y="142" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="0.8">PROMPT</text>
+    <text x="665" y="142" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="0.8">TOOL</text>
+    <text x="726" y="142" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="0.8">RESULT</text>
+    <text x="790" y="142" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="0.8">COST</text>
+    <text x="816" y="168" text-anchor="end" fill="#5B6A60" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" letter-spacing="1.1">SESSION REPLAY / INCREMENTAL OPS</text>
   </g>
-    <path d="M842 28L858 44M858 44H846M858 44V32" stroke="#087F9F" stroke-width="1.2"/>
   </g>
   
-  <path d="M23 1H877L899 23V173L877 195H23L1 173V23Z" fill="none" stroke="#A8C2D2" stroke-width="1.2"/>
-  <path d="M40 14H860" stroke="#C5D7E2" stroke-width="1"/>
-  <path d="M40 182H860" stroke="#C5D7E2" stroke-width="1"/>
+  <path d="M19 1H881L899 19V223L881 241H19L1 223V19Z" fill="none" stroke="#A6AA97" stroke-width="1.1"/>
+  <path d="M34 12H866" stroke="#D1CEBF" stroke-width="0.8"/>
+  <path d="M34 230H866" stroke="#D1CEBF" stroke-width="0.8"/>
 </svg>

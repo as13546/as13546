@@ -1,204 +1,200 @@
-<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
-  <title id="title">Execution layer for coding agents</title>
-  <desc id="description">A deep-space control surface with an orbital map for runtime, tools, trace and context.</desc>
+<svg width="900" height="500" viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Coding agent execution stack</title>
+  <desc id="description">An isometric four-layer execution stack. A single signal rises from intent through context, tools and runtime into the harness.</desc>
   
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F1F7FA"/>
-      <stop offset="1" stop-color="#E5EFF5"/>
+    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F2E9"/>
+      <stop offset="1" stop-color="#EAE7DA"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(950 214) rotate(90) scale(245)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#087F9F" stop-opacity="0.18"/>
-      <stop offset="0.48" stop-color="#255FC8" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#E5EFF5" stop-opacity="0"/>
+    <linearGradient id="titleFill" x1="44" y1="150" x2="450" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090B08"/>
+      <stop offset="1" stop-color="#364038"/>
+    </linearGradient>
+    <linearGradient id="plateFill" x1="558" y1="120" x2="802" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9D5C5"/>
+      <stop offset="1" stop-color="#FCFBF5"/>
+    </linearGradient>
+    <linearGradient id="beamFill" x1="680" y1="394" x2="680" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#526E00" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#526E00" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#526E00" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(680 258) scale(235 190)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7D477" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#B7D477" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#EAE7DA" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="arc" x1="780" y1="348" x2="1108" y2="86" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#087F9F" stop-opacity="0"/>
-      <stop offset="0.38" stop-color="#087F9F" stop-opacity="0.9"/>
-      <stop offset="0.78" stop-color="#255FC8" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#255FC8" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#DCE8EF" stroke-width="1"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#DFDCCE" stroke-width="0.8"/>
     </pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="softShadow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
     </filter>
     <clipPath id="frame">
-      <path d="M23 1H1177L1199 23V407L1177 429H23L1 407V23Z"/>
+      <path d="M19 1H881L899 19V481L881 499H19L1 481V19Z"/>
     </clipPath>
     <style>
+      @keyframes drift {
+        0%, 100% { transform: translateY(0); }
+        52% { transform: translateY(2.4px); }
+      }
+      .drift {
+        animation: drift 18s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
       @media (prefers-reduced-motion: reduce) {
         .motion { display: none; }
+        .drift { animation: none; }
       }
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="430" fill="url(#surface)"/>
-    <rect width="1200" height="430" fill="url(#grid)" opacity="0.58"/>
-    <rect x="720" width="480" height="430" fill="url(#halo)"/>
-    <circle cx="305" cy="233" r="0.7" fill="#6E9DB4" opacity="0.36"/>
-<circle cx="917" cy="259" r="0.7" fill="#6E9DB4" opacity="0.22"/>
-<circle cx="146" cy="397" r="1" fill="#6E9DB4" opacity="0.37"/>
-<circle cx="505" cy="390" r="0.7" fill="#6E9DB4" opacity="0.23"/>
-<circle cx="7" cy="428" r="1.6" fill="#6E9DB4" opacity="0.33"/>
-<circle cx="636" cy="13" r="1" fill="#6E9DB4" opacity="0.30"/>
-<circle cx="177" cy="413" r="1" fill="#6E9DB4" opacity="0.42"/>
-<circle cx="801" cy="428" r="1" fill="#6E9DB4" opacity="0.19"/>
-<circle cx="541" cy="281" r="1.6" fill="#6E9DB4" opacity="0.42"/>
-<circle cx="1169" cy="201" r="1" fill="#6E9DB4" opacity="0.22"/>
-<circle cx="353" cy="69" r="1" fill="#6E9DB4" opacity="0.21"/>
-<circle cx="223" cy="128" r="1.6" fill="#6E9DB4" opacity="0.39"/>
-<circle cx="18" cy="171" r="1" fill="#6E9DB4" opacity="0.16"/>
-<circle cx="153" cy="325" r="0.7" fill="#6E9DB4" opacity="0.27"/>
-<circle cx="695" cy="248" r="0.7" fill="#6E9DB4" opacity="0.15"/>
-<circle cx="1055" cy="245" r="1.6" fill="#6E9DB4" opacity="0.30"/>
-<circle cx="980" cy="209" r="1" fill="#6E9DB4" opacity="0.36"/>
-<circle cx="254" cy="140" r="1.6" fill="#6E9DB4" opacity="0.24"/>
-<circle cx="1031" cy="399" r="1" fill="#6E9DB4" opacity="0.24"/>
-<circle cx="352" cy="416" r="0.7" fill="#6E9DB4" opacity="0.41"/>
-<circle cx="670" cy="270" r="0.7" fill="#6E9DB4" opacity="0.21"/>
-<circle cx="200" cy="33" r="1.6" fill="#6E9DB4" opacity="0.15"/>
-<circle cx="638" cy="169" r="0.7" fill="#6E9DB4" opacity="0.30"/>
-<circle cx="518" cy="150" r="1.6" fill="#6E9DB4" opacity="0.28"/>
-<circle cx="375" cy="104" r="0.7" fill="#6E9DB4" opacity="0.40"/>
-<circle cx="162" cy="359" r="0.7" fill="#6E9DB4" opacity="0.22"/>
-<circle cx="65" cy="101" r="1.6" fill="#6E9DB4" opacity="0.24"/>
-<circle cx="851" cy="188" r="1" fill="#6E9DB4" opacity="0.16"/>
-<circle cx="204" cy="190" r="0.7" fill="#6E9DB4" opacity="0.29"/>
-<circle cx="424" cy="16" r="0.7" fill="#6E9DB4" opacity="0.40"/>
-<circle cx="1078" cy="19" r="1.6" fill="#6E9DB4" opacity="0.45"/>
-<circle cx="455" cy="303" r="1.6" fill="#6E9DB4" opacity="0.31"/>
-<circle cx="701" cy="173" r="0.7" fill="#6E9DB4" opacity="0.27"/>
-<circle cx="597" cy="275" r="1" fill="#6E9DB4" opacity="0.45"/>
-<circle cx="237" cy="8" r="0.7" fill="#6E9DB4" opacity="0.23"/>
-<circle cx="949" cy="166" r="0.7" fill="#6E9DB4" opacity="0.23"/>
-<circle cx="824" cy="357" r="1" fill="#6E9DB4" opacity="0.34"/>
-<circle cx="889" cy="139" r="0.7" fill="#6E9DB4" opacity="0.38"/>
-<circle cx="383" cy="71" r="1" fill="#6E9DB4" opacity="0.35"/>
-<circle cx="1179" cy="151" r="0.7" fill="#6E9DB4" opacity="0.33"/>
-<circle cx="996" cy="369" r="1.6" fill="#6E9DB4" opacity="0.16"/>
-<circle cx="614" cy="385" r="1" fill="#6E9DB4" opacity="0.45"/>
-<circle cx="34" cy="83" r="1" fill="#6E9DB4" opacity="0.32"/>
-<circle cx="904" cy="41" r="0.7" fill="#6E9DB4" opacity="0.43"/>
-<circle cx="76" cy="230" r="0.7" fill="#6E9DB4" opacity="0.24"/>
-<circle cx="636" cy="107" r="1" fill="#6E9DB4" opacity="0.19"/>
-<circle cx="890" cy="368" r="0.7" fill="#6E9DB4" opacity="0.35"/>
-<circle cx="594" cy="10" r="0.7" fill="#6E9DB4" opacity="0.14"/>
-<circle cx="906" cy="281" r="1" fill="#6E9DB4" opacity="0.21"/>
-<circle cx="541" cy="235" r="0.7" fill="#6E9DB4" opacity="0.38"/>
-<circle cx="114" cy="357" r="1" fill="#6E9DB4" opacity="0.35"/>
-<circle cx="571" cy="237" r="0.7" fill="#6E9DB4" opacity="0.37"/>
-<circle cx="1159" cy="347" r="1.6" fill="#6E9DB4" opacity="0.35"/>
-<circle cx="374" cy="422" r="1" fill="#6E9DB4" opacity="0.43"/>
-<circle cx="824" cy="32" r="1" fill="#6E9DB4" opacity="0.29"/>
-<circle cx="1081" cy="57" r="1" fill="#6E9DB4" opacity="0.17"/>
+    <rect width="900" height="500" fill="url(#surface)"/>
+    <rect width="900" height="500" fill="url(#grid)" opacity="0.5"/>
+    <rect x="360" width="540" height="500" fill="url(#halo)"/>
+    <circle cx="241" cy="315" r="0.7" fill="#6D7769" opacity="0.24"/>
+<circle cx="631" cy="266" r="0.7" fill="#6D7769" opacity="0.23"/>
+<circle cx="658" cy="137" r="0.7" fill="#6D7769" opacity="0.21"/>
+<circle cx="624" cy="346" r="1.4" fill="#6D7769" opacity="0.12"/>
+<circle cx="378" cy="224" r="0.7" fill="#6D7769" opacity="0.13"/>
+<circle cx="797" cy="100" r="0.7" fill="#6D7769" opacity="0.12"/>
+<circle cx="681" cy="365" r="0.7" fill="#6D7769" opacity="0.14"/>
+<circle cx="604" cy="144" r="0.7" fill="#6D7769" opacity="0.28"/>
+<circle cx="293" cy="276" r="1.4" fill="#6D7769" opacity="0.13"/>
+<circle cx="635" cy="155" r="0.7" fill="#6D7769" opacity="0.24"/>
+<circle cx="21" cy="361" r="0.7" fill="#6D7769" opacity="0.08"/>
+<circle cx="188" cy="35" r="0.7" fill="#6D7769" opacity="0.08"/>
+<circle cx="15" cy="354" r="0.7" fill="#6D7769" opacity="0.20"/>
+<circle cx="78" cy="127" r="0.7" fill="#6D7769" opacity="0.24"/>
+<circle cx="475" cy="132" r="0.7" fill="#6D7769" opacity="0.09"/>
+<circle cx="777" cy="86" r="0.7" fill="#6D7769" opacity="0.16"/>
+<circle cx="371" cy="355" r="0.7" fill="#6D7769" opacity="0.26"/>
+<circle cx="380" cy="316" r="0.7" fill="#6D7769" opacity="0.22"/>
+<circle cx="507" cy="204" r="0.7" fill="#6D7769" opacity="0.28"/>
+<circle cx="509" cy="107" r="0.7" fill="#6D7769" opacity="0.22"/>
+<circle cx="115" cy="22" r="0.7" fill="#6D7769" opacity="0.22"/>
+<circle cx="344" cy="290" r="0.7" fill="#6D7769" opacity="0.24"/>
+<circle cx="474" cy="274" r="1.4" fill="#6D7769" opacity="0.20"/>
+<circle cx="386" cy="257" r="0.7" fill="#6D7769" opacity="0.22"/>
+<circle cx="266" cy="332" r="0.7" fill="#6D7769" opacity="0.14"/>
+<circle cx="653" cy="272" r="0.7" fill="#6D7769" opacity="0.18"/>
+<circle cx="661" cy="215" r="0.7" fill="#6D7769" opacity="0.15"/>
+<circle cx="507" cy="98" r="0.7" fill="#6D7769" opacity="0.11"/>
+    <g opacity="0.42">
+      <path d="M430 492L550 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M484 492L578.08 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M538 492L606.16 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M592 492L634.24 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M646 492L662.32 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M700 492L690.4 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M754 492L718.48 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M808 492L746.56 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M862 492L774.64 394" stroke="#DFDCCE" stroke-width="0.8"/>
+<path d="M916 492L802.72 394" stroke="#DFDCCE" stroke-width="0.8"/>
+      <ellipse cx="680" cy="432" rx="176" ry="30" stroke="#DFDCCE"/>
+      <ellipse cx="680" cy="432" rx="132" ry="22" stroke="#DFDCCE"/>
+      <ellipse cx="680" cy="430" rx="150" ry="24" fill="#394032" opacity="0.2" filter="url(#softShadow)"/>
+    </g>
 
-    <path d="M52 58H422" stroke="#A8C2D2"/>
-    <path d="M52 58V48M422 58V48" stroke="#A8C2D2"/>
-    <text x="52" y="43" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="3.4">CODING AGENT INFRASTRUCTURE</text>
+    <path d="M44 48H286" stroke="#A6AA97" stroke-width="0.8"/>
+    <path d="M44 48V38M286 48V38" stroke="#A6AA97" stroke-width="0.8"/>
+    <text x="44" y="33" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.6">AGENT SYSTEMS / EXECUTION LAYER</text>
+    <circle cx="726" cy="43" r="2.8" fill="#526E00"/>
+    <text x="856" y="47" text-anchor="end" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2">LOCAL-FIRST / GZ</text>
 
-    <circle cx="496" cy="42" r="3.5" fill="#087C54">
-      <animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="700" y="47" text-anchor="end" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2.5">ONLINE / GZ / UTC+8</text>
+    <path d="M28 128V308" stroke="#526E00" stroke-width="1.4"/>
+    <text x="44" y="138" fill="#526E00" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.8">SYSTEM / EXECUTION CORE</text>
+    <text x="44" y="218" fill="url(#titleFill)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="0.5">EXECUTION</text>
+    <text x="44" y="292" fill="url(#titleFill)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="0.5">LAYER</text>
+    <text x="45" y="330" fill="#364038" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="3.2">FOR CODING AGENTS</text>
+    <path d="M44 356H430" stroke="#A6AA97"/>
+    <text x="44" y="382" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.8" letter-spacing="1.7">RUNTIME / OBSERVABILITY / CONTEXT / HARNESS</text>
+    <text x="44" y="468" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.7">23.1291 N / 113.2644 E</text>
+    <text x="856" y="468" text-anchor="end" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.7">STACK / FOUR LAYERS</text>
 
-    <path d="M52 126V292" stroke="#B96628" stroke-width="2"/>
-    <text x="70" y="144" fill="#B96628" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="3.2">01 / EXECUTION CORE</text>
-    <text x="52" y="205" fill="#071723" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="1.5">EXECUTION</text>
-    <text x="52" y="285" fill="#071723" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="1.5">LAYER</text>
-    <path d="M52 314H672" stroke="#A8C2D2"/>
-    <text x="52" y="347" fill="#2F4859" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" letter-spacing="2.8">RUNTIME  ·  TOOLS  ·  TRACE  ·  CONTEXT</text>
-    <text x="52" y="408" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2.2">23.1291 N  /  113.2644 E</text>
-    <text x="1148" y="408" text-anchor="end" fill="#6B8191" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2.2">FRONTIER AGENT SYSTEMS</text>
+    <g class="drift">
+      <path d="M680 104V410" stroke="url(#beamFill)"/>
+      <path d="M680 104V410" stroke="#A6AA97" stroke-width="0.7" stroke-dasharray="1 8"/>
+      <circle cx="680" cy="104" r="25" stroke="#A6AA97" stroke-dasharray="2 5"/>
+      <path d="M680 88L695 104L680 120L665 104Z" fill="#EAE7DA" stroke="#526E00" stroke-width="1.2"/>
+      <circle cx="680" cy="104" r="3.1" fill="#526E00"/>
+      <text x="680" y="70" text-anchor="middle" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="2">HARNESS</text>
+      <g>
+    <ellipse cx="680" cy="436" rx="100" ry="13" fill="#394032" opacity="0.2" filter="url(#softShadow)"/>
+    <path d="M558 386L680 432L680 444L558 398Z" fill="#D9D5C5" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M802 386L680 432L680 444L802 398Z" fill="#EAE7DA" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M680 340L802 386L680 432L558 386Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#A6AA97" stroke-width="1.15"/>
+    <path d="M680 356L762 386L680 416L598 386Z" stroke="#D1CEBF" stroke-width="0.8"/>
+    <path d="M680 340V432M558 386H802" stroke="#D1CEBF" stroke-width="0.7" opacity="0.7"/>
+    <circle cx="680" cy="386" r="4.2" fill="#FCFBF5" stroke="#8AA900" stroke-width="1"/>
+    <circle cx="680" cy="386" r="1.8" fill="#526E00" fill-opacity="0.82"/>
+    <text x="824" y="389" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">INTENT</text>
+    <path d="M680 340L802 386L680 432L558 386Z" class="motion" stroke="#526E00" stroke-width="1.2" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.03;0.05;0.12;1" dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
+      <g>
+    <ellipse cx="680" cy="364" rx="100" ry="13" fill="#394032" opacity="0.2" filter="url(#softShadow)"/>
+    <path d="M558 314L680 360L680 372L558 326Z" fill="#D9D5C5" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M802 314L680 360L680 372L802 326Z" fill="#EAE7DA" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M680 268L802 314L680 360L558 314Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#A6AA97" stroke-width="1.15"/>
+    <path d="M680 284L762 314L680 344L598 314Z" stroke="#D1CEBF" stroke-width="0.8"/>
+    <path d="M680 268V360M558 314H802" stroke="#D1CEBF" stroke-width="0.7" opacity="0.7"/>
+    <circle cx="680" cy="314" r="4.2" fill="#FCFBF5" stroke="#8AA900" stroke-width="1"/>
+    <circle cx="680" cy="314" r="1.8" fill="#526E00" fill-opacity="0.82"/>
+    <text x="824" y="317" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">CONTEXT</text>
+    <path d="M680 268L802 314L680 360L558 314Z" class="motion" stroke="#526E00" stroke-width="1.2" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.11;0.14;0.18;1" dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
+      <g>
+    <ellipse cx="680" cy="292" rx="100" ry="13" fill="#394032" opacity="0.2" filter="url(#softShadow)"/>
+    <path d="M558 242L680 288L680 300L558 254Z" fill="#D9D5C5" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M802 242L680 288L680 300L802 254Z" fill="#EAE7DA" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M680 196L802 242L680 288L558 242Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#A6AA97" stroke-width="1.15"/>
+    <path d="M680 212L762 242L680 272L598 242Z" stroke="#D1CEBF" stroke-width="0.8"/>
+    <path d="M680 196V288M558 242H802" stroke="#D1CEBF" stroke-width="0.7" opacity="0.7"/>
+    <circle cx="680" cy="242" r="4.2" fill="#FCFBF5" stroke="#8AA900" stroke-width="1"/>
+    <circle cx="680" cy="242" r="1.8" fill="#526E00" fill-opacity="0.82"/>
+    <text x="824" y="245" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">TOOLS</text>
+    <path d="M680 196L802 242L680 288L558 242Z" class="motion" stroke="#526E00" stroke-width="1.2" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.22;0.25;0.29;1" dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
+      <g>
+    <ellipse cx="680" cy="220" rx="100" ry="13" fill="#394032" opacity="0.2" filter="url(#softShadow)"/>
+    <path d="M558 170L680 216L680 228L558 182Z" fill="#D9D5C5" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M802 170L680 216L680 228L802 182Z" fill="#EAE7DA" stroke="#D1CEBF" stroke-width="0.9"/>
+    <path d="M680 124L802 170L680 216L558 170Z" fill="url(#plateFill)" fill-opacity="0.94" stroke="#A6AA97" stroke-width="1.15"/>
+    <path d="M680 140L762 170L680 200L598 170Z" stroke="#D1CEBF" stroke-width="0.8"/>
+    <path d="M680 124V216M558 170H802" stroke="#D1CEBF" stroke-width="0.7" opacity="0.7"/>
+    <circle cx="680" cy="170" r="4.2" fill="#FCFBF5" stroke="#8AA900" stroke-width="1"/>
+    <circle cx="680" cy="170" r="1.8" fill="#526E00" fill-opacity="0.82"/>
+    <text x="824" y="173" fill="#747E74" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.8">RUNTIME</text>
+    <path d="M680 124L802 170L680 216L558 170Z" class="motion" stroke="#526E00" stroke-width="1.2" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.62;0;0" keyTimes="0;0.33;0.36;0.40;1" dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
 
-    <g>
-      <circle cx="946" cy="215" r="166" stroke="#C5D7E2" stroke-dasharray="2 10"/>
-      <circle cx="946" cy="215" r="132" stroke="#A8C2D2"/>
-      <circle cx="946" cy="215" r="92" stroke="#C5D7E2" stroke-dasharray="1 7"/>
-      <circle cx="946" cy="215" r="54" stroke="#A8C2D2"/>
-      <path d="M1112.00 215.00L1120.00 215.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1106.34 257.96L1110.21 259.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1089.76 298.00L1093.22 300.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1063.38 332.38L1069.04 338.04" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1029.00 358.76L1031.00 362.22" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M988.96 375.34L990.00 379.21" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M946.00 381.00L946.00 389.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M903.04 375.34L902.00 379.21" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M863.00 358.76L861.00 362.22" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M828.62 332.38L822.96 338.04" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M802.24 298.00L798.78 300.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M785.66 257.96L781.79 259.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M780.00 215.00L772.00 215.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M785.66 172.04L781.79 171.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M802.24 132.00L798.78 130.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M828.62 97.62L822.96 91.96" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M863.00 71.24L861.00 67.78" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M903.04 54.66L902.00 50.79" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M946.00 49.00L946.00 41.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M988.96 54.66L990.00 50.79" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1029.00 71.24L1031.00 67.78" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1063.38 97.62L1069.04 91.96" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1089.76 132.00L1093.22 130.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-<path d="M1106.34 172.04L1110.21 171.00" stroke="#A8C2D2" stroke-width="0.9" opacity="0.65"/>
-      <path d="M946 49V83M946 347V381M780 215H814M1078 215H1112" stroke="#A8C2D2"/>
-      <path d="M946 83A132 132 0 0 1 1078 215" stroke="url(#arc)" stroke-width="2.4" filter="url(#glow)"/>
-      <path d="M814 215A132 132 0 0 1 946 83" stroke="#255FC8" stroke-opacity="0.32" stroke-width="1.2"/>
       <g class="motion">
-        <path d="M880 121A92 92 0 0 1 1038 215" stroke="#087F9F" stroke-width="2" stroke-linecap="round" opacity="0.8">
-          <animateTransform attributeName="transform" type="rotate" from="0 946 215" to="360 946 215" dur="18s" repeatCount="indefinite"/>
-        </path>
-        <circle cx="946" cy="49" r="2.2" fill="#087F9F">
-          <animateTransform attributeName="transform" type="rotate" from="0 946 215" to="360 946 215" dur="26s" repeatCount="indefinite"/>
-        </circle>
+        <g>
+          <circle r="11" fill="#526E00" fill-opacity="0.08"/>
+          <circle r="4.1" fill="#526E00"/>
+          <circle r="1.6" fill="#090B08"/>
+          <animateMotion path="M680 386V104" dur="18s" repeatCount="indefinite" keyPoints="0;0;0.2553;0.2553;0.5106;0.5106;0.7660;0.7660;1;1" keyTimes="0;0.03;0.11;0.14;0.22;0.25;0.33;0.36;0.45;1" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.45 0 0.15 1;0 0 1 1"/>
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02;0.04;0.44;0.47;1" dur="18s" repeatCount="indefinite"/>
+        </g>
       </g>
-      <path d="M946 188L970 202V228L946 242L922 228V202Z" fill="none" stroke="#087F9F" stroke-width="1.4"/>
-      <path d="M946 200L959 215L946 230L933 215Z" fill="#B96628" fill-opacity="0.92"/>
-      <circle cx="946" cy="215" r="38" stroke="#087F9F" stroke-opacity="0.28"/>
-      
-  <g>
-    <circle cx="946" cy="83" r="9" fill="none" stroke="#087F9F" stroke-opacity="0.5"/>
-    <circle cx="946" cy="83" r="3.6" fill="#087F9F">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.6s" begin="0s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-      
-  <g>
-    <circle cx="1078" cy="215" r="9" fill="none" stroke="#087F9F" stroke-opacity="0.5"/>
-    <circle cx="1078" cy="215" r="3.6" fill="#087F9F">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.6s" begin="0.7s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-      
-  <g>
-    <circle cx="946" cy="347" r="9" fill="none" stroke="#087F9F" stroke-opacity="0.5"/>
-    <circle cx="946" cy="347" r="3.6" fill="#087F9F">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.6s" begin="1.4s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-      
-  <g>
-    <circle cx="814" cy="215" r="9" fill="none" stroke="#087F9F" stroke-opacity="0.5"/>
-    <circle cx="814" cy="215" r="3.6" fill="#087F9F">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.6s" begin="2.1s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-      
-  <text x="946" y="39" text-anchor="middle" fill="#2F4859" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="3">RUN</text>
-      
-  <text x="1094" y="220" text-anchor="start" fill="#2F4859" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="3">TOOL</text>
-      
-  <text x="946" y="387" text-anchor="middle" fill="#2F4859" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="3">TRACE</text>
-      
-  <text x="798" y="220" text-anchor="end" fill="#2F4859" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="3">CTX</text>
+      <circle cx="680" cy="104" r="9" class="motion" fill="#B84D26" opacity="0">
+        <animate attributeName="opacity" values="0;0;0.82;0;0" keyTimes="0;0.44;0.47;0.54;1" dur="18s" repeatCount="indefinite"/>
+      </circle>
     </g>
   </g>
   
-  <path d="M23 1H1177L1199 23V407L1177 429H23L1 407V23Z" fill="none" stroke="#A8C2D2" stroke-width="1.2"/>
-  <path d="M40 14H1160" stroke="#C5D7E2" stroke-width="1"/>
-  <path d="M40 416H1160" stroke="#C5D7E2" stroke-width="1"/>
+  <path d="M19 1H881L899 19V481L881 499H19L1 481V19Z" fill="none" stroke="#A6AA97" stroke-width="1.1"/>
+  <path d="M34 12H866" stroke="#D1CEBF" stroke-width="0.8"/>
+  <path d="M34 488H866" stroke="#D1CEBF" stroke-width="0.8"/>
 </svg>

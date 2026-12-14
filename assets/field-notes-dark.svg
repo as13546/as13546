@@ -1,70 +1,89 @@
-<svg width="900" height="196" viewBox="0 0 900 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-02">
+<svg width="900" height="242" viewBox="0 0 900 242" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-02">
   <title id="title-02">FIELD NOTES</title>
-  <desc>Project interface card for FIELD NOTES.</desc>
+  <desc>Project panel for FIELD NOTES.</desc>
   
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="196" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#040A12"/>
-      <stop offset="1" stop-color="#081725"/>
+    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#060706"/>
+      <stop offset="1" stop-color="#0B0E0A"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(950 214) rotate(90) scale(245)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#78E7FF" stop-opacity="0.18"/>
-      <stop offset="0.48" stop-color="#4D8DFF" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#081725" stop-opacity="0"/>
+    <linearGradient id="titleFill" x1="44" y1="150" x2="450" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F1E8"/>
+      <stop offset="1" stop-color="#C6CCBD"/>
+    </linearGradient>
+    <linearGradient id="plateFill" x1="558" y1="120" x2="802" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151A12"/>
+      <stop offset="1" stop-color="#0D100C"/>
+    </linearGradient>
+    <linearGradient id="beamFill" x1="680" y1="394" x2="680" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9FF6A" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#D9FF6A" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#D9FF6A" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(680 258) scale(235 190)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4B681A" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#4B681A" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#0B0E0A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="arc" x1="780" y1="348" x2="1108" y2="86" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#78E7FF" stop-opacity="0"/>
-      <stop offset="0.38" stop-color="#78E7FF" stop-opacity="0.9"/>
-      <stop offset="0.78" stop-color="#4D8DFF" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#4D8DFF" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#102534" stroke-width="1"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#14180F" stroke-width="0.8"/>
     </pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="softShadow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
     </filter>
     <clipPath id="frame">
-      <path d="M23 1H877L899 23V173L877 195H23L1 173V23Z"/>
+      <path d="M19 1H881L899 19V223L881 241H19L1 223V19Z"/>
     </clipPath>
     <style>
+      @keyframes drift {
+        0%, 100% { transform: translateY(0); }
+        52% { transform: translateY(2.4px); }
+      }
+      .drift {
+        animation: drift 18s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
       @media (prefers-reduced-motion: reduce) {
         .motion { display: none; }
+        .drift { animation: none; }
       }
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="900" height="196" fill="#07111C"/>
-    <rect width="900" height="196" fill="url(#grid)" opacity="0.38"/>
-    <path d="M40 45V151" stroke="#FFB36B" stroke-width="1.6"/>
-    <text x="58" y="49" fill="#FFB36B" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2.4">02</text>
-    <text x="40" y="112" fill="#E7F3FA" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="1.1">FIELD NOTES</text>
-    <text x="40" y="145" fill="#6D879A" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.2">ENGINEERING ARCHIVE</text>
-    <path d="M40 169H860" stroke="#163246"/>
+    <rect width="900" height="242" fill="#0D100C"/>
+    <rect width="900" height="242" fill="url(#grid)" opacity="0.34"/>
+    <path d="M32 41V154" stroke="#D9FF6A" stroke-width="1.2"/>
+    <text x="46" y="44" fill="#D9FF6A" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">02</text>
+    <text x="32" y="106" fill="#F3F1E8" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="0.2">FIELD NOTES</text>
+    <text x="32" y="132" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">ENGINEERING ARCHIVE</text>
+    <path d="M32 196H868" stroke="#252A20"/>
+    <text x="32" y="219" fill="#778074" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.4">SYSTEM DESIGN / WEB ENGINEERING / EXPERIMENTS</text>
+    <path d="M838 34L858 54M858 54H846M858 54V42" stroke="#D9FF6A" stroke-width="1.1"/>
     
-  <g>
-    <path d="M548 58H864" stroke="#24506B"/>
-    <path d="M576 74H834M576 86H816M576 130H858M576 142H842" stroke="#163246" stroke-width="0.9"/>
-    <rect x="616" y="98" width="94" height="12" stroke="#24506B"/>
-    <rect x="722" y="98" width="56" height="12" stroke="#24506B"/>
-    <circle cx="810" cy="78" r="24" stroke="#78E7FF" stroke-opacity="0.55"/>
-    <path d="M810 54A24 24 0 0 1 834 78" stroke="#78E7FF" stroke-width="1.6"/>
-    <circle cx="810" cy="78" r="3.4" fill="#FFB36B"/>
-    <g class="motion">
-      <circle r="2.4" fill="#78E7FF">
-        <animateMotion path="M810 54A24 24 0 0 1 834 78" dur="8s" repeatCount="indefinite"/>
-      </circle>
+  <g filter="url(#paperShadow)">
+    <g transform="translate(530 76) rotate(-7 155 60)">
+      <rect width="226" height="112" rx="4" fill="#C8CDBC"/>
+      <path d="M18 24H198M18 36H170M18 48H188" stroke="#8D9584" stroke-width="2"/>
     </g>
-    <text x="864" y="157" text-anchor="end" fill="#6D879A" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.8">ARCHIVE / FIELD RECORDS</text>
+    <g transform="translate(548 65) rotate(-2 155 60)">
+      <rect width="226" height="112" rx="4" fill="#DDE0D3"/>
+      <path d="M18 24H198M18 36H162M18 48H182" stroke="#9CA393" stroke-width="2"/>
+    </g>
+    <g transform="translate(565 54) rotate(3 155 60)">
+      <rect width="226" height="112" rx="4" fill="#F1EEDF"/>
+      <text x="18" y="21" fill="#6E7568" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" letter-spacing="1.5">FIELD LOG / 03</text>
+      <path d="M18 32H205M18 47H188M18 59H199M18 71H162M18 83H192" stroke="#B8BDAD" stroke-width="2"/>
+      <path d="M174 43H204V86H174Z" stroke="#8F9788"/>
+      <path d="M174 64H204M189 43V86" stroke="#C0C5B5"/>
+      <circle cx="189" cy="64" r="5" fill="#D9FF6A"/>
+      <text x="18" y="101" fill="#6E7568" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="5.5" letter-spacing="1.1">SYSTEMS / WEB / EXPERIMENTS</text>
+    </g>
   </g>
-    <path d="M842 28L858 44M858 44H846M858 44V32" stroke="#78E7FF" stroke-width="1.2"/>
   </g>
   
-  <path d="M23 1H877L899 23V173L877 195H23L1 173V23Z" fill="none" stroke="#24506B" stroke-width="1.2"/>
-  <path d="M40 14H860" stroke="#163246" stroke-width="1"/>
-  <path d="M40 182H860" stroke="#163246" stroke-width="1"/>
+  <path d="M19 1H881L899 19V223L881 241H19L1 223V19Z" fill="none" stroke="#3A4432" stroke-width="1.1"/>
+  <path d="M34 12H866" stroke="#252A20" stroke-width="0.8"/>
+  <path d="M34 230H866" stroke="#252A20" stroke-width="0.8"/>
 </svg>
