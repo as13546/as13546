@@ -263,7 +263,7 @@ Field Notes 使用 Gmeek 与 GitHub Pages 维护，按主题记录问题背景�
 | Tooling | `Git` · `Node.js` · `Python` · `Gmeek` · `GitHub Pages` | 版本管理、构建、站点发布与工程记录 |
 | Visual | `SVG` · `SMIL` · `Three.js` · `Playwright` | 主页视觉、3D 主体渲染与渲染检查 |
 
-## 10 / 时间线与合作
+## 10 / 时间线与下一步
 
 | 阶段 | 工作 | 结果 |
 | --- | --- | --- |
