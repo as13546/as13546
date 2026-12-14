@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/hero-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/hero-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/hero-dark.svg?v=20261214d" width="100%" alt="编码智能体执行层：意图、上下文、工具、运行时四层堆叠，单个信号上行至 Harness">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/hero-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/hero-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/hero-dark.svg?v=20261214d" width="100%" alt="编码智能体执行层：意图、上下文、工具、运行时四层堆叠，单个信号上行至 Harness">
   </picture>
 </p>
 
@@ -17,9 +17,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-brief-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-brief-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-brief-dark.svg?v=20261214d" width="100%" alt="系统简介">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-brief-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-brief-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-brief-dark.svg?v=20261214d" width="100%" alt="系统简介">
   </picture>
 </p>
 
@@ -33,9 +33,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-core-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-core-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-core-dark.svg?v=20261214d" width="100%" alt="核心层面">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-core-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-core-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-core-dark.svg?v=20261214d" width="100%" alt="核心层面">
   </picture>
 </p>
 
@@ -57,18 +57,18 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-active-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-active-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-active-dark.svg?v=20261214d" width="100%" alt="当前系统">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-active-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-active-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-active-dark.svg?v=20261214d" width="100%" alt="当前系统">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/as13546/assignment1">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/workbench-dark.svg?v=20261214d">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/workbench-light.svg?v=20261214d">
-      <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/workbench-dark.svg?v=20261214d" width="100%" alt="Agent Workbench 项目面板">
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/workbench-dark.svg?v=20261214d">
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/workbench-light.svg?v=20261214d">
+      <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/workbench-dark.svg?v=20261214d" width="100%" alt="Agent Workbench 项目面板">
     </picture>
   </a>
 </p>
@@ -103,9 +103,9 @@
 <p align="center">
   <a href="https://as13546.github.io/graycat.github.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/field-notes-dark.svg?v=20261214d">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/field-notes-light.svg?v=20261214d">
-      <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/field-notes-dark.svg?v=20261214d" width="100%" alt="Field Notes 项目面板">
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/field-notes-dark.svg?v=20261214d">
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/field-notes-light.svg?v=20261214d">
+      <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/field-notes-dark.svg?v=20261214d" width="100%" alt="Field Notes 项目面板">
     </picture>
   </a>
 </p>
@@ -130,9 +130,9 @@ Field Notes 使用 Gmeek 与 GitHub Pages 维护，按主题记录问题背景�
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-principles-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-principles-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-principles-dark.svg?v=20261214d" width="100%" alt="工作原则">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-principles-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-principles-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-principles-dark.svg?v=20261214d" width="100%" alt="工作原则">
   </picture>
 </p>
 
@@ -147,9 +147,9 @@ Field Notes 使用 Gmeek 与 GitHub Pages 维护，按主题记录问题背景�
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-orbit-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-orbit-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-orbit-dark.svg?v=20261214d" width="100%" alt="当前关注">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-orbit-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-orbit-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-orbit-dark.svg?v=20261214d" width="100%" alt="当前关注">
   </picture>
 </p>
 
@@ -188,9 +188,9 @@ Field Notes 使用 Gmeek 与 GitHub Pages 维护，按主题记录问题背景�
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-signal-dark.svg?v=20261214d">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-signal-light.svg?v=20261214d">
-    <img src="https://raw.githubusercontent.com/as13546/as13546/main/assets/section-signal-dark.svg?v=20261214d" width="100%" alt="联系入口">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-signal-dark.svg?v=20261214d">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-signal-light.svg?v=20261214d">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5d7875c/assets/section-signal-dark.svg?v=20261214d" width="100%" alt="联系入口">
   </picture>
 </p>
 
