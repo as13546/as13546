@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/hero-dark.svg?v=20261214h" width="100%" alt="黑玻璃环结在暖铜色与冰蓝色边缘光下缓慢转动，背景为近黑空间与轨道信号">
+  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5a58554bc22fb8daf7fe426988d7cd0d5c15d6cc/assets/hero-dark.svg?v=20261214h" width="100%" alt="黑玻璃环结在暖铜色与冰蓝色边缘光下缓慢转动，背景为近黑空间与轨道信号">
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@ Agent Workbench 的会话列表默认不读取本机文件。用户授权后才�
 
 <p align="center">
   <a href="https://github.com/as13546/assignment1">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/workbench-dark.svg?v=20261214h" width="100%" alt="Agent Workbench 项目卡片：三层轨迹面板、84 个测试、回放与鉴权">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5a58554bc22fb8daf7fe426988d7cd0d5c15d6cc/assets/workbench-dark.svg?v=20261214h" width="100%" alt="Agent Workbench 项目卡片：三层轨迹面板、84 个测试、回放与鉴权">
   </a>
 </p>
 
@@ -150,7 +150,7 @@ bun run src/server.ts --cwd /path/to/a/repo
 ## 03 / 一次运行
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/flow-dark.svg?v=20261214h" width="100%" alt="一次运行的七个阶段：请求、运行时、上下文、模型与工具、权限、轨迹、评估">
+  <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5a58554bc22fb8daf7fe426988d7cd0d5c15d6cc/assets/flow-dark.svg?v=20261214h" width="100%" alt="一次运行的七个阶段：请求、运行时、上下文、模型与工具、权限、轨迹、评估">
 </p>
 
 一次运行从请求进入运行时开始，到评估结果结束。下面七个阶段共用一条事件流；任一阶段的状态都需要被记录，失败也需要留下可检查的边界。
@@ -199,7 +199,7 @@ bun run src/server.ts --cwd /path/to/a/repo
 
 <p align="center">
   <a href="https://as13546.github.io/graycat.github.io">
-    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@main/assets/notes-dark.svg?v=20261214h" width="100%" alt="Field Notes 项目卡片：纸张档案层、工程记录与阅读入口">
+    <img src="https://cdn.jsdelivr.net/gh/as13546/as13546@5a58554bc22fb8daf7fe426988d7cd0d5c15d6cc/assets/notes-dark.svg?v=20261214h" width="100%" alt="Field Notes 项目卡片：纸张档案层、工程记录与阅读入口">
   </a>
 </p>
 
